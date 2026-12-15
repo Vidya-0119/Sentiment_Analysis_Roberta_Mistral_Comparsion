@@ -1,0 +1,108 @@
+season,episode,clip,text,label,sentiment,sentiment_score,p_positive,p_negative,p_neutral
+S05,E02,99,"no, justine, we're supposed to be proving that mateo has good moral character.",oppose,neutral,0.5674,0.1981,0.2345,0.5674
+S05,E13,465,"guys, carry me out. come on, let's go.",arrange,positive,0.5293,0.5293,0.0179,0.4527
+S04,E07,300,so you pegged me in the face with a yam?,criticize,negative,0.7177,0.0102,0.7177,0.2722
+S05,E13,96,"it has wi-fi, so you can upload right from your phone.",introduce,neutral,0.5987,0.3974,0.0039,0.5987
+S04,E10,473,"yeah, you sucked.",complain,negative,0.9113,0.0135,0.9113,0.0751
+S06,E04,531,"okay, guys, the goal is not to fight.",inform,neutral,0.7001,0.097,0.2029,0.7001
+S06,E05,4,"that he misses you all and he sends everyone his biggest, warmest hug.",inform,positive,0.8888,0.8888,0.0139,0.0973
+S05,E10,264,"but could you just step back, like, a teensy bit?",ask_help,neutral,0.8134,0.0895,0.0971,0.8134
+S05,E10,82,"oh, seems like some raccoons definitely had sex in it...",joke,negative,0.6416,0.0224,0.6416,0.336
+S06,E08,437,"i'm out. nope, nope, nope.",leave,negative,0.6966,0.0287,0.6966,0.2747
+S05,E07,451,"might help you chill out, girl.",comfort,neutral,0.5329,0.4401,0.027,0.5329
+S06,E07,570,"to, like, write down any bad or crazy things you did.",inform,negative,0.6864,0.0128,0.6864,0.3008
+S05,E12,250,it takes out all the think work.,introduce,neutral,0.6283,0.0846,0.2871,0.6283
+S04,E09,118,"hey, any chance you guys could go talk",advise,neutral,0.8635,0.1236,0.0129,0.8635
+S06,E01,197,"so if any of you have been hanging out with marcus, you should leave now.",inform,negative,0.7378,0.0081,0.7378,0.2541
+S05,E20,316,maybe after lunch you could do some brain surgery on me.,joke,negative,0.5923,0.0262,0.5923,0.3816
+S04,E10,216,"really, this is how you care for a baby?",criticize,negative,0.9081,0.0054,0.9081,0.0865
+S04,E16,164,"hey, so i couldn't find the movie  hop  to put on the tv in electronics",ask_help,negative,0.6143,0.015,0.6143,0.3707
+S04,E01,421,"guys, we shouldn't be talking",advise,negative,0.6367,0.0177,0.6367,0.3456
+S05,E14,288,"dina, we should get this thing started.",inform,neutral,0.752,0.1397,0.1083,0.752
+S05,E10,298,then i suggest we- ah.,advise,neutral,0.8703,0.1036,0.0262,0.8703
+S06,E07,279,i felt like you abandoned me.,criticize,negative,0.8521,0.0103,0.8521,0.1376
+S04,E05,305,"so, baby's fine. it's in a transverse position.",inform,neutral,0.533,0.448,0.019,0.533
+S05,E13,46,"okay, no more raising hands.",prevent,neutral,0.7341,0.0695,0.1963,0.7341
+S05,E06,33,"uh, hello, glass ceiling?",joke,neutral,0.8627,0.0491,0.0882,0.8627
+S05,E15,399,you can't tell your problems to glenn the floor supervisor,prevent,negative,0.6374,0.0215,0.6374,0.3411
+S05,E20,121,"oh, i love it. you should let it all down.",taunt,positive,0.9725,0.9725,0.009,0.0186
+S05,E16,408,"dina, you're texting too much!",complain,negative,0.7585,0.0233,0.7585,0.2183
+S05,E17,385,not to call me that in front of people.,prevent,negative,0.708,0.0118,0.708,0.2802
+S06,E10,263,"like anything you say, she's just gonna twist to make it sound like glenn's incompetent.",complain,negative,0.8453,0.0079,0.8453,0.1467
+S06,E01,347,let me know if anything big happens.,inform,neutral,0.8014,0.1487,0.0499,0.8014
+S05,E18,98,"the glitter was my idea. makes it look more magical, right?",flaunt,positive,0.9265,0.9265,0.0046,0.0689
+S04,E02,229,"well, i've been getting into making fancy lady gloves lately.",flaunt,positive,0.6386,0.6386,0.0162,0.3452
+S05,E13,375,"oh, absolutely not.",prevent,negative,0.5627,0.0996,0.5627,0.3377
+S05,E19,237,"you can, um, start by, uh, highlighting these.",arrange,neutral,0.8873,0.0815,0.0312,0.8873
+S06,E01,445,"you guys are working for satan, aren't you?",criticize,negative,0.8154,0.0101,0.8154,0.1745
+S05,E16,285,"n-no, dina, come on. it's not like that.",prevent,negative,0.6562,0.0204,0.6562,0.3234
+S06,E02,332,"hi, amy. it's glenn.",introduce,neutral,0.7824,0.1976,0.02,0.7824
+S04,E02,19,"hey, guys, i'm sorry. we have 15 minutes",inform,neutral,0.5671,0.0603,0.3726,0.5671
+S05,E14,376,and it went over great. i booked three more weddings.,flaunt,positive,0.974,0.974,0.0025,0.0235
+S05,E17,502,"ladies, it's not like that.",oppose,neutral,0.5353,0.0395,0.4252,0.5353
+S05,E16,315,i'm the one that broke into his locker.,inform,neutral,0.5966,0.0363,0.3671,0.5966
+S06,E05,170,"ooh, yes, that's a good one! write that one down.",arrange,positive,0.9839,0.9839,0.0031,0.0131
+S04,E07,118,"god, you have a creepy smile.",taunt,negative,0.8854,0.0139,0.8854,0.1007
+S05,E16,36,"in fact, you are expected to carry them.",inform,neutral,0.8279,0.0503,0.1218,0.8279
+S04,E11,70,"she's a real monster, huh?",taunt,negative,0.9135,0.0085,0.9135,0.078
+S05,E14,486,"tough night, huh?",comfort,negative,0.627,0.0233,0.627,0.3496
+S05,E18,505,or is your hearing starting to go?,taunt,neutral,0.8475,0.0387,0.1138,0.8475
+S05,E14,395,it's go time.,leave,neutral,0.55,0.432,0.018,0.55
+S05,E10,111,you'll be working with this tony danza popcorn machine.,introduce,neutral,0.8351,0.1437,0.0212,0.8351
+S05,E09,18,fascinating. you're inside on checkouts.,arrange,positive,0.9067,0.9067,0.0093,0.084
+S06,E06,483,glenn did this to keep me out of his way.,inform,neutral,0.7148,0.0317,0.2534,0.7148
+S05,E09,3,"okay, those on curbside with me are simms",arrange,neutral,0.7282,0.1484,0.1235,0.7282
+S04,E12,431,"dina, your voice is a smidge loud.",complain,neutral,0.6501,0.1306,0.2193,0.6501
+S04,E16,376,she's not running thing that well.,criticize,negative,0.7448,0.0144,0.7448,0.2408
+S06,E08,606,"yeah, you're gonna have to fast on tuesday.",inform,neutral,0.5605,0.0692,0.3703,0.5605
+S04,E08,129,"garrett, could you take over for mateo, please?",arrange,neutral,0.9231,0.0626,0.0143,0.9231
+S06,E01,312,"sandra, you're supposed to be on lookout!",criticize,neutral,0.7093,0.0696,0.2211,0.7093
+S05,E08,58,"come on, that's just mean.",complain,negative,0.8835,0.0096,0.8835,0.1069
+S06,E03,101,you know what? i don't wanna know.,leave,negative,0.6891,0.0159,0.6891,0.295
+S05,E06,423,"you're exuding, like, a wet heat.",complain,negative,0.6837,0.0261,0.6837,0.2903
+S05,E11,87,"with deliveries down, everyone's worried about their jobs.",complain,negative,0.7298,0.0174,0.7298,0.2528
+S04,E07,261,i  hate  you too.,joke,negative,0.932,0.0061,0.932,0.0619
+S05,E08,247,she's gonna feel so sorry she dumped you.,comfort,negative,0.895,0.0092,0.895,0.0959
+S05,E13,486,so please don't tell hr.,ask_help,neutral,0.5696,0.0282,0.4022,0.5696
+S05,E02,32,"ugh. good luck, jerry.",taunt,positive,0.8183,0.8183,0.0566,0.1252
+S05,E09,333,when you could have just brought me my stuff?,criticize,negative,0.5402,0.0239,0.5402,0.4359
+S04,E05,163,of course. corporate takes care of the managers and the rest of us get the scraps.,complain,neutral,0.5152,0.0443,0.4405,0.5152
+S05,E10,46,a dog can do it.,taunt,neutral,0.5987,0.3649,0.0364,0.5987
+S06,E03,452,mateo just tried to fire me.,criticize,negative,0.8499,0.0091,0.8499,0.141
+S04,E07,232,"okay guys, i don't think the nice sales lady needs to hear all of this.",prevent,negative,0.8509,0.0102,0.8509,0.1388
+S05,E17,337,i mean a pervert for pervin'.,oppose,negative,0.6854,0.0206,0.6854,0.2939
+S05,E16,406,"dina, i am sorry, but you were texting me so much that i couldn't even do my work!",complain,negative,0.8721,0.0126,0.8721,0.1153
+S05,E07,386,"no, nobody is getting fired today, all right?",comfort,neutral,0.6413,0.1943,0.1643,0.6413
+S05,E07,537,"jen went home sick, so i'm putting you on deli.",arrange,negative,0.7854,0.0092,0.7854,0.2053
+S05,E08,11,"and again, mateo",arrange,neutral,0.7276,0.2362,0.0363,0.7276
+S06,E01,559,"yeah, well, we need your help back in the store.",ask_help,neutral,0.6853,0.2249,0.0899,0.6853
+S05,E16,407,you could've just said,complain,neutral,0.6952,0.0679,0.2369,0.6952
+S05,E08,309,"no, you don't get a gift card for every stupid little army man.",taunt,negative,0.8749,0.0136,0.8749,0.1115
+S04,E16,151,"look, we have to find this bunny.",inform,neutral,0.597,0.2885,0.1145,0.597
+S04,E13,240,"this is why workplaces need secure, dedicated aviaries.",inform,neutral,0.7037,0.2271,0.0691,0.7037
+S06,E03,83,"tony is in the store, and he would like me to open up the condom case.",inform,neutral,0.7515,0.2303,0.0183,0.7515
+S04,E08,361,"you know, lying is a big part of syrian culture.",taunt,negative,0.7046,0.0157,0.7046,0.2797
+S04,E12,417,"it's a lot of build-up for a tiny, little  achoo.",joke,neutral,0.6309,0.1183,0.2508,0.6309
+S05,E07,507,you will be throwing away,comfort,negative,0.7441,0.018,0.7441,0.238
+S06,E10,308,"glenn and i, we're top dogs in this doghouse.",flaunt,positive,0.8585,0.8585,0.0107,0.1307
+S05,E17,383,'scuse me.,leave,neutral,0.6725,0.1274,0.2001,0.6725
+S05,E13,512,"she's, uh, the, like, super annoying one",taunt,negative,0.8882,0.0101,0.8882,0.1018
+S05,E09,2,so some of you are gonna be working on that with dina.,arrange,neutral,0.9305,0.0549,0.0146,0.9305
+S06,E01,236,"no, glenn! 6 feet!",prevent,neutral,0.6696,0.1284,0.202,0.6696
+S05,E16,120,so we're only allowed to be in the break room,complain,neutral,0.8818,0.0515,0.0667,0.8818
+S05,E07,358,this is your third strike this month.,criticize,negative,0.8358,0.0079,0.8358,0.1562
+S06,E05,234,"yeah, like certain employees always asking to touch my hair.",complain,neutral,0.5136,0.0306,0.4558,0.5136
+S05,E20,146,submit it to me for verification.,inform,neutral,0.8374,0.1376,0.0251,0.8374
+S05,E08,284,"yeah, cool, give me the gift card.",leave,positive,0.7332,0.7332,0.0118,0.255
+S05,E13,19,"sorry, um--uh, sayid, um, you're gonna have to come in a little early tomorrow to help out.",arrange,neutral,0.6149,0.0456,0.3395,0.6149
+S05,E11,76,"oh, yeah, yeah, yeah, yeah, yeah, yeah, yeah.",prevent,positive,0.7165,0.7165,0.0159,0.2676
+S06,E09,545,"he's, like, a major fox.",joke,neutral,0.6963,0.2634,0.0403,0.6963
+S04,E10,461,so if someone could clean that up.,ask_help,negative,0.7691,0.0193,0.7691,0.2116
+S04,E01,103,let's just make sure that everything is restocked,inform,neutral,0.5197,0.4612,0.0191,0.5197
+S05,E17,250,it looks like we're one package short.,inform,negative,0.5498,0.0323,0.5498,0.4179
+S05,E21,306,"and when you fall down, you gotta take a sip.",arrange,neutral,0.7895,0.1189,0.0915,0.7895
+S04,E13,453,what have you done to me?,criticize,negative,0.7639,0.0121,0.7639,0.2239
+S05,E06,266,"ride 'em, cowgirl.",joke,neutral,0.5691,0.1088,0.3221,0.5691
+S05,E19,307,"well, they're- they're headphones.",introduce,neutral,0.7163,0.1758,0.1079,0.7163
+S05,E09,62,"yeah, by running its employees into the ground.",complain,negative,0.8937,0.0095,0.8937,0.0968
+S05,E13,52,"jonah, i'm not taking you off the schedule.",inform,neutral,0.665,0.0719,0.2631,0.665

@@ -1,0 +1,1107 @@
+Dialogue_id,Utterance_id,Text,Label,Start_timestamp,End_timestamp,Source,speakername,sentiment,sentiment_score,p_positive,p_negative,p_neutral
+2,0,hey. don't distract jonah.,Prevent,"00:02:19,907","00:02:22,075",superstore,Amy,neutral,0.6725,0.0719,0.2556,0.6725
+2,1,"go collect the clothes from the dressing rooms, then fold them, hang them, put them on the racks, and i'll come show you how to scrub down the bathrooms.",Arrange,"00:02:23,977","00:02:28,882",superstore,Amy,neutral,0.8834,0.0671,0.0495,0.8834
+2,2,lose the attitude. go.,Arrange,"00:02:30,483","00:02:31,852",superstore,Amy,negative,0.6321,0.0197,0.6321,0.3481
+2,4,i feel like i barely did anything my first day.,Complain,"00:02:35,723","00:02:38,158",superstore,Jonah,negative,0.8035,0.023,0.8035,0.1735
+2,5,she just has such an attitude since the divorce.,Explain,"00:02:40,260","00:02:42,095",superstore,Amy,negative,0.8562,0.0074,0.8562,0.1364
+2,6,that's why i'm making her work here.,Explain,"00:02:42,129","00:02:43,697",superstore,Amy,neutral,0.6964,0.2809,0.0227,0.6964
+2,8,"and you're not worried that if you're too hard on her, adam gets to be the good guy?",Doubt,"00:02:45,132","00:02:49,436",superstore,Jonah,neutral,0.6443,0.1137,0.242,0.6443
+2,9,what? no.,Oppose,"00:02:49,469","00:02:51,038",superstore,Amy,neutral,0.5729,0.0291,0.398,0.5729
+2,12,and that was something you wanted?,Confirm,"00:02:58,746","00:03:00,480",superstore,Amy,neutral,0.6876,0.0587,0.2537,0.6876
+2,13,"although that might be because he doesn't send me long, pointless texts about book club.",Explain,"00:03:05,385","00:03:09,823",superstore,Jonah,negative,0.6987,0.0189,0.6987,0.2824
+2,14,we just break their spirit so the world doesn't.,Explain,"00:03:13,894","00:03:16,429",superstore,Amy,neutral,0.4926,0.0396,0.4678,0.4926
+2,15,huh.,Acknowledge,"00:03:16,463","00:03:18,198",superstore,Jonah,neutral,0.7969,0.113,0.0902,0.7969
+2,16,got it. i'll just find out on reddit.,Plan,"00:03:22,135","00:03:24,738",superstore,Jonah,neutral,0.8108,0.1154,0.0738,0.8108
+33,0,it's been brought to my attention that there has been some bullying in the store.,Inform,"00:11:53,880","00:11:58,218",superstore,Jeff,negative,0.785,0.0074,0.785,0.2076
+33,1,"i have spoken to the person responsible, but i would like to remind everybody that cloud 9 has a zero tolerance policy against bullying of anyone under any circumstance.",Inform,"00:11:58,251","00:12:06,526",superstore,Jeff,neutral,0.7683,0.086,0.1457,0.7683
+33,4,"okay, can we just forget about hitler?",Advise,"00:12:13,533","00:12:15,268",superstore,Jeff,negative,0.6804,0.0204,0.6804,0.2991
+33,5,"no, we can't ever forget about hitler.",Oppose,"00:12:15,302","00:12:17,937",superstore,Cheyenne,negative,0.594,0.0637,0.594,0.3423
+33,6,"okay, bullying's not just beating people up.",Explain,"00:12:26,679","00:12:28,781",superstore,Jeff,negative,0.7723,0.0125,0.7723,0.2152
+33,7,it's--it's any behavior that's hostile or intimidating.,Introduce,"00:12:28,815","00:12:31,384",superstore,Jeff,negative,0.7706,0.0089,0.7706,0.2205
+33,12,"okay, i meant other examples of bullying, not name-calling.",Explain,"00:13:05,752","00:13:09,622",superstore,Jeff,negative,0.6747,0.0154,0.6747,0.3099
+33,14,how about being excluded socially?,Confirm,"00:13:14,327","00:13:16,296",superstore,Amy,negative,0.65,0.0086,0.65,0.3414
+33,15,"sure, especially if they're purposely targeting an individual.",Emphasize,"00:13:16,329","00:13:19,432",superstore,Jeff,negative,0.5405,0.0184,0.5405,0.4411
+33,16,"yes, that is bullying, sandra.",Agree,"00:13:48,595","00:13:52,031",superstore,Jeff,negative,0.8178,0.0142,0.8178,0.168
+34,0,you really got this firing thing down.,Praise,"00:14:08,648","00:14:10,350",superstore,Garrett,neutral,0.6244,0.3057,0.0699,0.6244
+34,1,i think he's gonna make a fine associate.,Praise,"00:14:10,383","00:14:12,352",superstore,Glenn,positive,0.9064,0.9064,0.0101,0.0835
+34,2,"stop. ow, you're breaking my arm.",Prevent,"00:14:12,385","00:14:15,755",superstore,superstore person4,negative,0.8694,0.0132,0.8694,0.1175
+44,0,that one's my favorite.,Introduce,"00:03:31,294","00:03:32,763",superstore,Nico,positive,0.9696,0.9696,0.0031,0.0274
+44,2,thanks.,Thank,"00:03:34,732","00:03:36,033",superstore,Cheyenne,positive,0.7209,0.7209,0.0209,0.2582
+44,4,"uh-huh, that's great. um...",Praise,"00:03:39,202","00:03:41,071",superstore,superstore person1,positive,0.982,0.982,0.004,0.014
+44,5,how about a kitty cat?,Advise,"00:03:41,104","00:03:43,073",superstore,superstore person1,neutral,0.9191,0.0498,0.0311,0.9191
+44,8,i'm so sick of basic people.,Complain,"00:03:49,146","00:03:51,481",superstore,Cheyenne,negative,0.946,0.0074,0.946,0.0466
+44,9,"not you, your mom.",Explain,"00:03:51,514","00:03:53,283",superstore,Cheyenne,negative,0.6907,0.0132,0.6907,0.2961
+44,10,"no, my cousin is getting married in the philippines, and literally everyone i know is going except for me.",Complain,"00:03:53,316","00:03:58,088",superstore,Nico,neutral,0.7154,0.1095,0.1751,0.7154
+44,11,"aw, you should totally go.",Advise,"00:03:58,121","00:04:00,123",superstore,Cheyenne,positive,0.9537,0.9537,0.008,0.0383
+44,12,"i can't exactly leave the country, remember?",Complain,"00:04:00,157","00:04:02,760",superstore,Nico,neutral,0.7425,0.0183,0.2392,0.7425
+44,13,"oh, right, because you're...",Agree,"00:04:02,793","00:04:04,962",superstore,Cheyenne,neutral,0.7032,0.1431,0.1537,0.7032
+44,14,do you know what  undocumented  means?,Asking for opinions,"00:04:06,329","00:04:10,167",superstore,Cheyenne,neutral,0.7042,0.0128,0.283,0.7042
+44,15,because you're undocumented.,Explain,"00:04:10,200","00:04:12,235",superstore,Cheyenne,neutral,0.5043,0.0219,0.4739,0.5043
+44,16,this is so unfair.,Complain,"00:04:12,269","00:04:14,738",superstore,Nico,negative,0.9317,0.0075,0.9317,0.0608
+66,0,"come on, i don't know if it's a bulb or a stripped wire.",Complain,"00:01:28,622","00:01:31,892",superstore,Glenn,negative,0.6306,0.0206,0.6306,0.3488
+66,2,"my grandmother would kill me for saying this, make such a big deal out of christmas.",Taunt,"00:01:37,565","00:01:42,403",superstore,Nico,negative,0.935,0.0072,0.935,0.0578
+66,3,christmas is pretty disappointing and overhyped.,Complain,"00:01:44,305","00:01:45,873",superstore,Nico,negative,0.9141,0.0104,0.9141,0.0755
+66,5,it's about looking back on the year we shared and celebrating it.,Explain,"00:01:52,246","00:01:55,649",superstore,Glenn,positive,0.7712,0.7712,0.0072,0.2217
+66,6,"yeah, let's celebrate the year a tornado hit the store.",Taunt,"00:01:55,683","00:01:58,152",superstore,Dina,neutral,0.3886,0.3646,0.2469,0.3886
+66,7,my entire apartment got destroyed.,Complain,"00:01:58,186","00:01:59,687",superstore,Jonah,negative,0.8962,0.0142,0.8962,0.0896
+66,8,my boyfriend wound up in a coma.,Complain,"00:02:03,591","00:02:05,493",superstore,Sandra,negative,0.8532,0.0128,0.8532,0.134
+66,11,"i feel like i can get wilder. oh, god.",Flaunt,"00:02:20,974","00:02:23,644",superstore,Amy,positive,0.8122,0.8122,0.0198,0.168
+66,12,"no. i mean, maybe.",Oppose,"00:02:25,279","00:02:27,248",superstore,Amy,neutral,0.8153,0.0473,0.1374,0.8153
+66,13,"i don't know. i just mean, like...",Explain,"00:02:27,281","00:02:29,517",superstore,Amy,neutral,0.6035,0.0211,0.3753,0.6035
+66,14,there's just no way you're doing any of that.,Oppose,"00:02:38,959","00:02:40,928",superstore,Cheyenne,negative,0.8543,0.0099,0.8543,0.1358
+66,15,"you guys can call me  craymie.  uh, no, thanks.",Joke,"00:02:46,267","00:02:48,769",superstore,Amy,neutral,0.6231,0.1161,0.2607,0.6231
+68,1,"it's so christmas, huh?",Praise,"00:03:53,577","00:03:55,613",superstore,Glenn,positive,0.6144,0.6144,0.0443,0.3413
+68,2,but i'm actually trying to limit my carbs right now.,Prevent,"00:03:57,581","00:03:59,617",superstore,Nico,neutral,0.7622,0.1789,0.0589,0.7622
+68,3,so just-just try it.,Invite,"00:03:59,650","00:04:01,719",superstore,Glenn,neutral,0.7809,0.1417,0.0774,0.7809
+87,0,"hey, um, i might need a ride home later today.",Ask for help,"00:05:33,200","00:05:36,169",superstore,Amy,neutral,0.8281,0.0379,0.1339,0.8281
+87,1,do you happen to know where kelly lives?,Ask for help,"00:05:36,203","00:05:38,005",superstore,Amy,neutral,0.9533,0.0342,0.0125,0.9533
+87,4,"okay, yeah, great.",Acknowledge,"00:05:42,675","00:05:44,211",superstore,Amy,positive,0.9639,0.9639,0.0056,0.0305
+87,6,"you know, it hasn't actually been that long.",Explain,"00:05:57,557","00:05:59,292",superstore,Jonah,neutral,0.7551,0.0787,0.1662,0.7551
+87,7,"jonah, relax. it's fine.",Comfort,"00:05:59,326","00:06:01,194",superstore,Amy,neutral,0.5298,0.4139,0.0563,0.5298
+87,8,i think it's great. it's great.,Praise,"00:06:01,228","00:06:02,662",superstore,Amy,positive,0.9811,0.9811,0.0035,0.0154
+87,11,"i just mean, like,  ah, i can't peel this orange.  it's not exactly a ted talk.",Taunt,"00:06:10,637","00:06:15,608",superstore,Amy,negative,0.77,0.0141,0.77,0.2158
+87,12,i like her videos.,Praise,"00:06:15,642","00:06:16,743",superstore,Jonah,positive,0.9303,0.9303,0.0029,0.0669
+87,13,you're just jealous.,Criticize,"00:06:19,046","00:06:21,148",superstore,Jonah,negative,0.7884,0.0197,0.7884,0.1919
+87,14,"uh, someone's flattering himself.",Taunt,"00:06:21,181","00:06:23,483",superstore,Amy,neutral,0.6635,0.2355,0.101,0.6635
+87,15,"no, i meant jealous that everybody loves her videos.",Explain,"00:06:23,516","00:06:27,054",superstore,Jonah,positive,0.4019,0.4019,0.2276,0.3705
+87,16,"yeah, i know that's what you meant.",Acknowledge,"00:06:27,087","00:06:29,789",superstore,Amy,neutral,0.7564,0.1362,0.1074,0.7564
+87,18,"oh, she filmed herself microwaving ramen and she got 100 people to view it.",Taunt,"00:06:32,092","00:06:37,630",superstore,Amy,neutral,0.5458,0.0367,0.4174,0.5458
+87,19,fine. then do it.,Acknowledge,"00:06:43,103","00:06:44,504",superstore,Jonah,neutral,0.7228,0.1755,0.1017,0.7228
+87,20,"okay, well then, you're on, and i hope you like dead rats.",Taunt,"00:06:48,808","00:06:52,245",superstore,Amy,negative,0.6741,0.0673,0.6741,0.2586
+87,21,me winning bets.,Flaunt,"00:06:55,615","00:06:57,784",superstore,Amy,neutral,0.6624,0.3044,0.0333,0.6624
+92,0,hello. glenn sturgis speaking.,Greet,"00:09:57,464","00:09:59,499",superstore,Glenn,neutral,0.86,0.1225,0.0175,0.86
+92,1,"well, hello, mr. nestle.",Greet,"00:10:03,336","00:10:04,971",superstore,Glenn,neutral,0.5631,0.4272,0.0098,0.5631
+92,2,trace this call.,Arrange,"00:10:05,004","00:10:05,772",superstore,Glenn,neutral,0.7645,0.0539,0.1817,0.7645
+92,3,"yeah, i don't have that technology.",Oppose,"00:10:05,805","00:10:07,940",superstore,Garrett,negative,0.6351,0.0323,0.6351,0.3326
+92,4,"okay, well, thank you for calling to tell us.",Thank,"00:10:12,845","00:10:16,283",superstore,Glenn,positive,0.5431,0.5431,0.0163,0.4406
+92,5,are you tracing this call?,Confirm,"00:10:16,316","00:10:17,950",superstore,Glenn,neutral,0.9412,0.0283,0.0305,0.9412
+92,6,his name's mateo.,Introduce,"00:10:23,856","00:10:26,459",superstore,Glenn,neutral,0.8962,0.0664,0.0374,0.8962
+92,7,and i think he's a real dummy!,Criticize,"00:10:26,493","00:10:28,361",superstore,Glenn,negative,0.9084,0.0135,0.9084,0.0781
+92,8,a class a stinker!,Criticize,"00:10:28,395","00:10:29,996",superstore,Glenn,negative,0.8468,0.0125,0.8468,0.1407
+92,11,"mr. sturgis, i need to get back to work.",Inform,"00:10:34,334","00:10:37,504",superstore,Jonah,neutral,0.7214,0.1492,0.1294,0.7214
+92,12,"uh, okay, then.",Acknowledge,"00:10:37,537","00:10:38,705",superstore,Glenn,neutral,0.7443,0.1788,0.0768,0.7443
+92,16,lost the trace.,Inform,"00:10:49,015","00:10:50,617",superstore,Garrett,neutral,0.5495,0.0266,0.4239,0.5495
+105,0,"oh, dina. you're three hours early.",Greet,"00:01:50,010","00:01:53,613",superstore,Amy,neutral,0.6548,0.1348,0.2104,0.6548
+105,3,"well, i mean, i'm yours. you're my number four.",Explain,"00:01:59,419","00:02:01,922",superstore,Dina,positive,0.651,0.651,0.0119,0.3371
+105,5,come on in.,Invite,"00:02:04,024","00:02:05,425",superstore,Amy,neutral,0.7506,0.2181,0.0313,0.7506
+105,7,why don't you tackle the walls?,Advise,"00:02:08,929","00:02:10,297",superstore,Dina,negative,0.7158,0.0112,0.7158,0.2729
+105,9,there's no smell. it smells like a regular house.,Oppose,"00:02:14,501","00:02:16,937",superstore,Amy,negative,0.6054,0.0387,0.6054,0.3559
+105,14,"yeah, no, i'm not wearing sweats to my party.",Oppose,"00:02:25,378","00:02:28,315",superstore,Amy,negative,0.5862,0.0451,0.5862,0.3687
+105,15,"okay, why don't you go change?",Advise,"00:02:31,284","00:02:35,022",superstore,Dina,neutral,0.6861,0.0394,0.2745,0.6861
+105,16,and i will do a quick vibrator sweep.,Plan,"00:02:35,055","00:02:38,291",superstore,Dina,neutral,0.8127,0.1463,0.041,0.8127
+132,0,"i can't shower in the mornings because cliff, in the adjoining trailer, only takes baths.",Complain,"00:07:32,980","00:07:37,217",superstore,Jonah,negative,0.7443,0.0127,0.7443,0.243
+132,2,"oh, i-i thought you said something.",Explain,"00:07:58,038","00:07:59,639",superstore,Jonah,neutral,0.8598,0.0658,0.0744,0.8598
+132,3,i didn't say anything.,Oppose,"00:07:59,672","00:08:01,641",superstore,Garrett,neutral,0.7125,0.054,0.2335,0.7125
+145,0,no talking during  game of thrones.  no cooking fish.,Warn,"00:21:00,987","00:21:04,356",superstore,Garrett,neutral,0.6103,0.0439,0.3458,0.6103
+145,1,and leave me out of your coffee-making process.,Warn,"00:21:04,390","00:21:06,192",superstore,Garrett,negative,0.6639,0.0217,0.6639,0.3144
+145,3,"i do not like fragrant soaps, on wednesday, my black friends come over, so do not be around.",Warn,"00:21:08,928","00:21:14,166",superstore,Garrett,negative,0.917,0.0074,0.917,0.0756
+165,0,you should go with this one.,Advise,"00:03:44,925","00:03:46,960",superstore,Kelly,neutral,0.7605,0.1956,0.044,0.7605
+165,1,it's 4k.,Introduce,"00:03:46,994","00:03:47,795",superstore,Kelly,neutral,0.8538,0.1073,0.0389,0.8538
+165,2,"oh, um, 4k televisions have 8.3 megapixels.",Introduce,"00:03:50,130","00:04:01,909",superstore,Kelly,neutral,0.8032,0.1189,0.0778,0.8032
+165,3,"wow. okay, i'll take it.",Agree,"00:04:05,979","00:04:08,748",superstore,superstore person2,positive,0.7287,0.7287,0.0441,0.2271
+165,4,it has all of the channels.,Introduce,"00:04:14,154","00:04:17,257",superstore,Kelly,neutral,0.8668,0.1165,0.0168,0.8668
+167,0,"okay, as soon as we hit $80,000, drop the balloons, hit the music, get a candid picture of me celebrating with everybody to send to corporate.",Arrange,"00:04:53,093","00:04:59,266",superstore,Jeff,positive,0.8026,0.8026,0.0077,0.1897
+167,1,music and balloons with no dancers?,Confirm,"00:05:06,206","00:05:08,141",superstore,Marcus,neutral,0.7373,0.0664,0.1963,0.7373
+167,2,"jeff. uh, new hat?",Greet,"00:05:11,011","00:05:13,981",superstore,Jonah,neutral,0.9355,0.055,0.0094,0.9355
+167,3,yeah. i splurged.,Flaunt,"00:05:14,014","00:05:15,415",superstore,Jeff,neutral,0.625,0.261,0.114,0.625
+167,5,"well, but earlier you said it would be better.",Doubt,"00:05:30,130","00:05:32,465",superstore,Jonah,positive,0.5064,0.5064,0.0402,0.4533
+167,6,that sounds amazing.,Praise,"00:05:36,536","00:05:37,504",superstore,Marcus,positive,0.9799,0.9799,0.0056,0.0146
+167,7,right.,Acknowledge,"00:05:37,537","00:05:39,172",superstore,Amy,neutral,0.7059,0.1997,0.0944,0.7059
+167,8,is there any possibility that it could maybe get worse?,Doubt,"00:05:39,206","00:05:43,076",superstore,Amy,negative,0.7593,0.0066,0.7593,0.2342
+167,9,"you know what, there's a lot of liars out there, okay?",Warn,"00:05:43,110","00:05:46,346",superstore,Jeff,negative,0.7527,0.016,0.7527,0.2312
+167,11,and don't believe everything you hear.,Warn,"00:05:48,916","00:05:50,483",superstore,Jeff,neutral,0.6822,0.0724,0.2454,0.6822
+167,12,that's why it's a paradox.,Explain,"00:05:55,522","00:05:57,224",superstore,Jeff,negative,0.5859,0.0194,0.5859,0.3947
+167,13,believe me. it's gonna be great.,Comfort,"00:05:59,626","00:06:02,029",superstore,Jeff,positive,0.9831,0.9831,0.0031,0.0138
+167,14,trust me.,Leave,"00:06:02,062","00:06:04,264",superstore,Jeff,neutral,0.5353,0.4345,0.0303,0.5353
+167,15,"man, i can't wait for it to be great.",Praise,"00:06:04,297","00:06:08,001",superstore,Marcus,positive,0.9893,0.9893,0.0026,0.0081
+176,0,i can't let you buy these.  why?,Prevent,"00:14:21,494","00:14:23,863",superstore,Nico,negative,0.8907,0.0052,0.8907,0.1041
+176,1,"it's been recalled, sorry.",Apologise,"00:14:23,896","00:14:25,598",superstore,Nico,neutral,0.6658,0.0344,0.2998,0.6658
+176,2,"all right, now it's buzzing at me like it's mad at me.",Complain,"00:14:25,632","00:14:28,000",superstore,Kelly,negative,0.5505,0.1079,0.5505,0.3415
+187,0,mermaid treasure for the treasure hunt.,Introduce,"00:03:28,041","00:03:29,777",superstore,Amy,neutral,0.7211,0.2554,0.0234,0.7211
+187,1,"like, human garbage would be treasure to them.",Explain,"00:03:34,081","00:03:36,984",superstore,Jonah,negative,0.8466,0.0142,0.8466,0.1391
+187,4,they didn't go extinct.,Oppose,"00:03:51,331","00:03:53,133",superstore,Marcus,neutral,0.7027,0.057,0.2403,0.7027
+187,5,i don't think so.,Oppose,"00:03:58,138","00:03:59,673",superstore,Jonah,neutral,0.6986,0.0442,0.2573,0.6986
+187,7,"no, i believe in evolution.",Oppose,"00:04:04,411","00:04:06,346",superstore,Jonah,neutral,0.7396,0.2219,0.0385,0.7396
+187,8,i'm just saying it's make believe--it's like unicorns.,Emphasize,"00:04:06,379","00:04:09,182",superstore,Jonah,neutral,0.6042,0.2206,0.1753,0.6042
+187,9,we don't know that there were never unicorns.,Oppose,"00:04:09,216","00:04:11,184",superstore,Sandra,neutral,0.4976,0.0349,0.4675,0.4976
+187,10,i read that we discover like 50 new species of frogs each year.,Introduce,"00:04:11,218","00:04:14,888",superstore,Sandra,neutral,0.8155,0.157,0.0275,0.8155
+187,15,"no, you don't.",Oppose,"00:04:26,333","00:04:28,035",superstore,Jonah,neutral,0.5468,0.0563,0.3969,0.5468
+187,16,"yeah, i do.",Oppose,"00:04:28,068","00:04:29,369",superstore,Kelly,neutral,0.6647,0.2954,0.04,0.6647
+187,17,i used to think kangaroos were real.,Inform,"00:04:29,402","00:04:31,304",superstore,Marcus,neutral,0.6798,0.1126,0.2077,0.6798
+202,0,we're not sleeping together.,Oppose,"00:17:45,064","00:17:46,332",superstore,Dina,neutral,0.7214,0.0299,0.2487,0.7214
+202,1,that was just a negotiation tactic with glenn.,Explain,"00:17:46,365","00:17:48,635",superstore,Dina,neutral,0.6958,0.0249,0.2793,0.6958
+202,2,"oh, right.",Acknowledge,"00:17:48,668","00:17:51,003",superstore,Marcus,neutral,0.5981,0.1858,0.2161,0.5981
+202,3,of course. smart.,Praise,"00:17:51,037","00:17:53,272",superstore,Marcus,positive,0.8446,0.8446,0.0138,0.1416
+202,4,"dina, i'd like you to meet my new surrogate.",Introduce,"00:17:57,343","00:18:00,212",superstore,Glenn,neutral,0.716,0.2707,0.0133,0.716
+202,5,she's ready to rock.,Inform,"00:18:00,246","00:18:01,814",superstore,Glenn,positive,0.7763,0.7763,0.0041,0.2195
+202,6,"isn't that right, sandra?",Confirm,"00:18:01,848","00:18:02,915",superstore,Glenn,neutral,0.7964,0.0593,0.1443,0.7964
+202,7,"yeah, i'm really excited.",Agree,"00:18:02,949","00:18:05,217",superstore,Sandra,positive,0.9876,0.9876,0.0026,0.0099
+202,8,"and i have no problem signing all the paperwork, so let's do it.",Inform,"00:18:05,251","00:18:09,622",superstore,Sandra,positive,0.7171,0.7171,0.0212,0.2617
+202,9,you are gonna leave your baby at the mercy of a person whose judgment is so bad she moved from hawaii to st. louis?,Taunt,"00:18:12,793","00:18:19,198",superstore,Dina,negative,0.9171,0.0039,0.9171,0.079
+202,10,"yes, i am.",Agree,"00:18:19,231","00:18:20,833",superstore,Glenn,neutral,0.5138,0.4671,0.0191,0.5138
+202,12,"that was just foreplay, all right?",Introduce,"00:18:29,308","00:18:30,843",superstore,Dina,neutral,0.7974,0.0812,0.1214,0.7974
+202,13,we're about to get this thing going!,Inform,"00:18:30,877","00:18:32,244",superstore,Dina,positive,0.7167,0.7167,0.0033,0.28
+202,14,"sandra, lift your shirt.",Arrange,"00:18:32,278","00:18:34,113",superstore,Glenn,neutral,0.7298,0.157,0.1132,0.7298
+202,15,"marcus, take off your shirt!",Arrange,"00:18:34,146","00:18:35,815",superstore,Dina,neutral,0.5265,0.0927,0.3808,0.5265
+202,17,"you both know what you're doing, so stop pretending!",Prevent,"00:18:49,862","00:18:52,765",superstore,Nico,neutral,0.4597,0.0841,0.4562,0.4597
+202,19,of course i don't want to use sandra.,Agree,"00:18:55,434","00:18:57,369",superstore,Glenn,negative,0.6438,0.0159,0.6438,0.3404
+202,20,who would want to use sandra?,Complain,"00:18:57,403","00:18:59,371",superstore,Glenn,negative,0.6077,0.0118,0.6077,0.3805
+202,21,fine with me.,Agree,"00:19:08,981","00:19:10,750",superstore,Dina,neutral,0.5074,0.4603,0.0322,0.5074
+202,22,all right.,Acknowledge,"00:19:10,783","00:19:11,884",superstore,Glenn,neutral,0.5738,0.3774,0.0488,0.5738
+209,0,"so, word on the street is you are horny and looking for love.",Confirm,"00:03:25,372","00:03:30,778",superstore,Marcus,neutral,0.5211,0.0556,0.4234,0.5211
+209,2,"shh, shh, look, here's what we're gonna do.",Advise,"00:03:40,253","00:03:42,422",superstore,Marcus,neutral,0.5931,0.3901,0.0168,0.5931
+209,4,i will quit right now. no.,Inform,"00:04:09,149","00:04:12,119",superstore,Marcus,negative,0.8983,0.0083,0.8983,0.0935
+216,0,attention cloud 9 shoppers.,Inform,"00:09:02,275","00:09:03,676",superstore,Jonah,neutral,0.8568,0.1037,0.0396,0.8568
+216,1,roma tomatoes are now $2.99 a pound.,Inform,"00:09:03,710","00:09:07,380",superstore,Jonah,neutral,0.7553,0.1709,0.0738,0.7553
+216,2,that's for sure.,Acknowledge,"00:09:11,718","00:09:12,819",superstore,Kelly,neutral,0.5855,0.3412,0.0733,0.5855
+238,0,"hey, sandra.",Greet,"00:08:12,625","00:08:14,127",superstore,Glenn,neutral,0.7504,0.2333,0.0163,0.7504
+238,1,no one cares. you're not special.,Criticize,"00:08:39,519","00:08:41,321",superstore,Sandra,negative,0.8298,0.0142,0.8298,0.1559
+238,2,this is ridiculous.,Complain,"00:08:52,165","00:08:54,101",superstore,superstore person2,negative,0.9014,0.0122,0.9014,0.0864
+244,1,this is just a witch's broom. why would they recall this?,Doubt,"00:15:06,473","00:15:09,141",superstore,Amy,negative,0.8459,0.0063,0.8459,0.1478
+244,2,"oh, i remember this. here.",Introduce,"00:15:09,175","00:15:11,944",superstore,Jonah,neutral,0.6854,0.2951,0.0195,0.6854
+244,3,"oh, oh, i see it, got it, good recall.",Acknowledge,"00:15:13,513","00:15:16,983",superstore,Amy,positive,0.8274,0.8274,0.0109,0.1616
+244,4,"that's very funny, but i can't--i need your help.",Ask for help,"00:15:21,654","00:15:24,757",superstore,Amy,negative,0.4419,0.2258,0.4419,0.3322
+244,5,stop!,Prevent,"00:15:24,791","00:15:26,493",superstore,Amy,neutral,0.5136,0.1742,0.3122,0.5136
+244,9,that's enough of that.,Prevent,"00:15:45,244","00:15:47,113",superstore,Jonah,neutral,0.6643,0.1848,0.1509,0.6643
+244,10,we actually drank these in the parking lot at the end of my first day here.,Introduce,"00:16:02,562","00:16:06,999",superstore,Jonah,neutral,0.7762,0.202,0.0219,0.7762
+244,11,"oh, yeah, i remember that. god, that was a long time ago.",Agree,"00:16:07,033","00:16:10,269",superstore,Amy,negative,0.3935,0.2817,0.3935,0.3249
+244,13,"i just thought you were like, naive and useless..",Criticize,"00:16:16,576","00:16:20,713",superstore,Amy,negative,0.8491,0.0064,0.8491,0.1446
+244,14,"oh, okay, wow. i can take that.",Agree,"00:16:23,049","00:16:24,817",superstore,Jonah,positive,0.8661,0.8661,0.0155,0.1184
+244,15,uh-huh.,Acknowledge,"00:16:26,553","00:16:28,555",superstore,Amy,neutral,0.8139,0.0994,0.0867,0.8139
+244,18,ah.,Acknowledge,"00:16:48,207","00:16:51,010",superstore,Amy,neutral,0.607,0.3018,0.0912,0.607
+281,0,"okay, so, i'm the one who's been stealing the shopping carts, uh, but they're not for me.",Inform,"00:07:24,511","00:07:28,381",superstore,superstore person1,negative,0.7067,0.0154,0.7067,0.2779
+281,4,i've been smoking weed in the stock room on wednesdays and fridays.,Inform,"00:07:36,723","00:07:39,559",superstore,superstore person2,neutral,0.7926,0.0812,0.1262,0.7926
+281,5,right under our noses. how awful.,Complain,"00:07:39,592","00:07:41,228",superstore,Dina,negative,0.9389,0.0066,0.9389,0.0545
+281,6,"and on mondays and thursdays, i just drink.",Inform,"00:07:41,261","00:07:43,630",superstore,superstore person2,neutral,0.8328,0.1037,0.0635,0.8328
+281,8,i stole a pack of sour cherry bubblicious.,Inform,"00:07:48,301","00:07:52,239",superstore,Myrtle,negative,0.4978,0.0728,0.4978,0.4294
+281,12,nice.,Praise,"00:08:19,199","00:08:20,067",superstore,Dina,positive,0.837,0.837,0.025,0.1379
+281,17,what is happening in this store?,Complain,"00:08:48,261","00:08:50,130",superstore,Glenn,negative,0.6286,0.0112,0.6286,0.3602
+281,18,"now, you just keep that same face right there...",Arrange,"00:08:52,565","00:08:54,834",superstore,Dina,neutral,0.7399,0.0642,0.1959,0.7399
+281,19,that is going on my wall right next to the picture of me with the guy who played balki.,Plan,"00:08:56,636","00:09:01,308",superstore,Dina,neutral,0.9115,0.0659,0.0226,0.9115
+288,0,thank you all very much for this going away party.,Thank,"00:00:09,117","00:00:11,772",superstore,Jeff,positive,0.984,0.984,0.0039,0.012
+288,1,"i'm sorry, did you bring champagne for one person?",Confirm,"00:00:18,953","00:00:22,043",superstore,Amy,negative,0.5958,0.0149,0.5958,0.3892
+288,2,"in a way, this is a celebration of us reuniting.",Inform,"00:00:22,086","00:00:25,437",superstore,Nico,positive,0.8768,0.8768,0.0023,0.1208
+288,5,"frankly, i think this is a mismatch.",Criticize,"00:00:29,180","00:00:31,661",superstore,Dina,negative,0.5258,0.0195,0.5258,0.4547
+288,7,"hey, why don't we all go around and tell our favorite jeff story?",Advise,"00:00:34,403","00:00:38,625",superstore,Glenn,neutral,0.7003,0.2297,0.07,0.7003
+288,10,"i'm going to need that back, actually.",Plan,"00:01:02,257","00:01:04,172",superstore,Amy,neutral,0.5218,0.171,0.3072,0.5218
+288,11,"even though we never actually dated, i spent several months telling people we did.",Joke,"00:01:07,088","00:01:12,223",superstore,Sandra,neutral,0.7972,0.0635,0.1393,0.7972
+288,16,"whoo, what a trip down memory lane, huh?",Praise,"00:01:35,464","00:01:39,860",superstore,Glenn,neutral,0.6141,0.3002,0.0858,0.6141
+288,22,"so uh, hope you're ready for some competition.",Joke,"00:01:58,226","00:02:00,750",superstore,Jeff,neutral,0.6221,0.3493,0.0285,0.6221
+288,24,i'll clean your clock with arm and hammer.,Joke,"00:02:04,711","00:02:06,626",superstore,Glenn,neutral,0.6255,0.1354,0.2391,0.6255
+290,2,"sorry, dealing with some false advertising there.",Apologise,"00:04:23,153","00:04:26,809",superstore,Glenn,negative,0.7686,0.0106,0.7686,0.2208
+290,5,"garrett, i'm sorry, i can't deal with this right now.",Apologise,"00:04:40,127","00:04:41,998",superstore,Glenn,negative,0.9344,0.006,0.9344,0.0596
+290,7,sorry. hmm.,Apologise,"00:04:45,132","00:04:47,525",superstore,Glenn,negative,0.5404,0.0209,0.5404,0.4387
+290,8,"uh, well, you know, jeff offered me a job at target for a dollar more an hour.",Inform,"00:04:47,569","00:04:52,443",superstore,Garrett,neutral,0.7316,0.2187,0.0497,0.7316
+290,9,but you don't have to worry about it.,Comfort,"00:04:52,487","00:04:54,924",superstore,Garrett,neutral,0.6582,0.1618,0.18,0.6582
+290,10,because i told him that you would probably match it.,Explain,"00:04:54,968","00:04:58,188",superstore,Garrett,neutral,0.7137,0.2563,0.03,0.7137
+290,11,that bald little weasel!,Criticize,"00:04:58,232","00:05:01,409",superstore,Glenn,negative,0.9162,0.0139,0.9162,0.0699
+290,14,"oh, hi jeff, it's glenn sturgis from cloud 9.",Introduce,"00:05:12,986","00:05:16,772",superstore,Glenn,neutral,0.6762,0.3167,0.0071,0.6762
+290,15,"we need to talk face to face, at your earliest convenience.",Invite,"00:05:16,816","00:05:20,776",superstore,Glenn,neutral,0.8343,0.1428,0.0229,0.8343
+293,0,"thank you for coming in, jeff.",Thank,"00:08:02,938","00:08:05,593",superstore,Jeff,positive,0.9461,0.9461,0.0031,0.0508
+293,4,"but if you start trying to pooch my people, then we are going to have a problem.",Warn,"00:08:23,959","00:08:29,095",superstore,Glenn,negative,0.8815,0.0061,0.8815,0.1124
+293,5,did you mean  poach?,Confirm,"00:08:29,138","00:08:30,748",superstore,Jeff,neutral,0.7783,0.0306,0.1912,0.7783
+293,7,because you're not my boss anymore.,Explain,"00:08:37,538","00:08:39,540",superstore,Glenn,negative,0.657,0.0241,0.657,0.3189
+293,8,"you're just another schmo, like me, down here in the dirt with the rest of us.",Taunt,"00:08:39,583","00:08:44,066",superstore,Glenn,negative,0.7512,0.016,0.7512,0.2328
+293,9,"you don't like it, do you?",Confirm,"00:08:45,589","00:08:47,635",superstore,Glenn,negative,0.8117,0.0091,0.8117,0.1792
+293,12,"stop spraying me with the bottle, i'm not lying!",Criticize,"00:08:59,603","00:09:02,171",superstore,Jeff,negative,0.8233,0.0127,0.8233,0.164
+293,14,one more time.,Warn,"00:09:04,565","00:09:06,349",superstore,Jeff,neutral,0.768,0.1322,0.0998,0.768
+293,15,spray me one more time.,Warn,"00:09:06,393","00:09:08,569",superstore,Jeff,neutral,0.6156,0.0976,0.2868,0.6156
+293,16,you want to poach? let's poach.,Warn,"00:09:14,488","00:09:18,448",superstore,Jeff,neutral,0.7357,0.1426,0.1217,0.7357
+293,17,"what, no, i don't want to poach.",Oppose,"00:09:18,492","00:09:20,233",superstore,Glenn,negative,0.7984,0.0117,0.7984,0.19
+296,1,glenn asked you to do a display?,Confirm,"00:13:20,342","00:13:22,301",superstore,Nico,neutral,0.9505,0.0377,0.0118,0.9505
+296,3,"yeah, yeah, yeah, that's probably it.",Acknowledge,"00:13:34,487","00:13:36,532",superstore,Jonah,neutral,0.603,0.3348,0.0622,0.603
+299,2,"well, you can tell me on your first day, then.",Invite,"00:16:20,609","00:16:23,046",superstore,Glenn,neutral,0.84,0.0825,0.0774,0.84
+299,3,how would you like to work at the cloud 9 on ozark highlands?,Invite,"00:16:23,090","00:16:26,702",superstore,Glenn,neutral,0.8777,0.11,0.0123,0.8777
+299,5,isn't that the store where they found a foot?,Confirm,"00:16:30,401","00:16:32,534",superstore,superstore person2,neutral,0.9366,0.0275,0.0359,0.9366
+299,12,"no, i'm going to stay here, because--",Refuse,"00:17:03,739","00:17:05,872",superstore,superstore person1,neutral,0.7338,0.1633,0.103,0.7338
+299,13,"hey, excuse me, miss.",Greet,"00:17:09,963","00:17:11,704",superstore,Glenn,neutral,0.7675,0.1629,0.0697,0.7675
+299,14,"hi, glenn.",Greet,"00:17:13,793","00:17:15,359",superstore,Cheyenne,neutral,0.746,0.2422,0.0117,0.746
+299,15,"sup, cheyenne.",Greet,"00:17:15,403","00:17:17,884",superstore,Garrett,neutral,0.8522,0.1088,0.039,0.8522
+299,17,"if you needed a raise, why didn't you come see me?",Advise,"00:17:38,469","00:17:40,863",superstore,Glenn,neutral,0.5124,0.0492,0.4384,0.5124
+299,18,"i mean, i have a discretionary fund.",Explain,"00:17:40,907","00:17:42,343",superstore,Glenn,neutral,0.7973,0.1589,0.0438,0.7973
+299,22,"nope, not one. i checked.",Oppose,"00:17:55,617","00:17:57,880",superstore,Cheyenne,neutral,0.6788,0.0889,0.2323,0.6788
+321,0,this red area here represents all the money the store spends on utilities.,Introduce,"00:18:26,343","00:18:31,131",superstore,Amy,neutral,0.8558,0.0387,0.1056,0.8558
+321,1,"amy, that is a big slice of pie.",Praise,"00:18:31,174","00:18:33,960",superstore,Jonah,neutral,0.4998,0.3758,0.1244,0.4998
+321,3,"i mean, i couldn't finish that.",Explain,"00:18:35,265","00:18:36,876",superstore,Amy,negative,0.8473,0.009,0.8473,0.1437
+321,4,"but when the store shifts over to led and motion sensors, then something happens to that slice of pie.",Introduce,"00:18:36,919","00:18:43,404",superstore,Amy,neutral,0.7992,0.0605,0.1403,0.7992
+321,5,next slide. mm.,Arrange,"00:18:43,447","00:18:44,623",superstore,Amy,neutral,0.8915,0.0928,0.0158,0.8915
+321,6,that slice gets a lot smaller.,Introduce,"00:18:44,666","00:18:47,669",superstore,Amy,neutral,0.6714,0.2422,0.0864,0.6714
+321,8,"i'm sorry, was that the donkey from  shrek?",Confirm,"00:19:01,335","00:19:03,250",superstore,superstore person1,neutral,0.5345,0.0213,0.4442,0.5345
+321,11,"that, i have to admit, is very impressive.",Praise,"00:19:20,441","00:19:23,270",superstore,superstore person1,positive,0.9535,0.9535,0.0085,0.0381
+321,12,"oh, i just--i'm sorry. i can't justify keeping her.",Apologise,"00:19:31,495","00:19:35,674",superstore,superstore person1,negative,0.8945,0.0071,0.8945,0.0984
+321,14,"very impressive, though, and very good work.",Praise,"00:19:46,772","00:19:48,991",superstore,superstore person1,positive,0.9774,0.9774,0.0048,0.0178
+321,15,i got my eye on you guys.,Leave,"00:19:50,166","00:19:51,515",superstore,superstore person1,positive,0.5292,0.5292,0.0069,0.4639
+328,0,"you know, if you buy just one more scarf, you get a free other scarf.",Introduce,"00:05:14,335","00:05:20,602",superstore,superstore person1,neutral,0.7854,0.1926,0.022,0.7854
+328,1,um...,Acknowledge,"00:05:20,645","00:05:22,038",superstore,Sandra,neutral,0.7881,0.1273,0.0846,0.7881
+335,0,"hey, feel like getting some lunch?",Invite,"00:10:52,934","00:10:55,197",superstore,Glenn,neutral,0.7097,0.2805,0.0098,0.7097
+335,1,"oh, no, i'm not really hungry.",Refuse,"00:10:55,241","00:10:58,896",superstore,superstore person1,negative,0.708,0.0204,0.708,0.2716
+335,2,people aren't buying anything anymore.,Complain,"00:10:58,940","00:11:01,203",superstore,superstore person1,negative,0.5872,0.0302,0.5872,0.3826
+335,3,"earlier i was selling a lot, but now people are returning things.",Complain,"00:11:01,247","00:11:06,382",superstore,superstore person1,neutral,0.8539,0.0808,0.0653,0.8539
+335,6,i just can't help but kind of feel like a failure as a woman.,Complain,"00:11:15,130","00:11:19,265",superstore,superstore person1,negative,0.9198,0.0061,0.9198,0.0741
+335,7,"you know, my lady parts are all dried up.",Complain,"00:11:19,308","00:11:23,878",superstore,superstore person1,negative,0.7363,0.0235,0.7363,0.2403
+335,8,my hair won't hold a perm.,Complain,"00:11:28,926","00:11:31,407",superstore,superstore person1,negative,0.8341,0.0106,0.8341,0.1553
+335,9,when is it jerusha's turn?,Complain,"00:11:31,451","00:11:33,627",superstore,superstore person1,neutral,0.9535,0.0271,0.0194,0.9535
+335,10,"oh, come on.",Comfort,"00:11:33,670","00:11:36,238",superstore,Glenn,neutral,0.5257,0.138,0.3363,0.5257
+335,11,it'll be fine. sales will pick up.,Comfort,"00:11:36,282","00:11:39,415",superstore,Glenn,positive,0.6276,0.6276,0.0251,0.3473
+335,12,"i mean, people love your scarves.",Comfort,"00:11:39,459","00:11:42,026",superstore,Glenn,positive,0.807,0.807,0.0196,0.1734
+335,14,"no, the--the same.",Oppose,"00:11:47,597","00:11:49,947",superstore,Glenn,neutral,0.6128,0.0259,0.3613,0.6128
+335,15,"look, it'll get better. i promise.",Comfort,"00:11:49,991","00:11:53,516",superstore,Glenn,positive,0.89,0.89,0.0129,0.0971
+358,0,"so, i just managed to get us a reservation tonight at the italian place with the irish name that you love.",Inform,"00:10:39,268","00:10:45,579",superstore,Jonah,positive,0.7446,0.7446,0.004,0.2514
+358,2,"it wasn't easy, by the way. they don't have a host that takes reservations, so i had to track down the owner at a spin class.",Explain,"00:10:48,799","00:10:54,065",superstore,Jonah,negative,0.8689,0.0054,0.8689,0.1257
+369,0,"it has a mouth! oh, great.",Praise,"00:00:04,874","00:00:07,311",superstore,Glenn,positive,0.9672,0.9672,0.0039,0.0289
+369,1,nobody does a fail video quite like a russian.,Taunt,"00:00:07,855","00:00:10,553",superstore,Dina,negative,0.8394,0.0162,0.8394,0.1443
+369,2,"dina, take a look. it's perfect.",Praise,"00:00:10,597","00:00:13,121",superstore,superstore person1,positive,0.9623,0.9623,0.0067,0.031
+369,3,okay.,Acknowledge,"00:00:16,211","00:00:18,039",superstore,superstore person1,neutral,0.6689,0.2585,0.0726,0.6689
+376,1,"oh, you've got to be kidding me.",Complain,"00:05:26,695","00:05:28,305",superstore,Dina,negative,0.7716,0.0665,0.7716,0.1618
+386,0,"oh, hey, amy. i need your advice.",Ask for help,"00:15:35,390","00:15:39,350",superstore,Glenn,neutral,0.6614,0.2748,0.0638,0.6614
+386,1,"yeah, right now's not the best time--",Refuse,"00:15:39,394","00:15:40,830",superstore,Amy,negative,0.8445,0.0121,0.8445,0.1434
+386,2,"yeah, i want to surprise jerusha with some baby stuff at the party that can work for a boy or girl.",Plan,"00:15:40,874","00:15:47,533",superstore,Glenn,neutral,0.495,0.4916,0.0134,0.495
+399,0,i might do it again sometime.,Plan,"00:08:59,777","00:09:01,953",superstore,Jonah,neutral,0.6708,0.3179,0.0114,0.6708
+399,2,excuse me.,Ask for help,"00:09:04,173","00:09:05,435",superstore,superstore person1,neutral,0.7152,0.1637,0.1211,0.7152
+399,3,where can i find the dog food?,Ask for help,"00:09:05,479","00:09:07,046",superstore,superstore person1,neutral,0.8808,0.0566,0.0626,0.8808
+401,0,you can't just not talk to me.,Criticize,"00:10:46,493","00:10:47,711",superstore,Amy,negative,0.4908,0.0331,0.4908,0.4761
+401,1,i'm not not talking to you.,Oppose,"00:10:47,755","00:10:49,235",superstore,Jonah,negative,0.5567,0.0279,0.5567,0.4154
+401,2,i just don't want to talk about yesterday.,Explain,"00:10:49,278","00:10:51,106",superstore,Jonah,negative,0.8314,0.0096,0.8314,0.159
+401,5,"uh, okay.",Acknowledge,"00:10:54,718","00:10:55,763",superstore,Amy,neutral,0.7483,0.1808,0.0709,0.7483
+401,6,i got two minutes until my break. go.,Inform,"00:11:13,172","00:11:15,565",superstore,Jonah,neutral,0.7161,0.2535,0.0304,0.7161
+401,10,"hi, adam.",Greet,"00:11:33,714","00:11:35,194",superstore,Amy,neutral,0.6097,0.3776,0.0128,0.6097
+401,11,"hey, adam. uh, congratulations.",Greet,"00:11:37,544","00:11:40,242",superstore,Jonah,positive,0.97,0.97,0.0025,0.0275
+401,12,"thanks, man.",Thank,"00:11:40,286","00:11:41,678",superstore,Adam,positive,0.9157,0.9157,0.0089,0.0754
+401,13,congratulations on what?,Doubt,"00:11:41,722","00:11:43,332",superstore,Adam,neutral,0.819,0.1414,0.0395,0.819
+401,14,uh. so what are you doing here?,Care,"00:11:48,468","00:11:50,774",superstore,Amy,neutral,0.8836,0.0192,0.0972,0.8836
+401,15,you left a message saying we needed to talk in person.,Explain,"00:11:50,818","00:11:53,299",superstore,Adam,neutral,0.8536,0.0264,0.1201,0.8536
+401,16,"i meant, like, after work.",Explain,"00:11:53,342","00:11:54,952",superstore,Amy,neutral,0.8897,0.067,0.0433,0.8897
+401,17,you said it was urgent. i needed batteries anyways.,Explain,"00:11:54,996","00:11:57,520",superstore,Adam,neutral,0.6834,0.082,0.2347,0.6834
+401,18,so i thought since you get a discount.,Explain,"00:11:57,564","00:11:59,174",superstore,Adam,neutral,0.8654,0.1043,0.0303,0.8654
+401,19,"well, i can't really use my discount on friends, so--",Refuse,"00:11:59,218","00:12:02,264",superstore,Amy,negative,0.4952,0.032,0.4952,0.4728
+401,21,"yo, amy. i left that baby stuff by your locker.",Inform,"00:12:06,573","00:12:08,705",superstore,Bo,neutral,0.5663,0.0311,0.4025,0.5663
+401,22,that guy's got great timing.,Praise,"00:12:11,491","00:12:13,014",superstore,Jonah,positive,0.9533,0.9533,0.0074,0.0393
+401,23,"no, don't worry. it's--it's yours.",Comfort,"00:12:21,240","00:12:23,285",superstore,Amy,neutral,0.58,0.3517,0.0683,0.58
+401,24,"okay, good. what?",Doubt,"00:12:23,329","00:12:26,070",superstore,Adam,positive,0.6775,0.6775,0.0151,0.3074
+401,25,yep. surprise.,Agree,"00:12:26,114","00:12:28,203",superstore,Amy,neutral,0.5181,0.4276,0.0543,0.5181
+401,26,i'm sorry. how did this even--,Doubt,"00:12:28,247","00:12:30,074",superstore,Adam,negative,0.8811,0.008,0.8811,0.1108
+401,30,"this is--this is alex, our beverage rep.",Introduce,"00:12:44,698","00:12:47,918",superstore,Amy,neutral,0.8296,0.1576,0.0128,0.8296
+401,31,"or i mean, and other things, but we just haven't really discussed labels.",Explain,"00:12:47,962","00:12:50,791",superstore,Amy,neutral,0.7179,0.0212,0.2609,0.7179
+401,32,"no, no, no, no. you're fine where you are.",Prevent,"00:12:52,551","00:12:53,944",superstore,Amy,neutral,0.5049,0.4158,0.0793,0.5049
+401,34,"no, this is my ex-husband.",Introduce,"00:12:58,978","00:13:00,501",superstore,Amy,negative,0.5634,0.0307,0.5634,0.4059
+401,35,and we're having a baby together.,Inform,"00:13:00,544","00:13:02,111",superstore,Adam,neutral,0.6658,0.3232,0.011,0.6658
+427,0,"hi, i am interested in your decision-making process for new products.",Inform,"00:14:08,782","00:14:12,742",superstore,Marcus,positive,0.5564,0.5564,0.0066,0.437
+427,3,"i am the founder and ceo of boob cheese, cheese from humans.",Introduce,"00:14:17,443","00:14:21,403",superstore,Marcus,neutral,0.7068,0.2841,0.009,0.7068
+432,0,so are we okay?,Care,"00:20:05,591","00:20:08,811",superstore,Jonah,neutral,0.8639,0.0565,0.0796,0.8639
+432,2,"uh, why don't we just start over?",Advise,"00:20:11,771","00:20:14,991",superstore,Amy,neutral,0.7117,0.0201,0.2682,0.7117
+440,0,look what i found over in menswear.,Inform,"00:09:34,575","00:09:37,211",superstore,Glenn,neutral,0.6872,0.2807,0.0321,0.6872
+440,1,a good old pair of american blue jeans pants.,Introduce,"00:09:37,211","00:09:40,748",superstore,Glenn,positive,0.6219,0.6219,0.0142,0.364
+440,3,you guys are way too into brunch.,Taunt,"00:09:57,330","00:09:59,933",superstore,Nico,negative,0.6328,0.0473,0.6328,0.3199
+440,5,what are you-what are you talking about?,Care,"00:10:04,037","00:10:05,206",superstore,Jonah,neutral,0.8051,0.0432,0.1517,0.8051
+440,9,"are you--mateo, you're an american citizen, right?",Confirm,"00:10:11,679","00:10:14,882",superstore,Jonah,neutral,0.8937,0.0853,0.021,0.8937
+440,10,"oh, just 'cause i'm asian, i can't be a citizen?",Doubt,"00:10:14,882","00:10:17,985",superstore,Nico,negative,0.5318,0.0165,0.5318,0.4517
+440,11,"no, no, i'm-i'm sorry.",Apologise,"00:10:17,985","00:10:19,353",superstore,Jonah,negative,0.7912,0.0186,0.7912,0.1901
+440,12,"it's just that i've read about so many situations where parents bring their kids into the country illegally, and then, you know, they don't even tell them that they're undocumented.",Explain,"00:10:19,353","00:10:26,527",superstore,Jonah,negative,0.7893,0.0062,0.7893,0.2045
+440,14,the...green card store?,Doubt,"00:10:31,131","00:10:33,567",superstore,Jonah,neutral,0.9154,0.0414,0.0432,0.9154
+440,15,"yeah, they sell green cards and knockoff handbags and bootleg  spider-man  dvds.",Introduce,"00:10:33,567","00:10:38,939",superstore,Nico,neutral,0.7607,0.1675,0.0718,0.7607
+453,0,excuse me.,Greet,"00:02:09,930","00:02:11,765",superstore,Jeff,neutral,0.7152,0.1637,0.1211,0.7152
+453,1,"hi, i'm jeff sutton. i'm the district manager.",Introduce,"00:02:11,799","00:02:13,801",superstore,Jeff,neutral,0.7722,0.2194,0.0085,0.7722
+453,2,could i see some id?,Confirm,"00:02:13,834","00:02:15,803",superstore,Dina,neutral,0.9203,0.0494,0.0304,0.9203
+453,3,you photograph terribly. never model.,Taunt,"00:02:20,941","00:02:22,910",superstore,Dina,negative,0.9245,0.0093,0.9245,0.0662
+453,5,"dina fox, assistant manager.",Introduce,"00:02:24,177","00:02:25,913",superstore,Dina,neutral,0.9397,0.0456,0.0147,0.9397
+453,9,"okay, i'm gonna have to let corporate know about that.",Inform,"00:02:35,188","00:02:39,727",superstore,Jeff,neutral,0.8383,0.117,0.0447,0.8383
+453,11,"no, thank you.",Prevent,"00:02:46,717","00:02:47,851",superstore,Jeff,neutral,0.5735,0.3759,0.0506,0.5735
+453,12,no push-ups are necessary today for this.,Prevent,"00:02:47,635","00:02:49,470",superstore,Jeff,negative,0.5149,0.0843,0.5149,0.4008
+453,13,maybe just run outside and grab whoever's in charge and ask them to come in for a meeting?,Advise,"00:02:49,803","00:02:53,607",superstore,Jeff,neutral,0.9213,0.0352,0.0435,0.9213
+453,14,of course.,Agree,"00:02:53,641","00:02:54,675",superstore,Dina,neutral,0.7024,0.2326,0.0649,0.7024
+453,15,"i mean, that's what an assistant manager does, right?",Confirm,"00:02:54,708","00:02:56,810",superstore,Dina,neutral,0.8842,0.0511,0.0647,0.8842
+453,17,"oh, hi.",Greet,"00:03:03,551","00:03:04,852",superstore,Jeff,positive,0.6535,0.6535,0.0127,0.3338
+454,0,i'm here to talk to the heat.,Inform,"00:03:12,092","00:03:13,727",superstore,Dina,neutral,0.8377,0.0911,0.0712,0.8377
+454,1,district manager jeff sutton wants a meeting.,Inform,"00:03:15,095","00:03:17,297",superstore,Dina,neutral,0.9288,0.0506,0.0206,0.9288
+454,2,"okay, yeah. we'll talk.",Agree,"00:03:17,330","00:03:19,667",superstore,Amy,neutral,0.7566,0.2216,0.0217,0.7566
+454,3,"all right, break room, ten minutes.",Inform,"00:03:21,802","00:03:24,304",superstore,Dina,neutral,0.7664,0.2226,0.011,0.7664
+454,4,if you're not there by then...,Warn,"00:03:24,337","00:03:26,840",superstore,Dina,negative,0.5153,0.0197,0.5153,0.4649
+454,7,"why not try to get more than glenn's job back, right?",Advise,"00:03:38,185","00:03:40,854",superstore,Jonah,neutral,0.7174,0.0221,0.2604,0.7174
+454,9,we're not on strike.,Oppose,"00:03:42,022","00:03:43,090",superstore,Amy,neutral,0.7459,0.0477,0.2064,0.7459
+454,11,"why not ask for things like-like, uh, better health insurance?",Advise,"00:03:46,093","00:03:49,997",superstore,Jonah,neutral,0.6324,0.0484,0.3192,0.6324
+454,12,"and we don't get paid for overtime, even when we work overtime.",Complain,"00:03:50,030","00:03:52,966",superstore,Sandra,negative,0.6455,0.019,0.6455,0.3356
+454,14,we need to get glenn's job back.,Inform,"00:04:06,814","00:04:08,916",superstore,Amy,neutral,0.5857,0.0423,0.372,0.5857
+462,0,"hey, how's the rat coming?",Care,"00:11:27,720","00:11:29,689",superstore,Amy,neutral,0.7968,0.0611,0.142,0.7968
+462,1,i just gotta hook it up to the valve.,Plan,"00:11:30,823","00:11:32,759",superstore,Jonah,neutral,0.8466,0.1156,0.0378,0.8466
+462,2,"because the news just got here, and i really want us to look professional.",Explain,"00:11:35,728","00:11:38,765",superstore,Amy,neutral,0.5409,0.3882,0.0708,0.5409
+462,3,"i'm gonna have you wait in your car, okay?",Arrange,"00:11:40,633","00:11:42,602",superstore,Amy,neutral,0.8312,0.139,0.0298,0.8312
+471,0,you stuck it out as long as you could.,Comfort,"00:18:57,504","00:18:59,606",superstore,Amy,positive,0.7164,0.7164,0.0273,0.2563
+471,1,you're one of the good ones.,Praise,"00:18:59,639","00:19:00,807",superstore,Amy,positive,0.9556,0.9556,0.0099,0.0344
+471,2,"yeah, it was tough, but principles.",Emphasize,"00:19:00,840","00:19:04,110",superstore,Nico,negative,0.4838,0.1315,0.4838,0.3847
+476,0,it's just so nice to hear that you actually wanna listen to our concerns.,Thank,"00:02:27,014","00:02:30,851",superstore,Amy,positive,0.9541,0.9541,0.0085,0.0374
+476,1,i'd just like to take a walk around.,Leave,"00:02:35,856","00:02:37,525",superstore,Jeff,neutral,0.6498,0.3346,0.0156,0.6498
+476,2,observe how things work. we'll meet later and discuss ways that we can all improve.,Leave,"00:02:37,558","00:02:41,695",superstore,Jeff,neutral,0.7469,0.2031,0.05,0.7469
+476,3,"oh, sorry, did you just say,  we can all  improve?",Confirm,"00:02:41,729","00:02:45,699",superstore,Amy,neutral,0.5778,0.0667,0.3555,0.5778
+476,4,"sure, but... everything is a two-way street.",Agree,"00:02:49,069","00:02:52,039",superstore,Jeff,neutral,0.6486,0.0502,0.3011,0.6486
+476,6,"you need both, you know?",Advise,"00:02:56,710","00:02:57,778",superstore,Jonah,neutral,0.7857,0.1477,0.0667,0.7857
+476,8,"yeah, so here's what i'd like to do.",Agree,"00:03:04,752","00:03:06,420",superstore,Jeff,positive,0.5421,0.5421,0.0078,0.4501
+476,11,how about they stop limiting our hours or docking our pay for bathroom breaks?,Complain,"00:03:21,034","00:03:26,106",superstore,Amy,negative,0.7706,0.0088,0.7706,0.2206
+476,12,we are not the ones who need to improve here.,Oppose,"00:03:26,139","00:03:28,141",superstore,Amy,negative,0.7696,0.0124,0.7696,0.2179
+476,16,let's do that today.,Arrange,"00:03:51,064","00:03:52,900",superstore,Amy,positive,0.5552,0.5552,0.0114,0.4333
+476,17,"okay, well, let's just be on our game, okay?",Advise,"00:03:56,870","00:03:58,939",superstore,Amy,neutral,0.6499,0.3024,0.0477,0.6499
+476,18,"okay, you got it.",Agree,"00:03:58,972","00:04:01,108",superstore,Jonah,neutral,0.6232,0.3409,0.0359,0.6232
+476,19,"attention cloud 9 shoppers, beef products from cloud 9 ranch are now 80% off, but maybe ask yourself why we would do that.",Inform,"00:04:01,141","00:04:07,815",superstore,Garrett,neutral,0.7298,0.1393,0.1309,0.7298
+480,0,"okay, we need to keep the line moving.",Inform,"00:05:59,960","00:06:01,795",superstore,Amy,neutral,0.8248,0.1317,0.0434,0.8248
+480,2,"uh, you can just say  hangry  now.",Joke,"00:06:04,164","00:06:05,999",superstore,Marcus,neutral,0.6281,0.0353,0.3366,0.6281
+480,3,it's a new word. my friend's cousin made it up.,Introduce,"00:06:06,033","00:06:08,135",superstore,Marcus,neutral,0.7446,0.0453,0.2101,0.7446
+480,4,"i'll take rolls, veggies, and condiments.",Plan,"00:06:09,803","00:06:12,005",superstore,Amy,neutral,0.8,0.1751,0.0249,0.8
+480,6,"definitely. i'm a quick study, so--",Flaunt,"00:06:23,917","00:06:26,053",superstore,Marcus,positive,0.7243,0.7243,0.0068,0.2689
+480,7,"well, maybe i should do-  marcus, that looks really bad.",Care,"00:06:28,255","00:06:33,060",superstore,Amy,negative,0.9357,0.0051,0.9357,0.0592
+480,11,you don't know?,Doubt,"00:06:47,841","00:06:50,143",superstore,Amy,neutral,0.659,0.0267,0.3143,0.659
+480,12,why don't you check?,Advise,"00:06:50,177","00:06:52,045",superstore,Amy,neutral,0.6837,0.0166,0.2997,0.6837
+480,13,"we just need to put it in a cold, air-tight container, we'll get it to the hospital, they're reattach it.",Plan,"00:07:11,231","00:07:15,836",superstore,Amy,neutral,0.8083,0.0939,0.0977,0.8083
+480,14,mm-hmm.,Acknowledge,"00:07:18,171","00:07:20,040",superstore,Amy,neutral,0.834,0.1096,0.0564,0.834
+484,0,"everyone's gonna wanna see photos of the baby, so...",Explain,"00:10:25,358","00:10:28,528",superstore,Cheyenne,neutral,0.7554,0.2103,0.0343,0.7554
+484,1,"okay, quick drive to the hospital.",Arrange,"00:10:31,264","00:10:34,301",superstore,Amy,neutral,0.7834,0.1389,0.0777,0.7834
+493,2,why do you care if people like you?,Doubt,"00:16:34,961","00:16:36,696",superstore,Dina,negative,0.6618,0.0175,0.6618,0.3207
+493,3,"don't try to flip this, okay?",Prevent,"00:16:38,431","00:16:39,632",superstore,Jonah,negative,0.5384,0.0151,0.5384,0.4465
+494,0,i am willing to take that chance.,Inform,"00:17:09,562","00:17:11,798",superstore,Amy,positive,0.7065,0.7065,0.0108,0.2827
+494,1,do you think i'm a memorable person?,Asking for opinions,"00:17:11,831","00:17:13,533",superstore,Nico,neutral,0.7658,0.1973,0.0369,0.7658
+494,2,can you please stop asking questions and just go find the thumb?,Ask for help,"00:17:13,566","00:17:16,102",superstore,Amy,negative,0.6837,0.0173,0.6837,0.299
+508,1,okay. i got it.,Acknowledge,"00:10:21,304","00:10:22,839",superstore,Amy,neutral,0.6531,0.3033,0.0436,0.6531
+508,2,i'll clean it up.,Plan,"00:10:22,872","00:10:24,641",superstore,Amy,neutral,0.7262,0.1478,0.126,0.7262
+508,4,"oh, hey, babe, what's up?",Care,"00:10:35,318","00:10:36,419",superstore,Amy,positive,0.569,0.569,0.007,0.424
+516,0,"okay, everybody calm down.",Comfort,"00:15:07,607","00:15:09,108",superstore,Dina,neutral,0.6109,0.2724,0.1167,0.6109
+516,1,it's just an open carry protest.,Inform,"00:15:09,141","00:15:11,010",superstore,Dina,neutral,0.618,0.039,0.343,0.618
+516,2,gun owners are just exercising their second amendment rights.,Inform,"00:15:11,043","00:15:13,546",superstore,Dina,neutral,0.5652,0.0461,0.3887,0.5652
+516,4,they are equally as dangerous.,Warn,"00:15:18,885","00:15:20,420",superstore,Garrett,negative,0.859,0.01,0.859,0.131
+516,6,"no, he doesn't get to win.",Refuse,"00:15:34,601","00:15:36,369",superstore,Amy,negative,0.7379,0.0191,0.7379,0.2429
+516,9,"oh, my god, just bang already.",Complain,"00:15:42,141","00:15:43,109",superstore,Nico,positive,0.5359,0.5359,0.1849,0.2792
+516,11,gross.,Complain,"00:15:44,577","00:15:45,545",superstore,Jonah,negative,0.877,0.0158,0.877,0.1072
+516,12,"we're all feeling emotional, but we're gonna get through this safely together.",Comfort,"00:15:47,046","00:15:52,652",superstore,Glenn,positive,0.6137,0.6137,0.0616,0.3246
+516,13,and then we can go home to our loved ones.,Comfort,"00:15:52,685","00:15:55,455",superstore,Glenn,positive,0.7897,0.7897,0.006,0.2043
+516,15,they got the same brain-to-body ratio as humans.,Inform,"00:16:07,066","00:16:09,469",superstore,Garrett,neutral,0.7628,0.1167,0.1204,0.7628
+525,0,that's my baby sleeping.,Introduce,"00:03:42,105","00:03:44,074",superstore,Cheyenne,neutral,0.5974,0.3327,0.0699,0.5974
+525,1,sleeping.,Introduce,"00:03:45,208","00:03:46,777",superstore,Cheyenne,neutral,0.7972,0.1089,0.0939,0.7972
+525,3,"oh. oh, my gosh, this next one's kind of funny.",Praise,"00:03:51,114","00:03:54,885",superstore,Cheyenne,positive,0.9409,0.9409,0.0072,0.0519
+525,4,"especially you, garrett, since your brand is telling it like it is.",Emphasize,"00:03:59,056","00:04:02,192",superstore,Nico,positive,0.6034,0.6034,0.02,0.3766
+525,5,"oh, thank you for noticing.",Thank,"00:04:02,225","00:04:03,193",superstore,Garrett,positive,0.8558,0.8558,0.0112,0.133
+525,7,no.,Oppose,"00:04:15,873","00:04:16,840",superstore,Nico,neutral,0.6484,0.1631,0.1885,0.6484
+525,8,i am so sorry.,Apologise,"00:04:16,874","00:04:17,908",superstore,Sandra,negative,0.8231,0.0155,0.8231,0.1614
+525,9,why do you think he's into you?,Doubt,"00:04:19,977","00:04:22,412",superstore,Garrett,neutral,0.5777,0.0197,0.4026,0.5777
+525,10,"ooh, jeff is slutty.",Taunt,"00:04:34,892","00:04:37,027",superstore,Garrett,negative,0.4683,0.1341,0.4683,0.3976
+525,13,"no, that wasn't it.",Oppose,"00:04:49,139","00:04:50,140",superstore,Nico,negative,0.7224,0.0144,0.7224,0.2632
+539,1,i gotta stop by the hotel first.,Plan,"00:16:46,125","00:16:47,894",superstore,Jeff,neutral,0.9068,0.0435,0.0497,0.9068
+539,3,"so that's-and after that, though, i was gonna hit the new italian place.",Plan,"00:16:51,698","00:16:57,169",superstore,Jeff,neutral,0.885,0.1071,0.008,0.885
+539,5,"no, i was just wondering if you wanted to get dinner.",Invite,"00:17:02,374","00:17:05,144",superstore,Jeff,neutral,0.9061,0.0527,0.0412,0.9061
+539,6,"no, i mean, like, take you out to dinner to the italian place that i just mentioned.",Explain,"00:17:09,048","00:17:14,053",superstore,Jeff,neutral,0.8881,0.0813,0.0306,0.8881
+539,7,you're asking me out on a date?,Confirm,"00:17:16,923","00:17:18,190",superstore,Nico,neutral,0.9331,0.0387,0.0281,0.9331
+539,8,uh-huh.,Acknowledge,"00:17:18,224","00:17:19,191",superstore,Jeff,neutral,0.8139,0.0994,0.0867,0.8139
+539,13,"sure, why not?",Agree,"00:17:34,240","00:17:35,274",superstore,Nico,neutral,0.8005,0.1511,0.0483,0.8005
+539,14,great.,Praise,"00:17:35,307","00:17:36,776",superstore,Jeff,positive,0.8403,0.8403,0.0204,0.1393
+539,15,"oh, my god, i cannot wait to tell garrett that i was right about this.",Flaunt,"00:17:36,809","00:17:39,946",superstore,Nico,positive,0.9671,0.9671,0.0068,0.0261
+556,0,"oh, that's okay.",Comfort,"00:14:12,384","00:14:13,585",superstore,Cheyenne,positive,0.6879,0.6879,0.0168,0.2953
+556,2,"sure, i'll miss you.",Leave,"00:14:20,292","00:14:21,660",superstore,superstore person4,neutral,0.4762,0.4204,0.1034,0.4762
+556,3,thanks.,Thank,"00:14:21,693","00:14:22,861",superstore,Amy,positive,0.7209,0.7209,0.0209,0.2582
+556,4,you cannot go out with that guy.,Inform,"00:14:27,633","00:14:28,900",superstore,Amy,negative,0.8362,0.0143,0.8362,0.1495
+556,5,and because he was your teacher.,Explain,"00:14:31,837","00:14:33,405",superstore,Amy,neutral,0.7259,0.0569,0.2173,0.7259
+556,6,do you really need another reason?,Doubt,"00:14:33,439","00:14:34,673",superstore,Amy,neutral,0.6133,0.0301,0.3566,0.6133
+556,8,"no, it's terrible.",Oppose,"00:14:41,580","00:14:42,814",superstore,Amy,negative,0.9262,0.0095,0.9262,0.0643
+556,10,"i'm probably just a little intimidated by his talent, and his looks, and, you know, his face.",Explain,"00:14:47,453","00:14:53,492",superstore,Amy,negative,0.483,0.0487,0.483,0.4683
+556,11,he's the whole package.,Praise,"00:14:53,525","00:14:55,494",superstore,Amy,positive,0.8518,0.8518,0.0083,0.1399
+556,12,"oh, that's really nice of you to say.",Praise,"00:14:55,527","00:14:57,796",superstore,Cheyenne,positive,0.9468,0.9468,0.0211,0.0321
+556,14,"i'm sorry, what?",Care,"00:14:59,731","00:15:01,533",superstore,Amy,negative,0.7094,0.0126,0.7094,0.278
+556,15,bo doesn't like me?,Doubt,"00:15:01,567","00:15:02,934",superstore,Amy,negative,0.6302,0.0119,0.6302,0.3578
+556,16,"yeah, he says you're a poser.",Agree,"00:15:02,968","00:15:05,404",superstore,Cheyenne,negative,0.8469,0.0155,0.8469,0.1376
+556,18,he really called me a poser?,Confirm,"00:15:17,983","00:15:19,751",superstore,Amy,negative,0.9104,0.0055,0.9104,0.084
+556,19,"yeah, a big one.",Agree,"00:15:19,785","00:15:21,653",superstore,Cheyenne,neutral,0.4601,0.4209,0.119,0.4601
+569,0,"well, it's halloween, so everything's kind of out of the ordinary.",Explain,"00:04:46,554","00:04:49,757",superstore,Janet,positive,0.6036,0.6036,0.0168,0.3796
+569,1,it's janet.,Explain,"00:04:52,593","00:04:54,294",superstore,Janet,neutral,0.9075,0.0637,0.0288,0.9075
+576,0,i have to be home in an hour to trick-or-treat with emma.,Plan,"00:10:06,907","00:10:09,176",superstore,Amy,neutral,0.7982,0.1831,0.0187,0.7982
+576,1,don't tell dina.,Inform,"00:10:19,687","00:10:22,222",superstore,Amy,neutral,0.4944,0.0244,0.4812,0.4944
+576,3,smart.,Praise,"00:10:23,691","00:10:25,593",superstore,Garrett,neutral,0.5368,0.4026,0.0606,0.5368
+588,0,hey. i'm just reminding everyone to vote.,Inform,"00:02:19,990","00:02:21,825",superstore,Dina,neutral,0.6804,0.2999,0.0197,0.6804
+588,1,we want a 100% employee turnout.,Inform,"00:02:21,859","00:02:23,927",superstore,Dina,neutral,0.6419,0.2833,0.0748,0.6419
+588,2,a lot of people died so you could vote.,Inform,"00:02:23,961","00:02:25,629",superstore,Dina,negative,0.8458,0.0076,0.8458,0.1465
+588,3,"also, a lot of horses died.",Inform,"00:02:25,663","00:02:27,665",superstore,Dina,negative,0.9139,0.0056,0.9139,0.0805
+588,5,"oh, i'm not 18 yet.",Inform,"00:02:29,567","00:02:30,934",superstore,Cheyenne,neutral,0.7047,0.076,0.2192,0.7047
+588,6,"you know, it's funny. i can drink, but i can't vote.",Inform,"00:02:30,968","00:02:34,605",superstore,Cheyenne,neutral,0.5158,0.1503,0.3339,0.5158
+588,7,"well, i'll be definitely getting my vote on.",Inform,"00:02:34,638","00:02:37,007",superstore,Nico,neutral,0.5097,0.4718,0.0186,0.5097
+588,9,"okay, good.",Acknowledge,"00:02:38,676","00:02:39,643",superstore,Dina,positive,0.8718,0.8718,0.0127,0.1155
+588,10,"also, voting time is unpaid.",Inform,"00:02:39,677","00:02:41,879",superstore,Dina,negative,0.5735,0.0139,0.5735,0.4126
+588,11,nobody paid those horses to die.,Leave,"00:02:41,912","00:02:43,781",superstore,Dina,negative,0.8335,0.0109,0.8335,0.1555
+588,12,"cheyenne, can you keep a secret?",Ask for help,"00:02:45,949","00:02:47,718",superstore,Nico,neutral,0.8235,0.0292,0.1473,0.8235
+588,14,"okay.   a few months ago, i found out that i'm actually undocumented.",Inform,"00:02:49,853","00:02:57,628",superstore,Nico,neutral,0.853,0.0643,0.0827,0.853
+588,15,okay.,Acknowledge,"00:02:59,697","00:03:02,633",superstore,Cheyenne,neutral,0.6689,0.2585,0.0726,0.6689
+588,17,it means that i'm an illegal alien.,Explain,"00:03:04,367","00:03:07,771",superstore,Nico,negative,0.6357,0.0133,0.6357,0.3509
+588,18,"no, i'm-i'm human, who happens to live in the country illegally.",Explain,"00:03:08,939","00:03:14,778",superstore,Nico,neutral,0.4953,0.0208,0.4838,0.4953
+588,19,oh. that's your secret?,Taunt,"00:03:14,812","00:03:17,147",superstore,Cheyenne,neutral,0.7256,0.039,0.2354,0.7256
+588,21,wait. you know about that?,Care,"00:03:19,817","00:03:22,586",superstore,Nico,neutral,0.9168,0.0193,0.0639,0.9168
+588,22,"yeah, but don't worry.",Comfort,"00:03:22,620","00:03:23,587",superstore,Cheyenne,neutral,0.6403,0.2714,0.0883,0.6403
+588,23,"i only told my baby, and she's not gonna tell anybody.",Comfort,"00:03:23,621","00:03:26,924",superstore,Cheyenne,neutral,0.5333,0.1034,0.3633,0.5333
+588,25,"oh, you can't just get one of those  i voted  stickers and say that you voted?",Advise,"00:03:34,632","00:03:39,670",superstore,Cheyenne,neutral,0.6111,0.0259,0.363,0.6111
+588,26,oh. yeah. right.,Agree,"00:03:39,703","00:03:42,773",superstore,Nico,neutral,0.521,0.4191,0.0599,0.521
+588,27,you are so much smarter than what i tell people.,Praise,"00:03:44,708","00:03:47,344",superstore,Nico,positive,0.7076,0.7076,0.068,0.2244
+588,28,"aww, thank you.",Thank,"00:03:47,377","00:03:49,680",superstore,Cheyenne,positive,0.9518,0.9518,0.012,0.0362
+588,29,"so, do you love jeff?",Care,"00:03:49,713","00:03:52,683",superstore,Cheyenne,neutral,0.8611,0.1241,0.0148,0.8611
+588,30,shut up. i don't know. maybe.,Leave,"00:03:52,716","00:03:55,085",superstore,Nico,negative,0.5475,0.0321,0.5475,0.4203
+590,0,it's totally slanted.,Introduce,"00:05:12,763","00:05:14,231",superstore,Amy,negative,0.7939,0.015,0.7939,0.191
+590,1,"they're just pushing the pro-business, anti-worker candidates.",Introduce,"00:05:14,264","00:05:17,034",superstore,Amy,negative,0.6534,0.0176,0.6534,0.329
+590,2,what? a corporation doing something unethical?,Doubt,"00:05:17,067","00:05:20,704",superstore,Garrett,negative,0.7929,0.0083,0.7929,0.1988
+590,3,to protect its interests?,Doubt,"00:05:20,738","00:05:22,039",superstore,Garrett,neutral,0.7562,0.0485,0.1953,0.7562
+590,7,"hey, marcus?",Greet,"00:05:26,243","00:05:27,811",superstore,Amy,neutral,0.8915,0.0953,0.0132,0.8915
+590,8,"he's pro-freedom and anti-bad guys, and those are two things i can get behind.",Explain,"00:05:29,980","00:05:34,785",superstore,Marcus,positive,0.7264,0.7264,0.0266,0.2471
+590,9,"hey, are we still on for drinks tonight?",Invite,"00:05:34,818","00:05:36,920",superstore,Marcus,neutral,0.9278,0.0675,0.0046,0.9278
+590,10,"well, we'll figure it out later.",Leave,"00:05:39,089","00:05:40,824",superstore,Marcus,neutral,0.7023,0.0462,0.2515,0.7023
+590,12,"no, never mind. it's stupid.",Oppose,"00:05:49,099","00:05:50,734",superstore,Amy,negative,0.9088,0.0106,0.9088,0.0806
+590,13,"no, i'm gonna say it.",Oppose,"00:05:50,768","00:05:52,169",superstore,Amy,neutral,0.7236,0.086,0.1905,0.7236
+590,14,we should make our own pamphlet with the truth.,Advise,"00:05:52,202","00:05:55,806",superstore,Amy,neutral,0.8483,0.0679,0.0838,0.8483
+590,15,ooh.,Acknowledge,"00:05:55,839","00:05:56,807",superstore,Jonah,neutral,0.7461,0.1626,0.0913,0.7461
+590,16,a rogue pamphlet?,Doubt,"00:05:56,840","00:05:59,176",superstore,Garrett,neutral,0.8069,0.0266,0.1665,0.8069
+590,17,"you're crazy, lady.",Oppose,"00:05:59,209","00:06:00,744",superstore,Garrett,negative,0.8919,0.0175,0.8919,0.0906
+590,18,"i think that's a great idea, and i have layout experience.",Praise,"00:06:00,778","00:06:03,847",superstore,Jonah,positive,0.9816,0.9816,0.0038,0.0146
+590,20,everyone's busy.,Complain,"00:06:17,995","00:06:19,863",superstore,Marcus,neutral,0.6443,0.0949,0.2608,0.6443
+599,2,surprise!,Greet,"00:14:12,869","00:14:14,471",superstore,superstore person1,positive,0.8288,0.8288,0.0055,0.1657
+599,3,"oh, hey. hi.",Greet,"00:14:14,504","00:14:16,773",superstore,Jonah,positive,0.7208,0.7208,0.0129,0.2663
+599,4,you said you'd help me pick out some towels.,Explain,"00:14:18,275","00:14:20,977",superstore,superstore person1,neutral,0.847,0.1033,0.0497,0.847
+599,5,"oh, hi. i'm naomi.",Greet,"00:14:21,010","00:14:22,779",superstore,superstore person1,neutral,0.5947,0.3827,0.0227,0.5947
+599,6,"oh, naomi, this is amy. she's my boss.",Introduce,"00:14:22,812","00:14:25,715",superstore,Jonah,positive,0.5027,0.5027,0.0254,0.4719
+599,7,it's nice to meet you.,Greet,"00:14:30,953","00:14:31,921",superstore,superstore person1,positive,0.9538,0.9538,0.0037,0.0425
+599,8,you too. as well.,Greet,"00:14:31,954","00:14:34,757",superstore,Amy,neutral,0.6239,0.3582,0.0178,0.6239
+599,9,yeah.,Acknowledge,"00:14:35,825","00:14:36,893",superstore,Amy,neutral,0.7128,0.193,0.0942,0.7128
+599,10,naomi works the cheese booth at the farmers market by my house.,Introduce,"00:14:36,926","00:14:41,531",superstore,Jonah,neutral,0.9074,0.0849,0.0077,0.9074
+599,11,"yes, the cheese booth, not the soap booth.",Oppose,"00:14:41,564","00:14:43,600",superstore,superstore person1,neutral,0.7714,0.1168,0.1118,0.7714
+599,14,so do you have time now?,Invite,"00:14:53,075","00:14:55,745",superstore,superstore person1,neutral,0.9483,0.0411,0.0105,0.9483
+599,15,yeah. of course that's cool.,Agree,"00:15:01,918","00:15:03,753",superstore,Amy,positive,0.9237,0.9237,0.0089,0.0674
+599,16,"wow, a new apartment. a new man.",Praise,"00:15:03,786","00:15:06,789",superstore,Amy,positive,0.9649,0.9649,0.0033,0.0318
+599,18,yeah. thanks.,Thank,"00:15:08,891","00:15:11,528",superstore,superstore person1,positive,0.782,0.782,0.0085,0.2095
+599,19,okay. all right.,Leave,"00:15:13,062","00:15:14,964",superstore,Jonah,neutral,0.5374,0.4398,0.0228,0.5374
+600,1,rats gave birth in the nacho cheese.,Inform,"00:15:33,383","00:15:36,586",superstore,superstore person1,neutral,0.6106,0.0792,0.3102,0.6106
+600,2,thank you.,Thank,"00:15:44,060","00:15:45,795",superstore,Nico,positive,0.8418,0.8418,0.0174,0.1408
+605,1,i thought we should talk about all the stuff that went on today.,Advise,"00:17:54,924","00:17:58,628",superstore,Glenn,neutral,0.8213,0.0549,0.1237,0.8213
+605,2,"yeah. actually, i was thinking the same thing.",Agree,"00:17:58,661","00:18:00,763",superstore,Dina,neutral,0.7661,0.0813,0.1526,0.7661
+612,0,i want you to stop parking in it.,Criticize,"00:01:36,364","00:01:37,331",superstore,Glenn,negative,0.5102,0.0315,0.5102,0.4583
+612,1,"excuse me. all right, thank you.",Thank,"00:01:45,439","00:01:46,474",superstore,Cheyenne,positive,0.5629,0.5629,0.0187,0.4184
+612,2,"okay, everyone. good morning!",Greet,"00:01:49,577","00:01:52,446",superstore,Glenn,positive,0.9739,0.9739,0.003,0.0231
+612,3,"let's settle down. um, 'tis the season.",Inform,"00:01:52,480","00:01:55,783",superstore,Glenn,neutral,0.8294,0.1522,0.0184,0.8294
+612,4,and i'd like to give a permanent welcome to all our new temporary workers in the light blue vests.,Inform,"00:01:55,816","00:02:02,323",superstore,Glenn,positive,0.8744,0.8744,0.0035,0.122
+612,5,"now, i haven't put all the faces to the names yet, but i do know that you are reggie and--and we now have a black todd.",Inform,"00:02:02,356","00:02:10,030",superstore,Glenn,neutral,0.9208,0.0613,0.0179,0.9208
+612,6,"uh, you'll be white todd?",Confirm,"00:02:11,665","00:02:13,634",superstore,Glenn,neutral,0.8584,0.0317,0.1099,0.8584
+612,7,"and, uh, oh, and this sweetheart here is opal, who, at 90 years old, i think is the oldest employee we've ever had.",Introduce,"00:02:13,667","00:02:21,509",superstore,Glenn,positive,0.9254,0.9254,0.0044,0.0702
+612,8,"oh, and lastly, let's give a big cloud 9 welcome to amy's better half, adam dubanowski.",Introduce,"00:02:24,478","00:02:30,684",superstore,Glenn,positive,0.9341,0.9341,0.0019,0.064
+612,10,"he means amy, not me. i'm not gay.",Explain,"00:02:44,665","00:02:48,336",superstore,Glenn,negative,0.4883,0.0339,0.4883,0.4778
+612,11,"anyway, if you have any questions about amy, come see me.",Inform,"00:02:48,369","00:02:51,071",superstore,Adam,neutral,0.8167,0.1207,0.0626,0.8167
+612,12,i've got all the dirt.,Joke,"00:02:51,104","00:02:52,306",superstore,Adam,negative,0.6142,0.0468,0.6142,0.339
+612,13,"oh, right. sorry, bean.",Apologise,"00:02:53,541","00:02:55,509",superstore,Adam,negative,0.6697,0.0289,0.6697,0.3014
+612,14,"all right, uh, moving on. tornado safety--",Inform,"00:02:55,543","00:02:57,445",superstore,Glenn,neutral,0.6335,0.3476,0.0189,0.6335
+612,15,is it because you fart a lot?,Joke,"00:03:04,452","00:03:05,753",superstore,Nico,neutral,0.5803,0.0188,0.4009,0.5803
+612,16,like this gentleman sitting next to me?,Taunt,"00:03:05,786","00:03:07,521",superstore,Nico,neutral,0.9175,0.0704,0.0121,0.9175
+612,17,"it's 'cause i'm small, okay?",Explain,"00:03:07,555","00:03:09,657",superstore,Amy,neutral,0.7127,0.1209,0.1664,0.7127
+612,20,"okay, well, any more questions?",Care,"00:03:17,565","00:03:19,367",superstore,Glenn,neutral,0.9161,0.0511,0.0327,0.9161
+615,0,it just kind of makes it hard for me to be the boss.,Complain,"00:05:01,935","00:05:04,872",superstore,Amy,negative,0.7975,0.0106,0.7975,0.1919
+615,1,"yeah, sure. no problem.",Agree,"00:05:04,905","00:05:07,074",superstore,Adam,positive,0.7874,0.7874,0.008,0.2047
+615,2,i really appreciate it.,Thank,"00:05:09,109","00:05:10,810",superstore,Amy,positive,0.949,0.949,0.0103,0.0406
+658,1,my stuffing is not what made us sick.,Oppose,"00:15:38,130","00:15:40,833",superstore,Amy,negative,0.7482,0.0173,0.7482,0.2344
+658,2,"eating the flesh off of a bird's bones, you savage.",Criticize,"00:15:45,672","00:15:47,974",superstore,Dina,negative,0.9194,0.0067,0.9194,0.074
+658,3,why are you so weird?,Doubt,"00:15:48,007","00:15:48,975",superstore,Garrett,negative,0.8851,0.0067,0.8851,0.1081
+658,4,why is everyone being so mean to each other?,Complain,"00:15:49,008","00:15:51,043",superstore,Dina,negative,0.9256,0.0057,0.9256,0.0688
+658,5,this is what black friday wants!,Inform,"00:15:56,783","00:15:58,751",superstore,Jonah,positive,0.6606,0.6606,0.045,0.2944
+658,6,that is a family recipe with a secret ingredient.,Introduce,"00:15:58,785","00:16:01,954",superstore,Amy,neutral,0.828,0.0633,0.1086,0.828
+658,7,but this is not what black friday is gonna get!,Oppose,"00:16:01,988","00:16:05,091",superstore,Jonah,negative,0.8421,0.0144,0.8421,0.1435
+658,8,"oh, cinnamon? boring.",Taunt,"00:16:05,124","00:16:07,126",superstore,Nico,negative,0.817,0.0198,0.817,0.1632
+658,9,"i have a terrible headache, mateo.",Complain,"00:16:31,618","00:16:34,521",superstore,Amy,negative,0.9162,0.0145,0.9162,0.0693
+658,10,can you please barf quieter?,Ask for help,"00:16:34,554","00:16:36,122",superstore,Amy,negative,0.4917,0.039,0.4917,0.4693
+658,11,"okay, i called corporate to ask for help, and turns out they're closed today 'cause it's a holiday.",Inform,"00:16:38,057","00:16:45,064",superstore,Glenn,neutral,0.5098,0.0433,0.4469,0.5098
+658,12,okay.,Agree,"00:16:48,435","00:16:49,636",superstore,Glenn,neutral,0.6689,0.2585,0.0726,0.6689
+658,13,"yeah, even if everyone in here felt great, we still don't have enough people to cover the floor.",Inform,"00:16:50,637","00:16:55,542",superstore,Glenn,negative,0.7594,0.0363,0.7594,0.2042
+658,14,so we just abandon the store?,Doubt,"00:16:55,575","00:16:59,512",superstore,Jonah,negative,0.5376,0.0144,0.5376,0.4481
+658,16,"wait, we're just gonna leave?",Doubt,"00:17:07,053","00:17:10,022",superstore,Garrett,neutral,0.7749,0.0331,0.192,0.7749
+658,19,"yo, i don't like working here.",Inform,"00:17:27,740","00:17:31,110",superstore,Garrett,negative,0.9339,0.0071,0.9339,0.0591
+658,20,okay.,Acknowledge,"00:17:31,143","00:17:32,479",superstore,Amy,neutral,0.6689,0.2585,0.0726,0.6689
+658,21,but it's my job.,Emphasize,"00:17:32,512","00:17:34,547",superstore,Garrett,neutral,0.6688,0.096,0.2353,0.6688
+658,22,"i do the bare minimum, but i don't do less than that.",Inform,"00:17:34,581","00:17:37,584",superstore,Garrett,neutral,0.4684,0.1323,0.3993,0.4684
+681,0,this is the best day of my life.,Praise,"00:15:16,684","00:15:20,087",superstore,Cheyenne,positive,0.9849,0.9849,0.0065,0.0086
+681,1,you just had a baby.,Joke,"00:15:20,120","00:15:21,922",superstore,Nico,neutral,0.7594,0.0461,0.1945,0.7594
+692,0,what?,Doubt,"00:06:34,287","00:06:35,823",superstore,Dina,neutral,0.6582,0.2022,0.1396,0.6582
+692,1,i really hope he dies.,Complain,"00:06:38,591","00:06:41,561",superstore,Nico,negative,0.9342,0.0089,0.9342,0.057
+700,0,what about the back? would you mind checking the back?,Confirm,"00:18:40,733","00:18:42,635",superstore,superstore person1,neutral,0.9561,0.0258,0.0182,0.9561
+700,1,"i'm sorry, there's nothing left in the back.",Apologise,"00:18:59,185","00:19:02,154",superstore,Cheyenne,negative,0.7805,0.0112,0.7805,0.2083
+700,2,"oh, thanks anyway.",Thank,"00:19:02,188","00:19:04,123",superstore,superstore person1,positive,0.9118,0.9118,0.0116,0.0766
+724,0,"um, to be clear, i don't think i can win you.",Explain,"00:19:35,909","00:19:39,079",superstore,Jonah,negative,0.8274,0.0098,0.8274,0.1628
+724,1,"i mean--and i wouldn't want to, even if i could.",Explain,"00:19:39,712","00:19:43,450",superstore,Jonah,negative,0.823,0.0101,0.823,0.1669
+724,2,i'm a little bit drunk.,Inform,"00:19:55,696","00:19:57,931",superstore,Amy,neutral,0.7729,0.1119,0.1152,0.7729
+724,3,we don't talk like that here.,Oppose,"00:20:18,085","00:20:20,187",superstore,Jonah,neutral,0.6759,0.0278,0.2963,0.6759
+728,2,so what do we do next? do we--do we call the cops?,Asking for opinions,"00:02:32,780","00:02:34,982",superstore,Jonah,neutral,0.5037,0.012,0.4843,0.5037
+728,3,do we bust her ourselves?,Confirm,"00:02:35,015","00:02:36,850",superstore,Jonah,neutral,0.8009,0.0325,0.1666,0.8009
+728,4,"easy, cagney.",Comfort,"00:02:36,884","00:02:39,052",superstore,Dina,neutral,0.6888,0.136,0.1753,0.6888
+728,11,you?,Taunt,"00:02:49,029","00:02:50,864",superstore,Dina,neutral,0.7364,0.1871,0.0765,0.7364
+728,12,"okay, yeah, you're way underqualified.",Taunt,"00:02:50,898","00:02:53,901",superstore,Dina,negative,0.8826,0.0091,0.8826,0.1082
+728,13,what do you need to be qualified?,Asking for opinions,"00:02:53,934","00:02:55,969",superstore,Jonah,neutral,0.9177,0.0459,0.0364,0.9177
+728,14,you need to watch a video.,Advise,"00:02:56,003","00:02:57,771",superstore,Dina,neutral,0.8313,0.0453,0.1234,0.8313
+757,0,some things were said that i'm sure both parties regret.,Inform,"00:09:36,669","00:09:40,440",superstore,Jonah,negative,0.779,0.0105,0.779,0.2105
+757,1,she told me to go to hell. i'm catholic.,Criticize,"00:09:40,473","00:09:42,542",superstore,Marcus,negative,0.8884,0.0073,0.8884,0.1043
+757,2,what's wrong with that? you have a nice smile.,Doubt,"00:09:45,995","00:09:47,964",superstore,Marcus,neutral,0.4082,0.3762,0.2155,0.4082
+757,3,"but you don't tell me when to smile, marcus.",Criticize,"00:09:50,450","00:09:52,519",superstore,Amy,neutral,0.6524,0.0986,0.2491,0.6524
+757,4,fine. i'm sorry if you felt offended.,Apologise,"00:09:55,888","00:09:58,325",superstore,Marcus,neutral,0.5614,0.0805,0.3581,0.5614
+757,5,i just forgot how sensitive women can be.,Taunt,"00:09:59,359","00:10:01,261",superstore,Marcus,negative,0.7769,0.015,0.7769,0.2081
+757,6,"marcus, no.",Prevent,"00:10:01,294","00:10:02,562",superstore,Jonah,negative,0.4945,0.0271,0.4945,0.4784
+757,8,"well, how's this for sensitive, marcus?",Asking for opinions,"00:10:04,331","00:10:06,199",superstore,Amy,neutral,0.833,0.0333,0.1337,0.833
+757,9,i am writing you up.,Plan,"00:10:06,233","00:10:07,634",superstore,Amy,negative,0.6013,0.0415,0.6013,0.3572
+757,10,"yeah, 'cause you were being like an uptight teacher.",Taunt,"00:10:14,207","00:10:16,309",superstore,Marcus,negative,0.5737,0.0347,0.5737,0.3915
+757,12,"more like i'm your superior at a job you used to have, marcus.",Inform,"00:10:17,677","00:10:22,449",superstore,Amy,neutral,0.6165,0.211,0.1725,0.6165
+757,13,you're fired.,Inform,"00:10:22,482","00:10:23,683",superstore,Amy,negative,0.7381,0.0223,0.7381,0.2396
+757,14,"no, no, no, no, no, no. no!",Oppose,"00:10:25,485","00:10:27,254",superstore,Jonah,negative,0.8061,0.029,0.8061,0.1649
+757,15,"and it's not  nothing,  all right?",Comfort,"00:10:30,257","00:10:32,292",superstore,Jonah,neutral,0.6735,0.2296,0.0969,0.6735
+757,16,"marcus, you're fired.",Inform,"00:10:42,569","00:10:44,237",superstore,Marcus,negative,0.9021,0.0082,0.9021,0.0897
+768,1,"that must be a real kick in the shins, huh?",Confirm,"00:04:35,543","00:04:37,745",superstore,Glenn,negative,0.8241,0.0268,0.8241,0.1492
+768,3,"i've seen, like, seven, but i'm not sure it counts, 'cause it was all at once.",Inform,"00:04:40,781","00:04:44,485",superstore,Glenn,neutral,0.7168,0.0861,0.1971,0.7168
+768,4,"oh, i'm sorry, is that offensive?",Apologise,"00:04:48,689","00:04:49,790",superstore,Glenn,negative,0.82,0.0071,0.82,0.1728
+768,5,do we say doctor now?,Asking for opinions,"00:04:49,823","00:04:51,525",superstore,Glenn,neutral,0.878,0.0289,0.0931,0.878
+768,6,only to doctors.,Inform,"00:04:51,559","00:04:52,693",superstore,superstore person1,neutral,0.7557,0.0565,0.1878,0.7557
+768,7,"hey, where should i put these cups?",Asking for opinions,"00:04:52,726","00:04:54,595",superstore,Jonah,neutral,0.9409,0.0365,0.0225,0.9409
+768,8,put them over there with the rest of them.,Arrange,"00:04:54,628","00:04:56,464",superstore,Glenn,negative,0.5517,0.0192,0.5517,0.4291
+768,9,i set up a little juice station at the entrance-sort of a healthy treat to get people in the mood.,Introduce,"00:04:56,497","00:05:02,536",superstore,Glenn,positive,0.5239,0.5239,0.0102,0.4659
+768,10,"you know, uh, juice actually isn't that healthy.",Inform,"00:05:02,570","00:05:05,773",superstore,Jonah,negative,0.8354,0.0126,0.8354,0.152
+768,11,it's like the healthiest stuff on the planet.,Inform,"00:05:08,576","00:05:10,878",superstore,Glenn,positive,0.928,0.928,0.0212,0.0509
+768,12,fruit juice is loaded with sugar.,Inform,"00:05:11,712","00:05:14,382",superstore,superstore person1,negative,0.7603,0.0248,0.7603,0.2149
+768,13,"i guess jonah's right, and i'm something else.",Agree,"00:05:16,384","00:05:19,820",superstore,Glenn,neutral,0.6931,0.1127,0.1942,0.6931
+768,14,did you guys see  babe 2: pig in the city?,Asking for opinions,"00:05:28,496","00:05:31,098",superstore,Glenn,neutral,0.8929,0.0992,0.0079,0.8929
+768,15,i seem to have wound up with two copies at my house.,Inform,"00:05:31,131","00:05:33,934",superstore,Glenn,neutral,0.7606,0.0263,0.2131,0.7606
+779,0,"we don't seem to have any training videos about not discussing abortion at work, because we just thought it was so obvious, but you guys managed to surprise us, so good job.",Inform,"00:16:20,640","00:16:30,650",superstore,Jeff,positive,0.7125,0.7125,0.0701,0.2174
+779,1,just the woman who's pregnant with your bi-racial child.,Inform,"00:16:40,126","00:16:43,530",superstore,Glenn,negative,0.5687,0.0149,0.5687,0.4165
+779,4,"wait, so you didn't knock her up?",Confirm,"00:16:54,841","00:16:56,709",superstore,Marcus,neutral,0.7461,0.0197,0.2342,0.7461
+779,5,"well, i am. i'm gay.",Inform,"00:17:02,949","00:17:05,752",superstore,Jeff,neutral,0.5601,0.0884,0.3515,0.5601
+779,7,i made it up.   i haven't been dating anyone.,Inform,"00:17:09,922","00:17:13,426",superstore,Sandra,neutral,0.6922,0.0509,0.2569,0.6922
+779,9,i'm the one who's been dating jeff.,Inform,"00:17:27,774","00:17:28,841",superstore,Nico,neutral,0.8874,0.0666,0.046,0.8874
+779,11,me and jeff.   does anybody have any questions?,Asking for opinions,"00:17:42,221","00:17:45,458",superstore,Nico,neutral,0.9442,0.0442,0.0115,0.9442
+779,12,can we please keep this in this room?,Ask for help,"00:17:45,492","00:17:47,494",superstore,Jeff,neutral,0.6936,0.0748,0.2316,0.6936
+779,13,i'm not supposed to be dating anybody from one of the stores.,Inform,"00:17:47,527","00:17:49,862",superstore,Jeff,negative,0.6973,0.0172,0.6973,0.2855
+779,14,"but casual sex is okay, right?",Confirm,"00:17:49,896","00:17:51,731",superstore,Dina,neutral,0.8491,0.0633,0.0876,0.8491
+779,15,"uh, that is correct.",Agree,"00:17:54,867","00:17:57,637",superstore,Garrett,neutral,0.6605,0.3123,0.0272,0.6605
+779,17,"i'm sorry, it just-we haven't told anybody.",Apologise,"00:18:01,173","00:18:02,842",superstore,Garrett,negative,0.6395,0.0146,0.6395,0.3458
+779,19,what has happened to this store?,Complain,"00:18:04,511","00:18:06,713",superstore,Glenn,negative,0.8117,0.009,0.8117,0.1794
+779,23,"sandra, i'm really sorry.",Apologise,"00:18:19,592","00:18:21,828",superstore,Amy,negative,0.9034,0.0089,0.9034,0.0877
+779,24,no more lies. no more credit card debt from buying myself flowers.,Inform,"00:18:24,030","00:18:28,535",superstore,Sandra,negative,0.6663,0.0461,0.6663,0.2876
+785,0,what? me?,Confirm,"00:03:33,040","00:03:35,676",superstore,Glenn,neutral,0.8464,0.0543,0.0993,0.8464
+785,1,huh?   you--are you sure?,Confirm,"00:03:35,709","00:03:39,379",superstore,Glenn,neutral,0.9372,0.03,0.0328,0.9372
+785,2,"yeah, you're such a good guy.",Praise,"00:03:39,412","00:03:41,114",superstore,Cheyenne,positive,0.9652,0.9652,0.0113,0.0235
+797,0,"excuse me, do you have anymore bug bombs in back?",Ask for help,"00:17:23,984","00:17:26,386",superstore,superstore person1,negative,0.4999,0.0259,0.4999,0.4742
+808,1,"okay, thanks for your time.",Thank,"00:17:50,819","00:17:52,195",bigbang,Sheldon,positive,0.8543,0.8543,0.0066,0.1391
+808,3,my apologies. what's your plan?,Asking for opinions,"00:18:07,920","00:18:10,171",bigbang,Sheldon,neutral,0.5582,0.0214,0.4204,0.5582
+808,4,it's just a privilege to watch your mind at work.,Taunt,"00:18:24,186","00:18:26,854",bigbang,Sheldon,positive,0.6483,0.6483,0.0231,0.3286
+816,1,thank you again.,Thank,"00:08:02,231","00:08:04,274",bigbang,Penny,positive,0.9441,0.9441,0.0079,0.048
+816,2,penny?,Greet,"00:08:06,611","00:08:07,944",bigbang,Sheldon,neutral,0.7707,0.1607,0.0686,0.7707
+816,4,what's he talking about?,Doubt,"00:08:15,411","00:08:17,245",bigbang,Penny,neutral,0.8603,0.0325,0.1072,0.8603
+818,0,morning.,Greet,"00:11:00,284","00:11:01,868",bigbang,Leonard,neutral,0.5609,0.395,0.0442,0.5609
+818,1,i have to say i slept splendidly.,Flaunt,"00:11:02,036","00:11:05,372",bigbang,Sheldon,positive,0.9703,0.9703,0.0045,0.0252
+818,4,a well-known folk cure for insomnia is to break into your neighbor's apartment and clean.,Taunt,"00:11:10,127","00:11:14,881",bigbang,Leonard,neutral,0.8086,0.1525,0.0389,0.8086
+818,5,sarcasm?,Doubt,"00:11:15,758","00:11:17,425",bigbang,Sheldon,neutral,0.7099,0.0513,0.2388,0.7099
+818,6,you think?,Asking for opinions,"00:11:17,593","00:11:18,760",bigbang,Leonard,neutral,0.8284,0.1034,0.0682,0.8284
+818,7,"granted, my methods may have been somewhat unorthodox but the end result will be a measurable enhancement to penny's quality of life.",Explain,"00:11:19,470","00:11:26,935",bigbang,Sheldon,positive,0.6893,0.6893,0.0278,0.2829
+818,8,"you've convinced me, maybe we should sneak in and shampoo her carpet.",Taunt,"00:11:27,103","00:11:30,605",bigbang,Leonard,neutral,0.5979,0.3341,0.068,0.5979
+818,9,"for god's sake, sheldon do i have to hold up a sarcasm sign every time i open my mouth?",Doubt,"00:11:33,859","00:11:39,280",bigbang,Leonard,negative,0.805,0.0169,0.805,0.1781
+818,10,"no, i do not have a sarcasm sign.",Oppose,"00:11:44,078","00:11:46,621",bigbang,Leonard,negative,0.5403,0.0322,0.5403,0.4275
+818,11,you want some cereal?,Asking for opinions,"00:11:47,164","00:11:48,206",bigbang,Sheldon,neutral,0.9287,0.0367,0.0345,0.9287
+818,13,"hello, honey puffs.",Greet,"00:11:52,002","00:11:54,295",bigbang,Sheldon,neutral,0.5899,0.3913,0.0188,0.5899
+818,15,how did she know it was us?,Doubt,"00:12:03,472","00:12:05,473",bigbang,Leonard,neutral,0.6981,0.0235,0.2784,0.6981
+818,17,you came into my apartment while i was sleeping?,Doubt,"00:12:17,194","00:12:19,529",bigbang,Penny,neutral,0.6798,0.0136,0.3066,0.6798
+818,18,"yes, but only to clean.",Explain,"00:12:19,697","00:12:20,864",bigbang,Leonard,neutral,0.7376,0.2244,0.0381,0.7376
+818,19,"i'm very, very sorry.",Apologise,"00:12:27,830","00:12:28,830",bigbang,Leonard,negative,0.8557,0.014,0.8557,0.1303
+818,20,"yes, we discussed it at length last night.",Agree,"00:12:31,459","00:12:33,501",bigbang,Leonard,neutral,0.7746,0.2154,0.0101,0.7746
+818,22,but it could be sleep apnea. you might wanna see an otorhinolaryngologist.,Advise,"00:12:39,508","00:12:43,094",bigbang,Sheldon,negative,0.5925,0.0178,0.5925,0.3897
+818,24,and what kind of doctor removes shoes from asses?,Doubt,"00:12:48,726","00:12:52,187",bigbang,Penny,negative,0.7375,0.0142,0.7375,0.2483
+818,27,"penny, penny, hold on.",Prevent,"00:13:21,175","00:13:23,218",bigbang,Leonard,neutral,0.6837,0.2712,0.0451,0.6837
+818,30,you are going to march yourself over there right now and apologize.,Warn,"00:13:46,575","00:13:49,869",bigbang,Leonard,negative,0.8293,0.0097,0.8293,0.1609
+819,1,i'm truly sorry for what happened last night.,Apologise,"00:14:12,768","00:14:15,103",bigbang,Sheldon,negative,0.9075,0.0084,0.9075,0.0841
+819,2,"i hope that it won't color your opinion of leonard who is not only a wonderful guy, but also, i hear, a gentle and thorough lover.",Explain,"00:14:17,273","00:14:26,114",bigbang,Sheldon,positive,0.7706,0.7706,0.0416,0.1878
+830,0,no.,Oppose,"00:16:44,920","00:16:46,254",bigbang,Leonard,neutral,0.6484,0.1631,0.1885,0.6484
+830,3,we both have people in our lives who wanna nip intestinal polyps in the bud.,Explain,"00:17:04,398","00:17:10,903",bigbang,Leonard,negative,0.5365,0.0354,0.5365,0.4281
+830,4,"so, what's new in the world of physics?",Asking for opinions,"00:17:16,785","00:17:18,870",bigbang,Penny,neutral,0.9127,0.0697,0.0176,0.9127
+830,6,really? nothing?,Doubt,"00:17:22,458","00:17:23,958",bigbang,Penny,negative,0.5748,0.0354,0.5748,0.3898
+830,8,what's new at the cheesecake factory?,Care,"00:17:46,023","00:17:48,024",bigbang,Leonard,neutral,0.8524,0.1253,0.0223,0.8524
+830,10,"oh, we do have a chocolate key lime that's moving pretty well.",Inform,"00:17:50,819","00:17:55,198",bigbang,Penny,positive,0.9211,0.9211,0.0034,0.0755
+830,11,good.,Acknowledge,"00:17:55,365","00:17:58,826",bigbang,Leonard,positive,0.7375,0.7375,0.032,0.2305
+830,12,"uh, what about your, uh, hallway friend?",Care,"00:18:01,747","00:18:05,917",bigbang,Penny,neutral,0.9276,0.0243,0.0481,0.9276
+830,14,and this thing with doug would just be rebound sex.,Explain,"00:18:25,687","00:18:28,523",bigbang,Penny,negative,0.52,0.0229,0.52,0.4572
+830,16,it's just-it's my pattern.,Explain,"00:18:33,654","00:18:35,113",bigbang,Penny,neutral,0.7621,0.0522,0.1857,0.7621
+830,17,"i'm not sure that i do. um.... is that one 36-hour experience or is that 36 hours spread out over say, one glorious summer?",Doubt,"00:18:44,832","00:18:56,050",bigbang,Leonard,neutral,0.7502,0.0467,0.2032,0.7502
+830,18,no. it's usually over a weekend.,Oppose,"00:18:56,218","00:18:57,718",bigbang,Penny,neutral,0.9098,0.0597,0.0305,0.9098
+830,19,"and trust me, you do not feel good after it.",Inform,"00:18:57,886","00:19:00,638",bigbang,Penny,negative,0.8477,0.0196,0.8477,0.1327
+830,20,"well, chafing, right?",Confirm,"00:19:01,014","00:19:03,224",bigbang,Leonard,neutral,0.8015,0.0661,0.1324,0.8015
+830,22,"of course, yeah. emotional chafing.",Agree,"00:19:05,644","00:19:08,563",bigbang,Leonard,neutral,0.4959,0.1564,0.3477,0.4959
+830,23,"hey, do you wanna see something cool?",Asking for opinions,"00:19:15,612","00:19:17,780",bigbang,Leonard,positive,0.7951,0.7951,0.0046,0.2003
+830,24,i can make this olive go into this glass without touching it.,Introduce,"00:19:19,199","00:19:23,411",bigbang,Leonard,neutral,0.6847,0.2193,0.096,0.6847
+830,26,"actually, it's centripetal force, which is an inward force generated by the glass acting on the olive. ooh.",Explain,"00:19:33,964","00:19:40,761",bigbang,Leonard,neutral,0.814,0.1393,0.0468,0.814
+830,27,excuse me.,Apologise,"00:19:41,597","00:19:42,847",bigbang,Leonard,neutral,0.7152,0.1637,0.1211,0.7152
+840,0,"sheldon, your mom made dinner.",Inform,"00:12:34,920","00:12:36,421",bigbang,Leonard,neutral,0.8021,0.186,0.0119,0.8021
+840,7,that is a lovely story.,Praise,"00:13:29,767","00:13:31,559",bigbang,Leonard,positive,0.9682,0.9682,0.0098,0.0221
+840,9,so everybody grab a plate and a pretty placemat that shelly wove.,Arrange,"00:13:49,703","00:13:55,250",bigbang,big bang person1,neutral,0.6446,0.1932,0.1622,0.6446
+840,10,has shelly ever freaked out like this before?,Confirm,"00:13:55,417","00:13:57,752",bigbang,Penny,neutral,0.8966,0.0292,0.0742,0.8966
+840,17,it pissed our dog off to no end.,Joke,"00:14:38,836","00:14:40,795",bigbang,big bang person1,negative,0.89,0.014,0.89,0.096
+840,18,"you know, you two make a cute couple.",Praise,"00:14:42,882","00:14:45,133",bigbang,big bang person1,positive,0.9077,0.9077,0.0082,0.0841
+840,19,"i-no, no. no, we're not a couple. we're singles.",Oppose,"00:14:46,635","00:14:49,429",bigbang,Penny,negative,0.5065,0.0222,0.5065,0.4713
+840,20,two singles. like those individually wrapped slices of cheese that.... or friends.,Joke,"00:14:49,597","00:14:58,021",bigbang,big bang person1,neutral,0.9081,0.0616,0.0303,0.9081
+840,21,"okay. all right, everybody, it's time to eat.",Arrange,"00:15:00,482","00:15:03,109",bigbang,big bang person1,positive,0.6843,0.6843,0.0112,0.3044
+840,25,"oh, my god, this is the best cobbler i've ever had.",Praise,"00:15:35,100","00:15:38,019",bigbang,Penny,positive,0.987,0.987,0.0058,0.0073
+840,27,this is ridiculous.,Complain,"00:16:05,339","00:16:06,589",bigbang,Leonard,negative,0.9014,0.0122,0.9014,0.0864
+840,28,"you don't hunt, do you?",Confirm,"00:16:20,312","00:16:21,813",bigbang,big bang person1,neutral,0.5177,0.0301,0.4522,0.5177
+844,0,"hey, how did it go?",Care,"00:19:20,409","00:19:21,617",bigbang,Leonard,neutral,0.9171,0.0596,0.0233,0.9171
+851,0,"the problem, maureen, is you have boxes for eight different types of  pacific islander,  but only three for what this relationship is.",Explain,"00:05:54,622","00:06:01,495",superstore,Dina,negative,0.6342,0.0161,0.6342,0.3497
+851,1,it doesn't matter. just check the box and let's move on with our lives.,Comfort,"00:06:02,896","00:06:06,600",superstore,Garrett,negative,0.514,0.0344,0.514,0.4516
+851,2,"maureen, we're gonna need to speak to your supervisor.",Inform,"00:06:16,710","00:06:20,113",superstore,Garrett,neutral,0.5444,0.0267,0.4289,0.5444
+859,0,"oh, hello, frenchfryguy81.",Greet,"00:12:55,943","00:12:58,245",superstore,Amy,neutral,0.5484,0.4071,0.0445,0.5484
+859,1,are you busy spewing hateful things about good people from the comfort of your own...,Doubt,"00:13:02,883","00:13:06,854",superstore,Amy,negative,0.8837,0.0074,0.8837,0.1088
+859,2,i need you to restart the  quantum leap  video.,Ask for help,"00:13:17,364","00:13:20,567",superstore,superstore person3,neutral,0.7479,0.0799,0.1722,0.7479
+867,0,okay.,Acknowledge,"00:06:27,180","00:06:28,782",superstore,Cheyenne,neutral,0.6689,0.2585,0.0726,0.6689
+867,3,"hey, bobbie sue-bobbie sue?",Greet,"00:06:49,102","00:06:53,040",superstore,Cheyenne,neutral,0.8448,0.0702,0.085,0.8448
+874,0,"okay, let's give a warm first-day welcome to our newest employee, bo thompson...",Inform,"00:01:22,976","00:01:28,716",superstore,Glenn,positive,0.9552,0.9552,0.0016,0.0432
+874,1,why does his middle finger look so weird?,Doubt,"00:01:33,854","00:01:36,023",superstore,Nico,negative,0.7496,0.0061,0.7496,0.2443
+874,2,"bo, maybe you should change.",Advise,"00:01:38,726","00:01:40,794",superstore,Cheyenne,negative,0.5282,0.0203,0.5282,0.4515
+874,3,where am i supposed to find another shirt?,Asking for opinions,"00:01:41,795","00:01:43,497",superstore,Bo,neutral,0.6823,0.0271,0.2905,0.6823
+874,5,"no, it wasn't.",Oppose,"00:01:57,711","00:01:58,612",superstore,Garrett,neutral,0.5545,0.0534,0.3921,0.5545
+874,8,"that's not true at all. in fact, just this morning, kristen said she respects how much i don't kiss up.",Oppose,"00:02:08,756","00:02:13,293",superstore,Jonah,negative,0.7317,0.0168,0.7317,0.2515
+874,9,where did you see kristen this morning?,Doubt,"00:02:13,326","00:02:16,296",superstore,Glenn,neutral,0.9647,0.0297,0.0056,0.9647
+874,10,hm?,Acknowledge,"00:02:16,329","00:02:17,831",superstore,Jonah,neutral,0.7703,0.1543,0.0755,0.7703
+874,11,"we, uh, met for breakfast.",Explain,"00:02:17,865","00:02:21,869",superstore,Jonah,neutral,0.896,0.0958,0.0082,0.896
+874,13,that's what happened.,Agree,"00:02:32,580","00:02:33,747",superstore,Jonah,neutral,0.7062,0.0441,0.2497,0.7062
+874,14,"and what restaurant is open at, like, 4:00 in the morning?",Doubt,"00:02:33,781","00:02:37,618",superstore,Amy,neutral,0.9493,0.0216,0.0291,0.9493
+879,2,"sorry, we don't have hot dogs.",Apologise,"00:06:52,472","00:06:54,341",superstore,superstore person1,negative,0.708,0.0244,0.708,0.2677
+879,4,we only really serve mexican food.,Explain,"00:06:55,876","00:06:58,011",superstore,superstore person1,neutral,0.5678,0.0244,0.4078,0.5678
+879,7,you got it.,Praise,"00:07:03,450","00:07:05,052",superstore,superstore person1,positive,0.6331,0.6331,0.0239,0.3431
+879,10,yeah.,Acknowledge,"00:07:11,491","00:07:12,425",superstore,Jonah,neutral,0.7128,0.193,0.0942,0.7128
+879,12,exactly.,Agree,"00:07:20,400","00:07:22,335",superstore,Glenn,neutral,0.6377,0.2363,0.126,0.6377
+879,13,where were you born?,Care,"00:07:25,372","00:07:26,907",superstore,Jonah,neutral,0.8867,0.0641,0.0491,0.8867
+879,16,do jewish people like snow?,Asking for opinions,"00:07:28,942","00:07:32,379",superstore,Glenn,neutral,0.8555,0.0388,0.1057,0.8555
+879,20,"uh, what's the biggest dog you've ever seen, and why?",Asking for opinions,"00:07:43,490","00:07:47,394",superstore,Glenn,neutral,0.7593,0.2204,0.0202,0.7593
+884,0,"oh, he's totally packing, right?",Confirm,"00:13:12,752","00:13:14,454",superstore,Bo,neutral,0.7924,0.1253,0.0823,0.7924
+884,1,"oh, no, no, reggie can't hold an actual weapon.",Oppose,"00:13:14,487","00:13:17,457",superstore,Dina,negative,0.8386,0.0123,0.8386,0.149
+895,1,an alternate and less likely interpretation is that you could manufacture one.,Joke,"00:03:45,141","00:03:49,853",bigbang,Sheldon,neutral,0.7304,0.0282,0.2414,0.7304
+895,3,how so?,Care,"00:04:27,684","00:04:28,725",bigbang,Leonard,neutral,0.8792,0.065,0.0558,0.8792
+895,4,"well, what do you think?",Asking for opinions,"00:04:34,857","00:04:35,983",bigbang,Leonard,neutral,0.9115,0.0327,0.0558,0.9115
+911,0,"hello, penny. hello, kurt.",Greet,"00:12:58,694","00:13:00,445",bigbang,Leonard,neutral,0.5397,0.4505,0.0098,0.5397
+911,1,"oh, hey, guys. you having a good time?",Greet,"00:13:00,613","00:13:02,405",bigbang,Penny,positive,0.9514,0.9514,0.0027,0.0458
+911,2,"what? you're a zebra, right?",Confirm,"00:13:08,704","00:13:10,288",bigbang,big bang person4,neutral,0.7568,0.0332,0.21,0.7568
+911,4,"and what are you supposed to be, an elf?",Confirm,"00:13:14,543","00:13:16,711",bigbang,big bang person4,neutral,0.5464,0.0131,0.4405,0.5464
+911,5,"no, i'm a hobbit.",Oppose,"00:13:16,879","00:13:18,087",bigbang,Leonard,neutral,0.7815,0.1208,0.0977,0.7815
+911,7,"because he's neither tall nor immortal, and none of us could be the flash.",Explain,"00:13:29,433","00:13:33,520",bigbang,Sheldon,neutral,0.649,0.0838,0.2672,0.649
+911,9,i'm not. no offense.,Oppose,"00:13:41,070","00:13:42,445",bigbang,Sheldon,negative,0.4972,0.0406,0.4972,0.4621
+911,12,you can't compete with me on an intellectual level and so you're driven to animalistic puffery.,Taunt,"00:13:58,587","00:14:04,008",bigbang,Leonard,negative,0.8538,0.014,0.8538,0.1322
+911,13,you calling me a puffy animal?,Doubt,"00:14:04,176","00:14:06,427",bigbang,big bang person4,negative,0.6033,0.0218,0.6033,0.3749
+911,15,you're in trouble.,Warn,"00:14:23,112","00:14:24,362",bigbang,Sheldon,negative,0.6539,0.0237,0.6539,0.3224
+911,16,"you know, you use a lot of big words for such a little dwarf.",Taunt,"00:14:25,239","00:14:28,616",bigbang,big bang person4,negative,0.5068,0.0599,0.5068,0.4334
+911,20,a hobbit.,Emphasize,"00:14:36,792","00:14:37,834",bigbang,Leonard,neutral,0.8271,0.1209,0.0521,0.8271
+911,21,"okay, now you're starting to make me mad.",Warn,"00:14:45,843","00:14:47,886",bigbang,big bang person4,negative,0.9002,0.0071,0.9002,0.0927
+911,22,yeah? how about i make a point out of your pointy little head?,Warn,"00:15:01,358","00:15:04,360",bigbang,big bang person4,neutral,0.5299,0.0543,0.4158,0.5299
+911,23,there's not going to be a confrontation.,Comfort,"00:15:10,492","00:15:12,452",bigbang,Leonard,neutral,0.6557,0.0642,0.2801,0.6557
+911,24,"in fact, i doubt if he can even spell confrontation.",Taunt,"00:15:12,620","00:15:16,539",bigbang,Leonard,negative,0.8408,0.0131,0.8408,0.1461
+911,26,"i don't care, i'm finishing it. put him down.",Criticize,"00:15:27,217","00:15:30,094",bigbang,Penny,neutral,0.4721,0.1001,0.4278,0.4721
+911,27,fine.,Agree,"00:15:30,262","00:15:31,846",bigbang,big bang person4,neutral,0.5644,0.3596,0.076,0.5644
+911,28,you're one lucky little leprechaun.,Taunt,"00:15:33,307","00:15:35,934",bigbang,big bang person4,positive,0.9463,0.9463,0.0152,0.0385
+916,0,ugh. i cannot believe christy let howard into my apartment.,Complain,"00:03:03,725","00:03:08,604",bigbang,Penny,negative,0.9253,0.0071,0.9253,0.0676
+916,2,"sure, cut the foreigner in half. there's a billion more where he came from.",Joke,"00:03:29,626","00:03:33,587",bigbang,Rajesh,negative,0.6922,0.029,0.6922,0.2788
+916,5,this is a complex battle simulation with a steep learning curve.,Introduce,"00:03:53,566","00:03:56,735",bigbang,Sheldon,negative,0.4871,0.0383,0.4871,0.4746
+916,7,mine.,Complain,"00:04:06,788","00:04:07,829",bigbang,Sheldon,neutral,0.7031,0.2487,0.0482,0.7031
+916,8,"okay, i got this. lock and load, boys.",Invite,"00:04:08,998","00:04:12,167",bigbang,Penny,positive,0.7884,0.7884,0.0131,0.1985
+916,10,"okay, it's not good sportsmanship to shoot somebody who's just re-spawned.",Criticize,"00:04:22,178","00:04:25,764",bigbang,Sheldon,negative,0.8897,0.0052,0.8897,0.1051
+916,12,"raj, raj, she's got me cornered. cover me.",Ask for help,"00:04:29,227","00:04:31,144",bigbang,Sheldon,negative,0.4791,0.0732,0.4791,0.4477
+916,13,"penny, you are on fire.",Praise,"00:04:34,816","00:04:35,899",bigbang,Leonard,positive,0.8926,0.8926,0.0132,0.0942
+916,14,"yeah, and so is sheldon.",Thank,"00:04:36,067","00:04:38,193",bigbang,Penny,neutral,0.6964,0.2567,0.0468,0.6964
+916,16,"wait, sheldon, come back. you forgot something.",Prevent,"00:04:46,744","00:04:48,954",bigbang,Penny,neutral,0.6082,0.038,0.3538,0.6082
+916,17,what?,Doubt,"00:04:49,122","00:04:50,205",bigbang,Sheldon,neutral,0.6582,0.2022,0.1396,0.6582
+916,20,"gosh. he's kind of a sore loser, isn't he?",Confirm,"00:05:03,261","00:05:05,554",bigbang,Penny,negative,0.9256,0.0078,0.9256,0.0666
+916,22,"penny, we make such a good team.",Praise,"00:05:11,394","00:05:13,186",bigbang,Leonard,positive,0.9722,0.9722,0.0061,0.0217
+916,23,maybe we could enter a couple of  halo  tournaments sometime.,Invite,"00:05:13,354","00:05:16,148",bigbang,Leonard,neutral,0.7973,0.1943,0.0084,0.7973
+916,27,what do you suppose she meant by that?,Doubt,"00:05:28,786","00:05:30,871",bigbang,Rajesh,neutral,0.8072,0.0202,0.1726,0.8072
+916,29,"well, she could have said goodbye.",Complain,"00:05:40,089","00:05:41,965",bigbang,Sheldon,neutral,0.6612,0.039,0.2998,0.6612
+916,31,what's wrong?,Care,"00:05:50,350","00:05:51,391",bigbang,Leonard,negative,0.6222,0.0108,0.6222,0.367
+916,32,"well, um, howard and christy are kind of hooking up in my bedroom.",Complain,"00:05:51,559","00:05:57,356",bigbang,Penny,neutral,0.8974,0.0889,0.0137,0.8974
+916,33,do you mind if i stay here tonight?,Asking for opinions,"00:06:07,784","00:06:09,493",bigbang,Penny,neutral,0.9406,0.0473,0.0121,0.9406
+916,34,"no. yeah, take the couch, or my bed. i just got new pillows.",Agree,"00:06:09,660","00:06:12,871",bigbang,Leonard,neutral,0.601,0.368,0.031,0.601
+916,39,"frankly, if i could afford the rent, i'd ask you to leave.",Warn,"00:06:32,058","00:06:35,102",bigbang,Sheldon,neutral,0.4981,0.0425,0.4594,0.4981
+916,41,are you suggesting that if we let penny stay we might succumb to cannibalism?,Doubt,"00:06:51,285","00:06:55,705",bigbang,Leonard,negative,0.6562,0.0096,0.6562,0.3342
+916,43,it's the fallacy of extending someone's argument to ridiculous proportions and then criticizing the result. and i don't appreciate it.,Complain,"00:07:11,013","00:07:17,853",bigbang,Sheldon,negative,0.9381,0.0048,0.9381,0.0572
+916,44,i'll get you a blanket and a pillow.,Leave,"00:07:18,729","00:07:21,106",bigbang,Leonard,neutral,0.7923,0.1828,0.0249,0.7923
+916,45,"okay, since i'm obviously being ignored here, let's go over the morning schedule.",Plan,"00:07:21,399","00:07:25,735",bigbang,Sheldon,negative,0.513,0.0267,0.513,0.4602
+916,46,i use the bathroom from 7 to 7:20.,Plan,"00:07:25,903","00:07:28,447",bigbang,Sheldon,neutral,0.9462,0.0439,0.0099,0.9462
+916,47,plan your ablutions and bodily functions accordingly.,Plan,"00:07:28,614","00:07:31,074",bigbang,Sheldon,neutral,0.8333,0.0639,0.1028,0.8333
+916,48,how am i supposed to plan my bodily functions?,Care,"00:07:32,577","00:07:34,870",bigbang,Penny,negative,0.5235,0.0175,0.5235,0.459
+916,49,i suggest no liquids after 11p.m.,Advise,"00:07:35,037","00:07:37,289",bigbang,Sheldon,neutral,0.5874,0.0312,0.3814,0.5874
+916,54,it serves the ancient imperative of protecting oneself against marauders.,Explain,"00:07:57,310","00:08:02,063",bigbang,Sheldon,neutral,0.8267,0.1036,0.0697,0.8267
+916,55,anything else i should know?,Care,"00:08:07,069","00:08:08,445",bigbang,Penny,neutral,0.9004,0.0297,0.0699,0.9004
+916,56,"yes. if you use my toothbrush, i'll jump out that window.",Warn,"00:08:08,613","00:08:12,574",bigbang,Sheldon,negative,0.5003,0.131,0.5003,0.3687
+916,57,please don't come to my funeral. have a good night.,Leave,"00:08:14,076","00:08:16,912",bigbang,Sheldon,negative,0.6965,0.0526,0.6965,0.2509
+916,59,thanks.,Thank,"00:08:29,884","00:08:31,676",bigbang,Penny,positive,0.7209,0.7209,0.0209,0.2582
+920,0,we can't order chinese food without wolowitz?,Doubt,"00:13:59,004","00:14:01,923",bigbang,Leonard,neutral,0.6588,0.0184,0.3228,0.6588
+920,1,do you see the problem?,Asking for opinions,"00:14:11,267","00:14:13,184",bigbang,Sheldon,neutral,0.6401,0.0222,0.3377,0.6401
+920,5,fine. what do you wanna eliminate?,Asking for opinions,"00:14:27,241","00:14:28,825",bigbang,Sheldon,neutral,0.8107,0.0698,0.1195,0.8107
+920,8,"hi, fellas.",Greet,"00:14:37,960","00:14:39,252",bigbang,big bang person2,positive,0.5729,0.5729,0.0097,0.4173
+920,9,oh. where's your annoying little friend who thinks he speaks mandarin?,Care,"00:14:39,420","00:14:44,048",bigbang,big bang person2,negative,0.9046,0.0068,0.9046,0.0886
+920,10,"can we get an order of dumplings, but with three instead of four?",Confirm,"00:14:55,978","00:14:58,897",bigbang,Leonard,neutral,0.864,0.0848,0.0512,0.864
+920,11,no substitutions.,Oppose,"00:14:59,064","00:15:00,607",bigbang,big bang person2,neutral,0.8362,0.0747,0.0891,0.8362
+920,12,this isn't a substitution. it's a reduction.,Explain,"00:15:00,774","00:15:03,151",bigbang,Leonard,negative,0.6852,0.0104,0.6852,0.3043
+920,16,"if we have extra, we'll just take the leftovers home.",Plan,"00:15:17,082","00:15:19,500",bigbang,Leonard,neutral,0.8628,0.0999,0.0373,0.8628
+920,20,can we please make a decision?,Confirm,"00:15:36,060","00:15:37,518",bigbang,Rajesh,neutral,0.853,0.0802,0.0668,0.853
+920,21,"not only are there children starving in india, there's an indian starving right here.",Complain,"00:15:37,686","00:15:42,106",bigbang,Rajesh,negative,0.862,0.0084,0.862,0.1296
+920,22,there's an idea. why don't we go out for indian food?,Advise,"00:15:43,567","00:15:45,693",bigbang,Leonard,neutral,0.8144,0.141,0.0446,0.8144
+920,24,you're nice boys.,Praise,"00:15:48,155","00:15:49,530",bigbang,big bang person2,positive,0.9231,0.9231,0.014,0.0629
+920,29,what about the won tons?,Asking for opinions,"00:16:10,719","00:16:12,220",bigbang,Sheldon,neutral,0.9003,0.0337,0.066,0.9003
+922,1,"for god's sakes, sheldon, you are driving me crazy.",Complain,"00:18:00,079","00:18:03,539",bigbang,Leonard,negative,0.9048,0.0181,0.9048,0.0772
+922,2,i'm pretty sure my anger is with you.,Emphasize,"00:18:06,210","00:18:07,960",bigbang,Leonard,negative,0.7729,0.0202,0.7729,0.2069
+922,3,what is happening to us? we're falling apart.,Complain,"00:18:08,128","00:18:10,838",bigbang,Rajesh,negative,0.9042,0.0081,0.9042,0.0876
+923,0,"now, raj, jump in the tank.",Arrange,"00:20:14,546","00:20:16,047",bigbang,Leonard,neutral,0.809,0.1053,0.0858,0.809
+923,2,there's a sniper. use your rocket launcher.,Arrange,"00:20:25,891","00:20:28,142",bigbang,Leonard,neutral,0.6648,0.1356,0.1996,0.6648
+923,3,all i've got is a needler and i'm all out of ammo!,Complain,"00:20:28,310","00:20:30,561",bigbang,Rajesh,negative,0.8547,0.0244,0.8547,0.1209
+923,4,"sorry, go.",Apologise,"00:20:41,323","00:20:42,990",bigbang,Leonard,negative,0.7181,0.0187,0.7181,0.2633
+928,0,drinks do not work that way.,Oppose,"00:12:45,347","00:12:47,682",bigbang,Penny,negative,0.7529,0.0122,0.7529,0.235
+946,0,"okay, ground rules: no sponge baths and definitely no enemas.",Inform,"00:14:13,227","00:14:17,981",bigbang,Penny,neutral,0.6799,0.1198,0.2004,0.6799
+946,1,agreed.,Agree,"00:14:18,399","00:14:20,149",bigbang,Sheldon,neutral,0.6513,0.2212,0.1275,0.6513
+955,0,"mm. this is really delicious, isn't it?",Praise,"00:04:30,770","00:04:34,439",bigbang,Penny,positive,0.9809,0.9809,0.0046,0.0145
+955,1,"still can't talk to me unless you're drunk, huh?",Confirm,"00:04:37,527","00:04:40,821",bigbang,Penny,negative,0.8687,0.0075,0.8687,0.1238
+955,2,"oh, sweetie, you are so damaged.",Comfort,"00:04:41,781","00:04:45,951",bigbang,Penny,negative,0.94,0.0059,0.94,0.0542
+955,4,how about a hug for howie?,Advise,"00:04:49,747","00:04:52,124",bigbang,Howard,neutral,0.8199,0.1539,0.0262,0.8199
+955,6,something you'd like to share?,Care,"00:04:59,716","00:05:01,216",bigbang,Leonard,neutral,0.8588,0.128,0.0132,0.8588
+955,7,a tale of woe perhaps?,Joke,"00:05:02,260","00:05:04,636",bigbang,Leonard,neutral,0.6381,0.0261,0.3357,0.6381
+955,11,antonio salieri?,Confirm,"00:05:16,274","00:05:17,399",bigbang,Howard,neutral,0.9286,0.0463,0.0251,0.9286
+955,12,"oh, god, now even you're smarter than me.",Complain,"00:05:18,234","00:05:20,902",bigbang,Sheldon,positive,0.7301,0.7301,0.0596,0.2103
+955,14,"just eat, sheldon. you'll feel better.",Comfort,"00:05:27,618","00:05:29,494",bigbang,Leonard,positive,0.676,0.676,0.0259,0.2982
+955,15,why waste food?,Doubt,"00:05:29,662","00:05:30,912",bigbang,Sheldon,negative,0.5624,0.0233,0.5624,0.4143
+955,17,i'm confused. did sheldon stop giving milk?,Doubt,"00:05:37,378","00:05:41,173",bigbang,Penny,neutral,0.6829,0.0123,0.3048,0.6829
+955,18,"you knew that someday, someone would come along who's younger and smarter.",Comfort,"00:05:43,801","00:05:47,262",bigbang,Leonard,neutral,0.565,0.393,0.042,0.565
+955,20,so you got a little competition. i really don't see what the big deal is.,Comfort,"00:05:55,104","00:05:58,482",bigbang,Penny,negative,0.5138,0.0285,0.5138,0.4577
+955,21,of course you don't. you've never excelled at anything.,Taunt,"00:05:58,649","00:06:02,778",bigbang,Sheldon,negative,0.8679,0.0188,0.8679,0.1132
+955,22,"i don't understand, exactly how did he get any friends in the first place?",Complain,"00:06:03,780","00:06:07,491",bigbang,Penny,negative,0.8635,0.0058,0.8635,0.1307
+955,24,"what are you gonna do, just give up?",Asking for opinions,"00:06:12,330","00:06:14,122",bigbang,Leonard,negative,0.8298,0.0074,0.8298,0.1628
+970,4,why would they be looking for test subjects here?,Doubt,"00:00:28,570","00:00:30,821",bigbang,Rajesh,neutral,0.5937,0.0147,0.3916,0.5937
+970,7,sheldon's office?,Doubt,"00:00:43,585","00:00:44,668",bigbang,Leonard,neutral,0.9294,0.0459,0.0247,0.9294
+970,8,is she lost?,Doubt,"00:00:46,755","00:00:48,839",bigbang,Leonard,neutral,0.5033,0.0107,0.486,0.5033
+970,11,hello.,Greet,"00:01:14,032","00:01:15,449",bigbang,Sheldon,neutral,0.6493,0.318,0.0327,0.6493
+970,12,"oh, hey, buddy.",Greet,"00:01:15,617","00:01:19,036",bigbang,Leonard,positive,0.5219,0.5219,0.0396,0.4385
+970,13,buddy?,Doubt,"00:01:20,288","00:01:22,456",bigbang,Sheldon,neutral,0.8616,0.1024,0.036,0.8616
+970,14,sorry i'm late. i'm working on a project that may take me up on the next space shuttle.,Apologise,"00:01:22,624","00:01:28,337",bigbang,Howard,neutral,0.75,0.1105,0.1395,0.75
+970,18,"missy, this is leonard and rajesh, and you've already met howard.",Introduce,"00:01:42,560","00:01:46,230",bigbang,Sheldon,neutral,0.8572,0.0626,0.0802,0.8572
+970,19,yeah.,Acknowledge,"00:01:48,900","00:01:50,275",bigbang,Howard,neutral,0.7128,0.193,0.0942,0.7128
+970,20,so how do you two know each other?,Doubt,"00:01:52,112","00:01:53,737",bigbang,Leonard,neutral,0.9446,0.0199,0.0355,0.9446
+970,21,"oh, he once spent nine months with my legs wrapped around his head.",Joke,"00:01:54,280","00:01:58,700",bigbang,big bang person1,neutral,0.7465,0.2323,0.0212,0.7465
+970,22,excuse me?,Doubt,"00:02:01,204","00:02:03,247",bigbang,Leonard,neutral,0.712,0.1773,0.1107,0.712
+970,23,she's my twin sister.,Explain,"00:02:03,414","00:02:04,665",bigbang,Sheldon,neutral,0.7812,0.1994,0.0194,0.7812
+970,26,how exactly would one measure a sense of humor?,Doubt,"00:02:11,297","00:02:13,799",bigbang,Sheldon,neutral,0.5639,0.0269,0.4092,0.5639
+970,28,"i'm sorry, what was your name again?",Apologise,"00:02:28,940","00:02:31,233",bigbang,big bang person1,negative,0.764,0.0073,0.764,0.2287
+970,30,"so, missy, what brings you all the way from texas?",Care,"00:03:24,412","00:03:26,663",bigbang,Leonard,neutral,0.9145,0.0593,0.0262,0.9145
+970,34,and i had to drop off some papers for shelly to sign for my dad's estate.,Plan,"00:03:36,799","00:03:40,177",bigbang,big bang person1,neutral,0.8899,0.0631,0.047,0.8899
+970,35,"the papers could've been mailed. mom sent you here to spy on me, didn't she?",Confirm,"00:03:40,345","00:03:43,847",bigbang,Sheldon,negative,0.5857,0.0141,0.5857,0.4001
+970,40,"if the wedding's not till tomorrow, why don't you stay with us tonight?",Invite,"00:04:00,823","00:04:04,076",bigbang,Leonard,neutral,0.7183,0.0238,0.2579,0.7183
+970,41,"oh, i don't think so. shelly doesn't like company.",Oppose,"00:04:04,244","00:04:07,204",bigbang,big bang person1,negative,0.7858,0.0127,0.7858,0.2014
+970,43,they were not friends. they were imaginary colleagues.,Explain,"00:04:11,668","00:04:14,753",bigbang,Sheldon,negative,0.7925,0.0108,0.7925,0.1967
+970,44,"look, you're here, and we have plenty of room.",Invite,"00:04:15,755","00:04:18,048",bigbang,Leonard,positive,0.8234,0.8234,0.0037,0.1729
+970,47,and don't ever call me shelly.,Oppose,"00:04:29,060","00:04:31,103",bigbang,Sheldon,negative,0.7629,0.0313,0.7629,0.2057
+970,49,"i'll walk you to your car. you're in structure 3, level c, right?",Leave,"00:04:33,690","00:04:37,150",bigbang,Howard,neutral,0.915,0.0777,0.0073,0.915
+970,50,what just happened?,Doubt,"00:04:40,905","00:04:43,240",bigbang,Sheldon,neutral,0.8414,0.0302,0.1284,0.8414
+986,0,"no, no.",Oppose,"00:04:28,226","00:04:29,685",bigbang,Leonard,neutral,0.5808,0.101,0.3182,0.5808
+986,1,of course not.,Oppose,"00:04:33,564","00:04:34,606",bigbang,Leonard,neutral,0.5969,0.064,0.3392,0.5969
+986,2,i'm sorry. what were the choices again?,Apologise,"00:04:43,616","00:04:45,993",bigbang,Leonard,negative,0.7499,0.0074,0.7499,0.2427
+986,4,"i mean, not you smart.",Explain,"00:04:51,708","00:04:52,708",bigbang,Penny,negative,0.5563,0.0344,0.5563,0.4093
+986,5,"you know, and then he just goes and has to humiliate me by writing about me on his blog so the entire world can read it.",Complain,"00:04:56,212","00:05:02,676",bigbang,Penny,negative,0.8255,0.0107,0.8255,0.1638
+986,7,not that i need to know the details of your sex life.,Explain,"00:05:16,065","00:05:18,650",bigbang,Leonard,neutral,0.6009,0.0277,0.3714,0.6009
+986,8,i just thought.... never mind.,Explain,"00:05:18,818","00:05:22,112",bigbang,Leonard,neutral,0.7675,0.0958,0.1367,0.7675
+986,10,"might as well read it, everybody else has. go ahead.",Advise,"00:05:24,240","00:05:27,451",bigbang,Penny,neutral,0.6505,0.0839,0.2656,0.6505
+986,11,"oh, god, i just feel so betrayed and embarrassed.",Complain,"00:05:27,618","00:05:31,038",bigbang,Penny,negative,0.9456,0.0056,0.9456,0.0488
+986,12,i just wanna crawl into a hole and die.,Complain,"00:05:31,205","00:05:34,499",bigbang,Penny,negative,0.8972,0.0129,0.8972,0.0899
+986,13,"okay, well, you know, this isn't that bad.",Comfort,"00:05:37,670","00:05:40,172",bigbang,Leonard,positive,0.5716,0.5716,0.0871,0.3413
+986,14,it just paints the picture of a very affectionate woman who's open to expressing her affection in nontraditional locales.,Comfort,"00:05:40,673","00:05:49,306",bigbang,Leonard,positive,0.854,0.854,0.007,0.139
+986,18,doesn't that violate the health code or...?,Doubt,"00:06:07,408","00:06:09,659",bigbang,Leonard,neutral,0.5013,0.0116,0.4871,0.5013
+986,19,"ah, okay.",Acknowledge,"00:06:12,538","00:06:14,289",bigbang,Leonard,neutral,0.5472,0.4222,0.0306,0.5472
+986,20,really? do you think i overreacted?,Confirm,"00:06:19,837","00:06:22,297",bigbang,Penny,negative,0.6277,0.0139,0.6277,0.3584
+986,21,"no, that would be under-reacting.",Oppose,"00:06:28,179","00:06:30,722",bigbang,Leonard,negative,0.6929,0.0156,0.6929,0.2915
+986,23,"yes, you're right.",Agree,"00:06:39,023","00:06:40,565",bigbang,Penny,positive,0.7253,0.7253,0.0164,0.2584
+986,25,what is there to explain? it's all right here.,Doubt,"00:06:48,783","00:06:51,243",bigbang,Leonard,neutral,0.6822,0.2674,0.0503,0.6822
+986,26,it's betrayal.,Criticize,"00:06:51,411","00:06:53,370",bigbang,Leonard,negative,0.8463,0.0107,0.8463,0.143
+986,27,"no, you were right the first time.",Oppose,"00:06:53,538","00:06:55,789",bigbang,Penny,neutral,0.5192,0.3689,0.1119,0.5192
+986,29,i'm pretty sure i never said that.,Oppose,"00:07:03,506","00:07:06,091",bigbang,Leonard,negative,0.4923,0.0281,0.4923,0.4796
+986,30,"no, you did better than that. you helped me see it on my own.",Praise,"00:07:06,676","00:07:09,761",bigbang,Penny,neutral,0.4935,0.3572,0.1494,0.4935
+990,0,"okay, so here's the thing.",Inform,"00:12:22,908","00:12:25,285",bigbang,Penny,neutral,0.8507,0.0541,0.0952,0.8507
+990,1,i guess you're aware that leonard asked me out.,Inform,"00:12:25,453","00:12:28,413",bigbang,Penny,neutral,0.8774,0.0873,0.0353,0.8774
+990,3,"oh, that's nice.",Praise,"00:12:37,173","00:12:39,090",bigbang,Penny,positive,0.9663,0.9663,0.0073,0.0264
+990,5,"you see, i don't spend much time here, and so i've never chosen a place to sit.",Explain,"00:12:50,936","00:12:54,689",bigbang,Sheldon,negative,0.5374,0.0271,0.5374,0.4355
+990,7,there are a number of options and.... i'm really not familiar enough with the cushion densities air-flow patterns and dispersion of sunlight to make an informed choice.,Explain,"00:12:56,942","00:13:07,118",bigbang,Sheldon,negative,0.6191,0.0123,0.6191,0.3686
+990,8,"why don't you pick at random, if you don't like it, sit somewhere else next time?",Advise,"00:13:07,286","00:13:11,039",bigbang,Penny,negative,0.7736,0.0087,0.7736,0.2176
+990,9,"no, no, that's crazy.",Refuse,"00:13:11,207","00:13:13,208",bigbang,Sheldon,negative,0.7684,0.0366,0.7684,0.195
+990,10,you go ahead and talk while i figure it out.,Inform,"00:13:14,627","00:13:18,046",bigbang,Sheldon,neutral,0.8156,0.1047,0.0797,0.8156
+990,11,okay.,Acknowledge,"00:13:18,923","00:13:19,964",bigbang,Penny,neutral,0.6689,0.2585,0.0726,0.6689
+990,12,"well, i suppose so.",Agree,"00:13:29,225","00:13:30,475",bigbang,Sheldon,neutral,0.8202,0.1006,0.0792,0.8202
+990,13,leonard isn't the kind of guy anyone usually goes out with.,Inform,"00:13:45,825","00:13:49,285",bigbang,Sheldon,negative,0.7504,0.0097,0.7504,0.2399
+990,14,would you be open to rotating the couch clockwise 30 degrees?,Asking for opinions,"00:13:50,204","00:13:53,081",bigbang,Sheldon,neutral,0.9206,0.0638,0.0156,0.9206
+990,15,"no. what i'm saying is, leonard might be different in a good way.",Explain,"00:13:53,249","00:13:57,710",bigbang,Penny,neutral,0.7152,0.2189,0.0659,0.7152
+990,19,"but on the other hand if things don't go well with leonard, i risk losing a really good friend.",Explain,"00:14:09,640","00:14:14,435",bigbang,Penny,negative,0.801,0.0129,0.801,0.1861
+990,20,"i mean, he's not looking for a fling.",Explain,"00:14:14,603","00:14:16,354",bigbang,Penny,neutral,0.7082,0.0297,0.262,0.7082
+990,21,i would not say that.,Oppose,"00:14:20,651","00:14:21,776",bigbang,Sheldon,negative,0.5335,0.0317,0.5335,0.4348
+990,22,"no one would say that. a light-year is a unit of distance, not time.",Explain,"00:14:22,945","00:14:26,573",bigbang,Sheldon,negative,0.5746,0.0218,0.5746,0.4036
+990,23,thank you for the clarification.,Thank,"00:14:26,740","00:14:28,783",bigbang,Penny,positive,0.7289,0.7289,0.0192,0.252
+990,26,right. thanks.,Thank,"00:14:45,217","00:14:46,384",bigbang,Penny,positive,0.6632,0.6632,0.0142,0.3226
+990,28,"do you have anything to say that has anything to do with, you know, what i'm talking about?",Asking for opinions,"00:14:55,394","00:15:00,064",bigbang,Penny,neutral,0.8321,0.024,0.1439,0.8321
+990,30,we might consider schrödinger's cat.,Advise,"00:15:03,152","00:15:05,153",bigbang,Sheldon,neutral,0.9302,0.0445,0.0253,0.9302
+990,31,"no, that's mrs. grossinger.",Oppose,"00:15:08,574","00:15:09,824",bigbang,Sheldon,negative,0.559,0.0269,0.559,0.4141
+990,33,"sorry, you diverted me.",Apologise,"00:15:16,415","00:15:17,665",bigbang,Sheldon,negative,0.784,0.0138,0.784,0.2021
+990,34,"anyway, in 1935, erwin schrödinger, in an attempt to explain the copenhagen interpretation of quantum physics, he proposed an experiment.",Introduce,"00:15:17,833","00:15:26,090",bigbang,Sheldon,neutral,0.866,0.1208,0.0132,0.866
+990,35,a cat is placed in a box with a sealed vial of poison that will break open at a random time.,Introduce,"00:15:26,258","00:15:31,971",bigbang,Sheldon,negative,0.5042,0.0118,0.5042,0.484
+990,36,"now, since no one knows when or if the poison has been released until the box is opened, the cat can be thought of as both alive and dead.",Introduce,"00:15:32,139","00:15:41,606",bigbang,Sheldon,negative,0.5417,0.0105,0.5417,0.4478
+990,37,"i'm sorry, i don't get the point.",Apologise,"00:15:46,654","00:15:48,196",bigbang,Penny,negative,0.7543,0.0122,0.7543,0.2336
+990,39,"just like schrödinger's cat, your potential relationship with leonard right now can be thought of as both good and bad.",Explain,"00:15:57,039","00:16:03,544",bigbang,Sheldon,neutral,0.51,0.0572,0.4328,0.51
+990,40,"no, no, no.",Oppose,"00:16:11,553","00:16:13,554",bigbang,Sheldon,negative,0.5052,0.0622,0.5052,0.4326
+1023,0,good morning.,Greet,"00:18:23,018","00:18:24,936",bigbang,Rajesh,positive,0.8689,0.8689,0.01,0.1212
+1023,2,really? why?,Doubt,"00:18:32,402","00:18:33,444",bigbang,Howard,neutral,0.5606,0.0224,0.417,0.5606
+1023,5,yep.,Acknowledge,"00:18:49,962","00:18:51,295",bigbang,Leonard,neutral,0.6275,0.2922,0.0803,0.6275
+1081,1,"ross, i feel terrible.",Complain,"00:15:03,736","00:15:05,570",friends,Joey,negative,0.9306,0.0097,0.9306,0.0597
+1081,3,"you, uh, want me to help you with that?",Confirm,"00:15:14,663","00:15:16,623",friends,Joey,neutral,0.8973,0.079,0.0237,0.8973
+1081,5,"no, i know ross. but what's it short for?",Explain,"00:15:27,635","00:15:30,511",friends,Joey,neutral,0.8757,0.0601,0.0642,0.8757
+1081,9,oh.,Acknowledge,"00:15:38,604","00:15:40,271",friends,Joey,neutral,0.6939,0.1366,0.1695,0.6939
+1081,10,it's pretty.,Praise,"00:15:40,481","00:15:41,522",friends,Joey,positive,0.9513,0.9513,0.0087,0.04
+1081,13,"actually, i'm a paleon... dinosaurs is fine.",Emphasize,"00:16:00,584","00:16:05,964",friends,Ross,positive,0.6288,0.6288,0.016,0.3552
+1081,14,the drawing is not.,Oppose,"00:16:06,465","00:16:08,049",friends,Ross,neutral,0.552,0.0334,0.4145,0.552
+1081,15,"all right. uh, who do you want as your emergency contact?",Asking for opinions,"00:16:12,805","00:16:16,057",friends,Joey,neutral,0.9102,0.0628,0.027,0.9102
+1081,18,i don't think that we are.,Oppose,"00:16:32,616","00:16:34,659",friends,Ross,neutral,0.5593,0.0348,0.406,0.5593
+1081,21,"come on, ross, that didn't mean anything.",Comfort,"00:16:42,960","00:16:45,086",friends,Joey,negative,0.7198,0.0163,0.7198,0.2639
+1090,0,"hi. um, my name's rachel green. i have an appointment for emma.",Greet,"00:11:42,535","00:11:46,037",friends,Rachel,neutral,0.8977,0.0932,0.0091,0.8977
+1090,1,dr. gettleman is finishing up with a patient. he'll be out shortly.,Inform,"00:11:46,205","00:11:49,416",friends,friends person1,neutral,0.8718,0.123,0.0053,0.8718
+1090,2,"okay, thank you.",Thank,"00:11:49,583","00:11:50,625",friends,Rachel,positive,0.8238,0.8238,0.0113,0.1649
+1090,3,"thanks, doctor.",Thank,"00:11:54,004","00:11:55,296",friends,Ross,positive,0.9106,0.9106,0.0074,0.082
+1112,0,hello.,Greet,"00:00:18,143","00:00:19,476",friends,Chandler,neutral,0.6493,0.318,0.0327,0.6493
+1112,3,"oh, and the people are so nice.",Praise,"00:00:37,328","00:00:39,288",friends,Monica,positive,0.9701,0.9701,0.0097,0.0202
+1112,4,"chandler, you will love him.",Inform,"00:00:42,167","00:00:44,293",friends,Monica,positive,0.9662,0.9662,0.0038,0.0301
+1112,5,he is without a doubt the funniest guy i have ever met.,Praise,"00:00:44,461","00:00:47,254",friends,Monica,positive,0.9821,0.9821,0.0048,0.0131
+1126,2,oh. thank you.,Thank,"00:09:05,253","00:09:07,128",friends,Phoebe,positive,0.9033,0.9033,0.0076,0.0891
+1126,5,"mom, dad, this is phoebe.",Introduce,"00:09:15,805","00:09:17,389",friends,friends person1,neutral,0.779,0.1863,0.0347,0.779
+1126,6,"phoebe, these are my parents, theodore and bitsy.",Introduce,"00:09:17,598","00:09:20,267",friends,friends person1,neutral,0.8349,0.1234,0.0417,0.8349
+1126,7,your home is lovely.,Praise,"00:09:30,861","00:09:33,238",friends,Phoebe,positive,0.9766,0.9766,0.0052,0.0182
+1126,8,thank you. i'll give you a tour later. it's actually three floors.,Introduce,"00:09:33,781","00:09:37,242",friends,friends person2,positive,0.8113,0.8113,0.0038,0.185
+1126,10,oh. why don't you come meet our friends?,Invite,"00:09:40,538","00:09:43,915",friends,friends person2,neutral,0.5365,0.0281,0.4354,0.5365
+1126,12,"i'm sure they will, but you don't have to do this.",Comfort,"00:09:50,298","00:09:52,716",friends,friends person1,negative,0.529,0.0412,0.529,0.4298
+1126,13,"phoebe, these are our friends tom and sue engel.",Introduce,"00:10:03,686","00:10:07,147",friends,friends person3,neutral,0.6686,0.2742,0.0572,0.6686
+1126,15,"well, all right. um, originally, i'm from upstate but, um, then my mom killed herself, and my stepdad went to prison.",Introduce,"00:10:14,030","00:10:20,994",friends,Phoebe,negative,0.5066,0.0305,0.5066,0.4629
+1126,16,"so i moved to the city where, um, i lived in a burned-out buick lesabre for a while.",Introduce,"00:10:21,203","00:10:26,833",friends,Phoebe,neutral,0.7515,0.0209,0.2276,0.7515
+1126,18,"and, um, anyway, now i'm a, um, freelance massage therapist um, which isn't always steady money, but at least i don't pay taxes.",Introduce,"00:10:37,845","00:10:47,395",friends,Phoebe,neutral,0.537,0.3997,0.0633,0.537
+1126,19,though maybe just a little less  pimp spit.    okay.,Advise,"00:11:15,216","00:11:19,010",friends,friends person1,neutral,0.7454,0.1876,0.0671,0.7454
+1126,22,yes. i'm sorry. i've never met a boyfriend's parents before.,Apologise,"00:11:57,049","00:12:01,094",friends,Phoebe,neutral,0.5831,0.0829,0.334,0.5831
+1126,23,"but, i mean, you have met humans before, right?",Confirm,"00:12:01,303","00:12:03,930",friends,friends person1,neutral,0.8488,0.0936,0.0576,0.8488
+1126,24,why don't you go talk to my mom?,Advise,"00:12:04,515","00:12:06,349",friends,friends person1,negative,0.6368,0.0119,0.6368,0.3512
+1126,26,"oh, bitsy? um, uh, listen, i wanted to thank you again for having me here tonight.",Thank,"00:12:16,819","00:12:21,114",friends,Phoebe,positive,0.9166,0.9166,0.0031,0.0803
+1126,28,"also, um, i just want you to know what a wonderful man your son is.",Praise,"00:12:22,742","00:12:26,286",friends,Phoebe,positive,0.9731,0.9731,0.006,0.0209
+1126,29,"especially to you, because he's very respectful of women.",Praise,"00:12:31,167","00:12:34,210",friends,Phoebe,positive,0.8376,0.8376,0.0131,0.1493
+1126,30,"no, don't get me wrong. no, not in like a sissy way.",Explain,"00:12:49,351","00:12:52,896",friends,Phoebe,negative,0.5116,0.0515,0.5116,0.4369
+1126,33,awesome.,Praise,"00:13:11,332","00:13:12,415",friends,friends person1,positive,0.9296,0.9296,0.0113,0.0591
+1132,0,"hey, you guys. this is my sister amy.",Introduce,"00:08:27,715","00:08:30,926",friends,Rachel,neutral,0.7501,0.2345,0.0153,0.7501
+1132,1,"this is chandler, joey, phoebe, and you know mon.",Introduce,"00:08:31,093","00:08:34,554",friends,Rachel,neutral,0.8797,0.0785,0.0418,0.8797
+1132,3,yeah.,Acknowledge,"00:08:39,435","00:08:40,810",friends,Joey,neutral,0.7128,0.193,0.0942,0.7128
+1132,7,"thank you, amy.",Thank,"00:09:45,001","00:09:47,210",friends,Ross,positive,0.9487,0.9487,0.0087,0.0426
+1132,11,that's a great movie!,Praise,"00:09:59,265","00:10:01,600",friends,Phoebe,positive,0.9856,0.9856,0.0036,0.0109
+1132,12,but i was thinking about changing her name.,Plan,"00:10:08,983","00:10:11,276",friends,friends person1,neutral,0.8918,0.0373,0.0708,0.8918
+1132,17,why does she keep making that noise?,Asking for opinions,"00:10:25,499","00:10:28,501",friends,friends person1,negative,0.7553,0.0097,0.7553,0.235
+1132,20,i don't believe this. hold on a second. you guys die and i don't get your baby?,Doubt,"00:10:53,277","00:10:58,615",friends,friends person1,negative,0.8996,0.0051,0.8996,0.0953
+1132,21,"amy, see, we're a lot closer to monica and chandler.",Explain,"00:10:58,824","00:11:02,160",friends,Rachel,neutral,0.6815,0.3003,0.0182,0.6815
+1132,22,"we see them every day. and truthfully, you don't seem connected to the baby.",Explain,"00:11:02,328","00:11:06,581",friends,Rachel,neutral,0.5467,0.0245,0.4288,0.5467
+1132,27,seriously?,Doubt,"00:11:38,531","00:11:40,073",friends,friends person1,negative,0.483,0.0379,0.483,0.4791
+1132,28,"everyone, we're using our fancy china and it's very expensive, so please be careful.",Inform,"00:11:47,873","00:11:54,671",friends,Monica,negative,0.75,0.0185,0.75,0.2315
+1143,0,"hey, buddy.",Greet,"00:16:14,014","00:16:15,807",friends,friends person1,neutral,0.6319,0.326,0.0421,0.6319
+1143,1,"uh, hi.",Greet,"00:16:17,101","00:16:19,394",friends,Ross,neutral,0.737,0.2377,0.0253,0.737
+1147,0,here's your ticket.,Inform,"00:20:26,141","00:20:27,558",friends,Joey,neutral,0.8482,0.1326,0.0193,0.8482
+1147,1,"thanks. hey, listen i'm never gonna lie to you again, okay?",Thank,"00:20:27,726","00:20:32,730",friends,Chandler,positive,0.5776,0.5776,0.0607,0.3618
+1147,2,"thanks, man.",Thank,"00:20:36,860","00:20:38,069",friends,Joey,positive,0.9157,0.9157,0.0089,0.0754
+1168,0,"now that i'm back, why don't you just fill me in on what you've been up to?",Asking for opinions,"00:13:34,313","00:13:38,942",friends,Rachel,neutral,0.8328,0.1256,0.0416,0.8328
+1168,1,"well, i've changed your screen saver from that picture of *nsync.",Inform,"00:13:39,109","00:13:43,071",friends,friends person1,neutral,0.7728,0.0975,0.1297,0.7728
+1168,3,"oh, no. i see what you're doing here, all right?",Oppose,"00:13:54,792","00:13:56,960",friends,Rachel,neutral,0.7069,0.0695,0.2236,0.7069
+1168,4,"oh, god. you've totally messed with the back support on my chair.",Complain,"00:14:06,011","00:14:09,639",friends,Rachel,negative,0.9301,0.0086,0.9301,0.0613
+1168,5,"all right, fill me in.",Inform,"00:14:22,403","00:14:23,987",friends,Rachel,neutral,0.8177,0.158,0.0243,0.8177
+1181,0,"oh, hi.",Greet,"00:13:32,520","00:13:34,562",friends,Monica,positive,0.6535,0.6535,0.0127,0.3338
+1181,1,i still can't believe you invited gavin.,Complain,"00:13:34,730","00:13:36,773",friends,Rachel,neutral,0.493,0.0483,0.4587,0.493
+1181,3,maybe he keeps bothering you so much because he likes you.,Explain,"00:13:50,079","00:13:53,122",friends,Monica,neutral,0.6082,0.1532,0.2386,0.6082
+1181,9,"hey, rach. so can i sing  happy birthday  to you now?",Confirm,"00:14:25,114","00:14:27,574",friends,Joey,positive,0.6037,0.6037,0.0044,0.3919
+1181,10,see you later.,Leave,"00:14:32,955","00:14:35,039",friends,Joey,neutral,0.7037,0.2813,0.015,0.7037
+1181,11,"hey, rach. somebody got you shoes.",Inform,"00:14:35,958","00:14:37,792",friends,Monica,neutral,0.7359,0.2367,0.0274,0.7359
+1181,14,"oh, you brought rats to my birthday party?",Doubt,"00:14:56,020","00:14:59,689",friends,Rachel,negative,0.6983,0.0222,0.6983,0.2795
+1181,18,are you comparing my daughter to a rat?,Doubt,"00:15:13,746","00:15:16,623",friends,Rachel,negative,0.8949,0.0045,0.8949,0.1007
+1181,19,no. seven rats.,Oppose,"00:15:16,832","00:15:18,791",friends,Phoebe,negative,0.5697,0.027,0.5697,0.4033
+1181,20,"well, i'm sorry, rachel, but i'm not like you. okay?",Apologise,"00:15:25,841","00:15:28,217",friends,Phoebe,negative,0.831,0.0082,0.831,0.1608
+1182,1,"right behind you, big guy.",Inform,"00:15:49,281","00:15:51,950",friends,Chandler,positive,0.6711,0.6711,0.0088,0.3201
+1187,2,"no, i totally disagree. i think it's fine for a guy to do something like that.",Oppose,"00:03:07,062","00:03:11,025",friends,Monica,negative,0.5769,0.0223,0.5769,0.4008
+1187,4,"before i forget, are you coming to mike's piano bar tonight?",Invite,"00:03:37,843","00:03:40,804",friends,Phoebe,neutral,0.8902,0.0936,0.0162,0.8902
+1187,8,nope. nope. it's not working on me.,Oppose,"00:04:06,413","00:04:09,875",friends,Monica,negative,0.8414,0.0113,0.8414,0.1473
+1187,9,"wow, i must be growing up.",Flaunt,"00:04:10,042","00:04:13,087",friends,Monica,positive,0.5674,0.5674,0.1172,0.3153
+1187,10,"okay, fine. just please come and support mike. you don't have to sing.",Ask for help,"00:04:14,755","00:04:19,134",friends,Phoebe,positive,0.4958,0.4958,0.0467,0.4575
+1187,11,"hi, you guys. listen, i really need your help.",Ask for help,"00:04:28,435","00:04:30,938",friends,Rachel,positive,0.4773,0.4773,0.0924,0.4304
+1187,16,"oh, yeah.",Acknowledge,"00:04:55,629","00:04:57,214",friends,Monica,neutral,0.4996,0.4573,0.0432,0.4996
+1187,21,sounds like you need to think about what you want and talk to gavin.,Advise,"00:05:30,372","00:05:33,917",friends,Monica,neutral,0.7423,0.0332,0.2245,0.7423
+1187,22,"wow! five months maternity leave, you're back for four days kiss a co-worker and call in sick. they are lucky to have you.",Taunt,"00:05:42,843","00:05:50,267",friends,Phoebe,positive,0.9398,0.9398,0.0117,0.0485
+1197,2,wait a minute. you haven't even told her you are a doctor yet?,Confirm,"00:25:57,181","00:26:00,309",friends,Rachel,neutral,0.5709,0.0229,0.4063,0.5709
+1197,3,"actually, about an hour and a half.",Emphasize,"00:26:02,645","00:26:05,773",friends,friends person1,neutral,0.8794,0.1028,0.0178,0.8794
+1197,5,you feel that too? oh!,Confirm,"00:26:10,695","00:26:13,030",friends,friends person1,neutral,0.7217,0.1187,0.1596,0.7217
+1197,6,i don't know. are we just kissing guys on balconies?,Taunt,"00:26:27,920","00:26:30,464",friends,Ross,neutral,0.7205,0.0245,0.255,0.7205
+1197,8,score.,Praise,"00:27:14,383","00:27:16,344",friends,Rachel,neutral,0.7368,0.1714,0.0918,0.7368
+1197,11,because you've been out there in bars and on balconies for over a month now. and you don't even have the courtesy to tell me.,Criticize,"00:27:49,627","00:27:57,259",friends,Ross,negative,0.8333,0.0095,0.8333,0.1573
+1197,12,from the guy in the bar? why didn't i get that message?,Doubt,"00:28:01,138","00:28:04,934",friends,Rachel,neutral,0.6399,0.0117,0.3484,0.6399
+1197,13,because i folded it up and put it in my pants pocket.,Explain,"00:28:05,142","00:28:08,312",friends,Ross,neutral,0.8837,0.0732,0.0431,0.8837
+1197,17,who do you think you are? who are you to decide what messages i should or should not get?!,Criticize,"00:28:26,789","00:28:32,628",friends,Rachel,negative,0.7504,0.0112,0.7504,0.2384
+1197,18,i actually came in here hoping to have a mature conversation about us.,Explain,"00:28:39,385","00:28:43,597",friends,Rachel,neutral,0.7365,0.1758,0.0878,0.7365
+1197,20,"that's not the point, okay? the point is you are the one who moved on and didn't tell anyone.",Criticize,"00:28:56,569","00:29:03,784",friends,Ross,negative,0.6851,0.0104,0.6851,0.3045
+1197,21,"oh, god, ross, this is just so messed up.",Complain,"00:29:03,993","00:29:08,122",friends,Rachel,negative,0.9491,0.0053,0.9491,0.0457
+1197,23,"so, what do you wanna do?",Asking for opinions,"00:29:43,574","00:29:46,035",friends,Ross,neutral,0.9259,0.0508,0.0233,0.9259
+1229,0,because i told everyone he slept with dinosaurs.,Explain,"00:06:44,058","00:06:47,228",friends,Chandler,negative,0.5272,0.0282,0.5272,0.4446
+1229,2,hello?,Greet,"00:07:01,868","00:07:03,035",friends,Monica,neutral,0.8075,0.1413,0.0512,0.8075
+1229,8,i'm so gonna get back at ross.,Plan,"00:07:23,139","00:07:25,933",friends,Chandler,positive,0.5157,0.5157,0.0746,0.4097
+1229,10,i'm dead?,Doubt,"00:07:36,527","00:07:39,071",friends,Ross,neutral,0.7029,0.0404,0.2566,0.7029
+1229,12,posting that i died? that really isn't funny.,Criticize,"00:07:43,784","00:07:47,580",friends,Ross,negative,0.935,0.0046,0.935,0.0603
+1229,14,"oh, please. hit by a blimp?",Doubt,"00:07:49,957","00:07:52,627",friends,Ross,negative,0.746,0.0403,0.746,0.2137
+1229,16,unbelievable. my classmates are gonna think i'm dead.,Complain,"00:07:58,299","00:08:01,594",friends,Ross,negative,0.8847,0.0158,0.8847,0.0995
+1229,18,you're messing with people's feelings here.,Criticize,"00:08:05,014","00:08:07,016",friends,Ross,negative,0.8345,0.0067,0.8345,0.1588
+1229,19,you wanna talk about people's feelings?,Doubt,"00:08:07,224","00:08:08,768",friends,Chandler,neutral,0.6246,0.0163,0.3591,0.6246
+1229,20,you should have heard how hurt professor stern was when i told him i wouldn't be able to go with him to key west!,Complain,"00:08:08,935","00:08:14,231",friends,Chandler,negative,0.8573,0.0105,0.8573,0.1322
+1229,21,you've really crossed a line here. but that's okay.,Criticize,"00:08:15,900","00:08:18,778",friends,Ross,negative,0.729,0.022,0.729,0.2489
+1239,2,you assume because i was heavy that's the only way i could win something?,Doubt,"00:03:19,575","00:03:23,078",friends,Monica,negative,0.5969,0.0391,0.5969,0.364
+1239,4,they're towing a car.,Inform,"00:03:34,715","00:03:37,301",friends,Ross,neutral,0.8398,0.0587,0.1015,0.8398
+1239,6,"ross, you don't have emma! rachel, you don't have emma!",Inform,"00:03:41,388","00:03:44,058",friends,Joey,negative,0.5928,0.0338,0.5928,0.3735
+1239,10,"well, there's two spots left, right?",Confirm,"00:04:59,925","00:05:01,802",friends,Rachel,neutral,0.9133,0.0755,0.0112,0.9133
+1239,15,i thought we could use some extra luck so i brought a wishbone home from work.,Inform,"00:05:20,571","00:05:24,867",friends,Monica,positive,0.5627,0.5627,0.0129,0.4244
+1239,16,"a psychic and a wishbone? guys, give someone else a chance.",Taunt,"00:05:25,075","00:05:31,540",friends,Ross,negative,0.7317,0.0193,0.7317,0.249
+1239,19,i don't want that turkey smell all over my hands.,Refuse,"00:05:46,055","00:05:48,432",friends,Rachel,negative,0.9078,0.0109,0.9078,0.0813
+1239,22,"but you're wishing for what we think, aren't you?",Confirm,"00:06:10,954","00:06:13,499",friends,Monica,neutral,0.6041,0.0198,0.3761,0.6041
+1239,27,that thing gets hot!,Complain,"00:06:32,601","00:06:34,645",friends,Ross,negative,0.5979,0.1273,0.5979,0.2747
+1239,28,how are you gonna feel if we actually do win?,Asking for opinions,"00:06:36,647","00:06:38,857",friends,Rachel,neutral,0.7267,0.1341,0.1392,0.7267
+1239,29,why would i eat my own arm?,Doubt,"00:07:11,265","00:07:12,724",friends,Ross,negative,0.8281,0.0086,0.8281,0.1633
+1239,33,"but just the fact that you want me to have fun with you guys, that's so sweet.",Praise,"00:07:37,833","00:07:41,712",friends,Ross,positive,0.9672,0.9672,0.0066,0.0262
+1239,35,"so now that you're in, what are you gonna do if we win?",Asking for opinions,"00:07:50,345","00:07:53,015",friends,Chandler,neutral,0.8696,0.096,0.0343,0.8696
+1239,38,you won't let me buy the knicks? i can't believe you're taking this away.,Doubt,"00:08:23,962","00:08:27,466",friends,Joey,negative,0.9037,0.006,0.9037,0.0903
+1239,40,"oh, i've gotten into the habit of calling rachel  mommy  when we're around emma.",Explain,"00:08:41,188","00:08:45,984",friends,Ross,neutral,0.7777,0.1516,0.0707,0.7777
+1239,44,"i, uh-i was just talking about rachel.",Explain,"00:09:05,671","00:09:08,549",friends,Ross,neutral,0.9054,0.0592,0.0354,0.9054
+1239,47,what? susan got it? how?,Doubt,"00:09:31,947","00:09:34,491",friends,Chandler,neutral,0.6444,0.0129,0.3428,0.6444
+1239,51,we divide them into six groups of 40.,Arrange,"00:10:06,898","00:10:08,942",friends,Monica,neutral,0.9138,0.049,0.0372,0.9138
+1239,52,the remaining 10 can be read by whoever finishes first.,Inform,"00:10:09,109","00:10:12,154",friends,Monica,neutral,0.9419,0.0513,0.0068,0.9419
+1239,54,"heh. uh, no, you didn't. you must be mistaken.",Oppose,"00:10:26,001","00:10:30,380",friends,Monica,neutral,0.5143,0.0269,0.4589,0.5143
+1239,55,"okay, fine. i bought 20 extra tickets for me and chandler.",Acknowledge,"00:10:40,682","00:10:44,102",friends,Monica,positive,0.5386,0.5386,0.0078,0.4535
+1239,58,i was with you the whole time. when did you even get those?,Doubt,"00:10:59,034","00:11:03,163",friends,Joey,neutral,0.813,0.1244,0.0626,0.813
+1239,61,how are you gonna feel when you win and lose your friends?,Asking for opinions,"00:11:14,383","00:11:17,219",friends,Rachel,neutral,0.5121,0.04,0.4479,0.5121
+1239,62,"chandler, would you just tell her what she did was wrong?",Confirm,"00:11:26,645","00:11:29,856",friends,Rachel,negative,0.6788,0.0089,0.6788,0.3122
+1239,63,fine. don't be my friends. i'll buy new friends.,Taunt,"00:11:50,544","00:11:55,257",friends,Monica,neutral,0.5512,0.1198,0.329,0.5512
+1239,64,i want my tickets too! and i'm buying the knicks!,Plan,"00:12:03,390","00:12:05,892",friends,Joey,positive,0.6315,0.6315,0.0188,0.3498
+1239,66,cool. then i want mine too! and if i win i'm gonna put it all into a very low-yield bond!,Plan,"00:12:08,687","00:12:14,401",friends,Ross,positive,0.9153,0.9153,0.0057,0.079
+1239,67,"no. no, we should divide them up and i should get extra because we used my car!",Prevent,"00:12:19,114","00:12:23,744",friends,Monica,negative,0.5191,0.0363,0.5191,0.4446
+1239,68,"just give them to me, and i'll split them up!",Arrange,"00:12:32,544","00:12:35,046",friends,Rachel,neutral,0.6907,0.1339,0.1754,0.6907
+1239,69,"god, i can't take it anymore! i'm putting an end to this!",Complain,"00:12:40,093","00:12:43,138",friends,Phoebe,negative,0.9317,0.0113,0.9317,0.057
+1241,0,"what a beautiful night to be running around the street, looking for tickets.",Joke,"00:13:52,040","00:13:56,378",friends,Phoebe,positive,0.9468,0.9468,0.0064,0.0468
+1241,1,and the wind sure made it fun.,Joke,"00:13:57,128","00:13:59,339",friends,Phoebe,positive,0.9648,0.9648,0.005,0.0302
+1241,3,weird your psychic didn't mention anything about the scary pigeon.,Taunt,"00:14:08,723","00:14:12,477",friends,Ross,negative,0.7207,0.0142,0.7207,0.2652
+1241,5,so excuse me for being a little skittish.,Apologise,"00:14:17,774","00:14:22,070",friends,Phoebe,neutral,0.5042,0.0468,0.449,0.5042
+1241,6,there's two messages. this could be from work.,Inform,"00:14:22,237","00:14:24,406",friends,Chandler,neutral,0.9017,0.0568,0.0415,0.9017
+1241,8,"gosh, i'm so sorry, honey.",Apologise,"00:15:11,244","00:15:13,997",friends,Monica,negative,0.8972,0.0106,0.8972,0.0922
+1241,9,it is so unfair. it's like that time they promoted saundra over me at work.,Complain,"00:15:15,874","00:15:20,795",friends,Rachel,negative,0.9199,0.0056,0.9199,0.0745
+1241,10,was she related to ralph lauren?,Confirm,"00:15:21,004","00:15:22,714",friends,Chandler,neutral,0.9557,0.0209,0.0234,0.9557
+1241,11,"no, she was just much better at her job than me.",Explain,"00:15:22,923","00:15:26,593",friends,Rachel,positive,0.784,0.784,0.0375,0.1785
+1241,12,"you guys, the drawing's about to start.",Inform,"00:15:26,801","00:15:28,637",friends,Phoebe,neutral,0.641,0.3535,0.0054,0.641
+1241,13,"honey, you're being really strong about this.",Praise,"00:15:34,517","00:15:37,312",friends,Monica,positive,0.9425,0.9425,0.0089,0.0487
+1241,19,phoebe's totally ruined that for me.,Complain,"00:16:00,460","00:16:03,129",friends,Ross,negative,0.9293,0.0068,0.9293,0.0638
+1241,20,"hi, mom. put her back on.",Greet,"00:16:06,758","00:16:08,259",friends,Rachel,neutral,0.8127,0.1285,0.0588,0.8127
+1241,22,come on!,Invite,"00:16:25,944","00:16:26,987",friends,Ross,positive,0.5728,0.5728,0.0483,0.3789
+1241,23,"mom, please, i know you love your new lips, but i can barely understand you.",Complain,"00:16:27,195","00:16:32,659",friends,Rachel,negative,0.6578,0.0917,0.6578,0.2505
+1241,24,would you please just let me say good night to my daughter?,Confirm,"00:16:32,826","00:16:35,954",friends,Rachel,neutral,0.7269,0.2459,0.0272,0.7269
+1241,25,"all right, check your numbers! make me rich.",Inform,"00:16:38,748","00:16:42,460",friends,Monica,positive,0.6658,0.6658,0.0548,0.2794
+1241,26,"you guys, you're not gonna believe this.",Inform,"00:16:43,920","00:16:45,922",friends,Rachel,negative,0.7797,0.0214,0.7797,0.1989
+1241,30,why aren't you more excited?,Doubt,"00:17:05,066","00:17:06,776",friends,Rachel,neutral,0.496,0.3479,0.1561,0.496
+1241,31,"rach, heh,  gleba  is not a word.",Explain,"00:17:07,527","00:17:11,239",friends,Ross,neutral,0.4987,0.0658,0.4355,0.4987
+1241,34,"here it is!  the fleshy, spore-bearing inner mass of a certain fungi.  heh.",Introduce,"00:17:54,449","00:18:04,584",friends,Rachel,neutral,0.7012,0.2491,0.0497,0.7012
+1241,39,no!,Complain,"00:18:31,611","00:18:33,655",friends,Monica,neutral,0.5115,0.4033,0.0851,0.5115
+1241,40,it's your boss.,Introduce,"00:18:39,828","00:18:40,870",friends,Monica,neutral,0.7341,0.1013,0.1646,0.7341
+1259,0,"oh, hey, you guys, this is charlie.",Introduce,"00:09:13,290","00:09:15,543",friends,Ross,neutral,0.5279,0.4619,0.0102,0.5279
+1259,1,"oh, okay. now, what do you think of renyard's new theory of species variegation in segmented arthropods?",Asking for opinions,"00:09:24,635","00:09:31,183",friends,Phoebe,neutral,0.9418,0.0443,0.0139,0.9418
+1259,3,"oh, i'm sorry. i have to take this. excuse me.",Apologise,"00:09:38,524","00:09:41,402",friends,friends person2,negative,0.7582,0.015,0.7582,0.2268
+1259,4,renyard's theory of species variegation?,Doubt,"00:09:41,694","00:09:44,280",friends,Ross,neutral,0.9295,0.0439,0.0265,0.9295
+1259,5,i saw the article on your coffee table. i memorized the title to freak you out.,Explain,"00:09:44,447","00:09:49,618",friends,Phoebe,neutral,0.5825,0.0473,0.3701,0.5825
+1259,6,so did you two have fun?,Asking for opinions,"00:09:51,787","00:09:53,456",friends,Monica,positive,0.8021,0.8021,0.0046,0.1933
+1259,7,"oh, my god. she's great.",Praise,"00:09:53,622","00:09:56,083",friends,Ross,positive,0.9851,0.9851,0.0055,0.0094
+1259,8,"we have so much in common, and she's just cool, you know? and funny.",Praise,"00:09:56,250","00:10:00,546",friends,Ross,positive,0.9793,0.9793,0.0047,0.016
+1259,9,hi!,Greet,"00:10:04,759","00:10:05,801",friends,Monica,positive,0.7122,0.7122,0.019,0.2688
+1259,11,newcastle disease is a secretion-borne virus that only affects chickens and other poultry.,Explain,"00:10:31,619","00:10:37,041",friends,friends person2,negative,0.762,0.0095,0.762,0.2285
+1259,12,"i'm sorry. rachel, this is charlie wheeler. she's a colleague.",Introduce,"00:10:41,504","00:10:44,840",friends,Ross,neutral,0.5014,0.0199,0.4786,0.5014
+1259,14,you're not sick.,Oppose,"00:10:59,355","00:11:00,606",friends,Monica,neutral,0.6292,0.1314,0.2394,0.6292
+1259,16,"okay, then why are you all dressed up?",Doubt,"00:11:02,900","00:11:05,361",friends,Monica,neutral,0.8094,0.0451,0.1455,0.8094
+1259,17,"when you're sick, you do whatever you can to make yourself feel better.",Inform,"00:11:07,488","00:11:11,408",friends,Rachel,neutral,0.5622,0.2143,0.2235,0.5622
+1259,19,"no, i heard you before. that is so not what this is.",Oppose,"00:11:16,455","00:11:19,250",friends,Rachel,negative,0.8233,0.0086,0.8233,0.1681
+1259,20,okay.,Acknowledge,"00:11:22,336","00:11:23,379",friends,Rachel,neutral,0.6689,0.2585,0.0726,0.6689
+1259,21,what?!,Doubt,"00:11:30,761","00:11:32,513",friends,Monica,neutral,0.6232,0.2258,0.151,0.6232
+1259,22,"wait, joey's having a party, and he wasn't gonna invite us?",Doubt,"00:11:48,195","00:11:51,824",friends,Phoebe,negative,0.5698,0.0114,0.5698,0.4188
+1259,23,he does it every year. that's why he's sending you to the play.,Inform,"00:11:51,991","00:11:55,578",friends,Rachel,neutral,0.7109,0.2728,0.0163,0.7109
+1259,24,that's why he sent us to that medieval restaurant and to that button factory.,Explain,"00:11:55,744","00:11:59,957",friends,Rachel,neutral,0.5374,0.0471,0.4156,0.5374
+1259,25,and that horrible museum tour?,Doubt,"00:12:00,124","00:12:02,376",friends,Phoebe,negative,0.9151,0.0075,0.9151,0.0773
+1259,27,"hey, you guys, i'm turning in. have fun.",Greet,"00:12:08,507","00:12:11,302",friends,Joey,positive,0.9525,0.9525,0.0046,0.043
+1259,29,nice to meet you.,Greet,"00:12:30,988","00:12:32,323",friends,Joey,positive,0.919,0.919,0.0061,0.0749
+1263,0,"ross, this is one of my costars, dirk. dirk, this is my good friend ross.",Introduce,"00:17:49,723","00:17:53,977",friends,Joey,positive,0.8766,0.8766,0.0042,0.1192
+1263,1,i'm not an actor. i'm a professor of paleontology.,Introduce,"00:17:56,730","00:18:00,108",friends,Ross,neutral,0.7711,0.1699,0.059,0.7711
+1263,2,"hey, well, listen, i play a scientist on days.",Introduce,"00:18:03,237","00:18:05,989",friends,friends person1,neutral,0.739,0.2271,0.0339,0.739
+1263,3,dirk was wondering about the woman you brought and if you two are together?,Confirm,"00:18:10,953","00:18:15,874",friends,Joey,neutral,0.9298,0.0608,0.0094,0.9298
+1263,4,"hey, i got a 690 on my sats.",Flaunt,"00:18:22,548","00:18:25,676",friends,friends person1,neutral,0.5549,0.438,0.007,0.5549
+1263,7,"don't worry, joe. i won't come next year!",Comfort,"00:18:36,478","00:18:39,690",friends,Monica,neutral,0.5543,0.2337,0.212,0.5543
+1263,9,just some boys gave me their phone numbers.,Explain,"00:18:46,613","00:18:49,116",friends,Rachel,neutral,0.815,0.0492,0.1358,0.815
+1263,10,i think i am.,Acknowledge,"00:18:58,959","00:19:01,169",friends,Rachel,neutral,0.7723,0.1725,0.0552,0.7723
+1263,15,"it's just that, you know, they're not really good enough for you and you deserve the best.",Comfort,"00:19:24,610","00:19:30,407",friends,Joey,negative,0.6357,0.049,0.6357,0.3153
+1263,17,who?,Doubt,"00:19:37,539","00:19:39,249",friends,Rachel,neutral,0.7543,0.1557,0.09,0.7543
+1263,19,what?,Doubt,"00:19:44,338","00:19:45,922",friends,Rachel,neutral,0.6582,0.2022,0.1396,0.6582
+1263,20,"yeah, because we live together. it's a joke! it's a joke.",Joke,"00:19:48,592","00:19:51,762",friends,Joey,negative,0.631,0.1043,0.631,0.2648
+1267,0,"hey, thank you so much for these tickets, chandler.",Thank,"00:23:25,600","00:23:28,478",friends,Phoebe,positive,0.9838,0.9838,0.0021,0.0141
+1267,2,you're so wonderful.,Praise,"00:23:33,191","00:23:34,985",friends,Monica,positive,0.9653,0.9653,0.0132,0.0215
+1267,3,i can't believe you guys bought that. enjoy your slow death.,Leave,65,"00:23:48,790",friends,Chandler,negative,0.8938,0.0147,0.8938,0.0915
+1285,1,which is like the highest level of hotness.,Praise,"00:18:34,530","00:18:37,240",friends,Joey,positive,0.5723,0.5723,0.0929,0.3348
+1285,2,then don't go.,Advise,"00:18:41,912","00:18:42,954",friends,Joey,neutral,0.5417,0.0452,0.4132,0.5417
+1285,4,"all right, then you go to that party, and you pretend to be over mike.",Advise,"00:18:52,881","00:18:57,468",friends,Joey,neutral,0.72,0.1244,0.1556,0.72
+1285,6,phoebe! hi.,Greet,"00:19:21,118","00:19:22,702",friends,friends person1,positive,0.9064,0.9064,0.0032,0.0904
+1285,7,wow! you look unbelievable.,Praise,"00:19:25,956","00:19:28,291",friends,friends person1,positive,0.9525,0.9525,0.0132,0.0343
+1285,8,"oh, yeah, well... what are you doing here?",Care,"00:19:28,458","00:19:33,838",friends,Phoebe,neutral,0.8822,0.0578,0.06,0.8822
+1285,10,"well, what happened?",Doubt,"00:19:37,134","00:19:38,342",friends,Phoebe,neutral,0.8317,0.0221,0.1462,0.8317
+1285,12,yeah.,Acknowledge,"00:19:43,557","00:19:45,016",friends,Phoebe,neutral,0.7128,0.193,0.0942,0.7128
+1285,14,well great that you're back. how are you?,Care,"00:19:52,232","00:19:56,777",friends,Phoebe,positive,0.9879,0.9879,0.0024,0.0097
+1285,19,"well, this is probably a stupid question, seeing that you look like that but, um, do you have someplace that you need to be right now?",Care,"00:20:42,532","00:20:50,122",friends,friends person1,negative,0.5984,0.0158,0.5984,0.3858
+1285,20,"uh, do you smell beets?",Confirm,"00:21:03,053","00:21:05,721",friends,friends person1,neutral,0.8854,0.036,0.0786,0.8854
+1285,22,"no, that's david.",Introduce,"00:21:15,148","00:21:17,316",friends,Rachel,neutral,0.6543,0.0589,0.2868,0.6543
+1285,23,there's a third guy?,Doubt,"00:21:17,484","00:21:20,236",friends,friends person2,neutral,0.9435,0.0353,0.0212,0.9435
+1294,0,"everyone, i would like to make a toast to rachel and joey.",Plan,"00:16:37,162","00:16:43,793",friends,Ross,positive,0.5586,0.5586,0.0087,0.4327
+1294,5,"oh, my god, are we supposed to answer?",Asking for opinions,"00:17:03,355","00:17:04,939",friends,Rachel,negative,0.7831,0.014,0.7831,0.2029
+1294,9,"ross, you don't seem okay.",Care,"00:18:05,834","00:18:07,210",friends,Rachel,negative,0.8245,0.0112,0.8245,0.1644
+1294,11,"wait, ross. ross, i, um... i have to take off.",Leave,"00:18:18,555","00:18:21,891",friends,friends person1,neutral,0.8587,0.1077,0.0336,0.8587
+1294,12,i have an early class in the morning.,Explain,"00:18:24,061","00:18:26,729",friends,friends person1,neutral,0.8055,0.056,0.1385,0.8055
+1294,13,but this has been lovely.,Praise,"00:18:26,897","00:18:30,316",friends,friends person1,positive,0.9722,0.9722,0.0074,0.0204
+1294,16,fine.,Leave,"00:18:53,674","00:18:55,424",friends,friends person1,neutral,0.5644,0.3596,0.076,0.5644
+1294,18,hey.,Greet,"00:19:01,932","00:19:03,141",friends,Ross,neutral,0.7468,0.2175,0.0358,0.7468
+1294,20,"you know what, ross, i think, uh, we're gonna take off too.",Leave,"00:19:07,604","00:19:10,690",friends,Rachel,neutral,0.6174,0.3714,0.0112,0.6174
+1294,21,"oh, oh. heh. of course. god, i'm so stupid.",Complain,"00:19:10,858","00:19:15,820",friends,Ross,negative,0.8606,0.0368,0.8606,0.1026
+1294,23,"i mean, you probably just want to be alone.",Explain,"00:19:17,698","00:19:20,158",friends,Ross,negative,0.6113,0.0152,0.6113,0.3735
+1294,26,i think i'm gonna stay here and make sure he's okay.,Plan,"00:19:43,515","00:19:46,517",friends,Joey,neutral,0.5731,0.4035,0.0234,0.5731
+1294,28,so you took off my pants and shoes?,Confirm,"00:20:29,811","00:20:32,939",friends,Ross,neutral,0.7282,0.0325,0.2393,0.7282
+1294,29,"no. no, no.",Oppose,"00:20:33,106","00:20:34,815",friends,Joey,negative,0.6154,0.0373,0.6154,0.3472
+1294,31,"ahem. look, uh, ross about rachel and i. listen, you don't have to worry about that because nothing's gonna happen.",Comfort,"00:20:41,031","00:20:50,373",friends,Joey,neutral,0.6308,0.1763,0.1929,0.6308
+1294,32,what do you mean?,Doubt,"00:20:50,540","00:20:51,791",friends,Ross,neutral,0.8419,0.0478,0.1103,0.8419
+1294,34,"it's okay, ross. you know, i totally understand.",Comfort,"00:21:03,470","00:21:06,931",friends,Joey,positive,0.6706,0.6706,0.0317,0.2977
+1294,39,has it been that long?,Confirm,"00:21:31,456","00:21:32,748",friends,Ross,neutral,0.8815,0.0379,0.0806,0.8815
+1294,41,"this is crazy. i mean, six years and because of me, you guys aren't gonna be together?",Doubt,"00:21:37,629","00:21:44,885",friends,Ross,negative,0.8724,0.0098,0.8724,0.1178
+1294,42,really what is this thing with you and rachel?,Care,"00:21:48,390","00:21:53,185",friends,Ross,negative,0.7833,0.0059,0.7833,0.2109
+1294,45,and she feels the same way?,Confirm,"00:22:15,417","00:22:18,210",friends,Ross,neutral,0.6213,0.022,0.3567,0.6213
+1294,46,i think so.,Agree,"00:22:20,172","00:22:22,256",friends,Joey,neutral,0.7932,0.1496,0.0572,0.7932
+1294,47,"well, then maybe it's time we all moved on.",Advise,"00:22:24,676","00:22:28,721",friends,Ross,neutral,0.586,0.033,0.381,0.586
+1294,48,i will be.,Plan,"00:22:37,314","00:22:39,023",friends,Ross,neutral,0.5595,0.3991,0.0414,0.5595
+1294,49,"oh, my god, i'm still with charlie, aren't i?",Confirm,"00:22:44,988","00:22:47,490",friends,Ross,neutral,0.499,0.4387,0.0622,0.499
+1294,52,you sure about this?,Doubt,"00:23:00,754","00:23:02,546",friends,Joey,neutral,0.8949,0.0328,0.0723,0.8949
+1305,0,okay.,Acknowledge,"00:19:59,239","00:20:00,698",friends,friends person1,neutral,0.6689,0.2585,0.0726,0.6689
+1305,1,wait. there's two sets of nozzles. which one is it? which one is it?,Ask for help,"00:20:13,754","00:20:19,467",friends,Ross,neutral,0.9226,0.0477,0.0297,0.9226
+1306,0,really?,Confirm,"00:23:48,260","00:23:49,802",friends,Ross,neutral,0.667,0.1275,0.2054,0.667
+1306,2,no. i just had to get a picture of this. i'll see you later.,Leave,"00:23:56,101","00:24:02,148",friends,Chandler,neutral,0.808,0.0726,0.1195,0.808
+1312,0,"now, another way to organize your stuffed animals is by size.",Inform,"00:19:46,476","00:19:50,813",friends,Monica,neutral,0.8199,0.1626,0.0175,0.8199
+1312,1,game?,Confirm,"00:19:55,319","00:19:56,986",friends,Monica,neutral,0.7952,0.1197,0.0851,0.7952
+1312,2,"emma, do you even know it's your birthday today? you're 1.",Asking for opinions,"00:19:57,154","00:20:01,532",friends,Chandler,neutral,0.5354,0.098,0.3666,0.5354
+1312,3,one year old. that's little.,Inform,"00:20:01,700","00:20:04,410",friends,Chandler,neutral,0.5862,0.1173,0.2965,0.5862
+1312,6,did i teach her that? did i just impart wisdom?,Confirm,"00:20:12,836","00:20:16,297",friends,Chandler,neutral,0.841,0.112,0.0469,0.841
+1312,8,me too.,Agree,"00:20:21,803","00:20:23,721",friends,Chandler,neutral,0.7456,0.1468,0.1076,0.7456
+1312,9,i wasn't. let's get going.,Plan,"00:20:34,775","00:20:36,275",friends,Monica,neutral,0.6852,0.2275,0.0874,0.6852
+1312,10,"i just felt so bad missing this. so i just slipped him a little something, you know.",Explain,"00:20:45,077","00:20:50,039",friends,Phoebe,negative,0.7239,0.0219,0.7239,0.2542
+1312,13,i've been here the whole time.,Inform,"00:21:02,427","00:21:04,887",friends,Joey,neutral,0.8534,0.1192,0.0274,0.8534
+1312,15,"i don't care that you left. i'm just glad that you're here. thanks, you guys.",Thank,"00:21:10,519","00:21:14,522",friends,Rachel,positive,0.9298,0.9298,0.0116,0.0586
+1312,17,"oh, emma, that's right. you're that many.",Praise,"00:21:24,908","00:21:28,953",friends,Ross,neutral,0.6434,0.2987,0.0579,0.6434
+1312,18,"oh, my god, our daughter's a genius.",Praise,"00:21:29,121","00:21:31,789",friends,Ross,positive,0.9774,0.9774,0.0076,0.015
+1312,20,thanks.,Thank,"00:21:45,929","00:21:47,680",friends,Monica,positive,0.7209,0.7209,0.0209,0.2582
+1320,0,"so how's the, uh, baby-styling business going?",Care,"00:27:41,493","00:27:44,703",friends,Rachel,neutral,0.9017,0.0394,0.059,0.9017
+1320,3,"there's ross. hey, ross.",Greet,"00:27:55,799","00:27:58,759",friends,friends person1,positive,0.5207,0.5207,0.0087,0.4706
+1320,4,"hello, ross?",Greet,"00:28:00,303","00:28:02,805",friends,friends person1,neutral,0.8958,0.0854,0.0188,0.8958
+1329,0,"look, i'm sorry i didn't give them your tape.",Apologise,"00:20:05,287","00:20:07,955",friends,Chandler,negative,0.856,0.0083,0.856,0.1357
+1329,1,"that's not the point, chandler. the point is that you lied.",Emphasize,"00:20:12,336","00:20:15,296",friends,Joey,negative,0.846,0.007,0.846,0.1469
+1329,2,i know. you're right.,Agree,"00:20:15,464","00:20:17,298",friends,Chandler,neutral,0.6016,0.3003,0.098,0.6016
+1329,3,"oh, what's it gonna take for you to forgive me?",Asking for opinions,"00:20:17,466","00:20:20,051",friends,Chandler,neutral,0.6135,0.0769,0.3095,0.6135
+1334,1,what's going on?,Doubt,"00:14:52,057","00:14:53,516",friends,friends person1,neutral,0.8592,0.0423,0.0985,0.8592
+1334,3,is he all right out there by himself?,Care,"00:15:14,288","00:15:16,581",friends,friends person1,neutral,0.8789,0.067,0.0541,0.8789
+1337,0,hello?,Greet,"00:21:19,987","00:21:21,320",friends,Monica,neutral,0.8075,0.1413,0.0512,0.8075
+1337,1,"oh, hi.",Greet,"00:21:22,281","00:21:24,073",friends,Monica,positive,0.6535,0.6535,0.0127,0.3338
+1337,2,"oh, my god, really? i can't wait to tell chandler.",Confirm,"00:21:25,033","00:21:28,911",friends,Monica,positive,0.9795,0.9795,0.0034,0.0171
+1337,4,she gave us a great report and we're officially on the waiting list.,Inform,"00:21:35,043","00:21:38,296",friends,Monica,positive,0.9854,0.9854,0.0023,0.0123
+1337,5,hello?,Greet,"00:21:56,940","00:21:58,316",friends,Chandler,neutral,0.8075,0.1413,0.0512,0.8075

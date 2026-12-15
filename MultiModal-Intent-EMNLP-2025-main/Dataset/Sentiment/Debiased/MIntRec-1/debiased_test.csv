@@ -1,0 +1,110 @@
+season,episode,clip,text,label,sentiment,sentiment_score,p_positive,p_negative,p_neutral
+S04,E13,377,i'm not really that happy with you either.,criticize,negative,0.9039,0.0064,0.9039,0.0897
+S05,E07,525,don't be stingy with the squirts.,advise,neutral,0.6245,0.1174,0.2581,0.6245
+S04,E11,270,yeah. yeah. this is definitely overboard.,complain,negative,0.8477,0.0174,0.8477,0.1348
+S05,E12,111,this lipstick is stay all day,introduce,neutral,0.3595,0.3047,0.3358,0.3595
+S05,E07,523,"i'm gonna check on gerald, see if he's done crying in the men's room.",taunt,neutral,0.8099,0.0856,0.1044,0.8099
+S05,E13,23,"yeah, and you wouldn't give me the day off to skype with my boyfriend.",complain,negative,0.7762,0.0124,0.7762,0.2114
+S05,E19,41,great. let's get back to work.,arrange,positive,0.8223,0.8223,0.0348,0.1429
+S06,E03,551,you've gone power mad.,criticize,negative,0.706,0.0337,0.706,0.2603
+S04,E16,387,i don't even know who you're thinking of.,complain,negative,0.7569,0.0158,0.7569,0.2274
+S06,E03,481,why shouldn't we have a debate?,complain,negative,0.5404,0.0134,0.5404,0.4462
+S06,E03,436,i would give jonah a lap dance in a second,joke,positive,0.6983,0.6983,0.0157,0.286
+S06,E07,535,that's past the property line.,complain,neutral,0.8615,0.0605,0.0781,0.8615
+S05,E02,43,"no, i'm- i'm gonna make him look good.",oppose,positive,0.8065,0.8065,0.0251,0.1685
+S05,E18,546,"yeah, but i don't think anyone should have that much power.",oppose,negative,0.712,0.0123,0.712,0.2757
+S04,E13,124,"dina's right, you don't know fashion.",taunt,negative,0.6862,0.0219,0.6862,0.2919
+S04,E14,307,you need to go back up to her and tell her,arrange,neutral,0.8387,0.0608,0.1005,0.8387
+S04,E11,120,"oh, she is the devil.",complain,negative,0.908,0.0128,0.908,0.0792
+S05,E09,22,"now, i'm gonna be a little busy.",inform,neutral,0.7153,0.0939,0.1909,0.7153
+S05,E10,245,"take one whack, all right?",arrange,neutral,0.8136,0.1203,0.0661,0.8136
+S06,E07,287,i am going to sit in traffic for 45 minutes and return this.,leave,negative,0.608,0.0438,0.608,0.3482
+S05,E12,351,"okay, it doesn't matter.",comfort,neutral,0.6669,0.0563,0.2767,0.6669
+S05,E02,97,"yeah, and i said how mateo's always serving up the tea, like when he told that lost little girl because her mommy was hot trash.",joke,negative,0.6022,0.035,0.6022,0.3628
+S05,E19,429,i'll make sure to get the rest of those boxes.,leave,neutral,0.7572,0.2283,0.0145,0.7572
+S05,E12,281,but i can't forgive myself for leaving you for it.,apologise,negative,0.8518,0.0094,0.8518,0.1388
+S05,E17,397,"i probably should've led with that, but you just kept talking and talking about how great you're doing.",complain,positive,0.8983,0.8983,0.0182,0.0835
+S06,E10,26,"carol, you can probably just go start your shift now.",inform,neutral,0.8692,0.1023,0.0285,0.8692
+S05,E02,17,"no, those are yesterday's donuts.",oppose,neutral,0.7718,0.0818,0.1464,0.7718
+S04,E10,506,the guy's a monster.,complain,negative,0.9124,0.0131,0.9124,0.0745
+S06,E06,42,"no, ken, that's my car. that's the managers spot.",oppose,neutral,0.8061,0.0767,0.1172,0.8061
+S05,E19,165,let's not use the word  crazy.,prevent,neutral,0.5222,0.0412,0.4366,0.5222
+S04,E11,416,then they shouldn't have started talking trash about us.,complain,negative,0.8484,0.0072,0.8484,0.1444
+S06,E05,388,and here's the guy we have to thank.,introduce,neutral,0.6393,0.3151,0.0456,0.6393
+S04,E11,5,close. they're supercloud step trackers.,inform,neutral,0.8014,0.148,0.0507,0.8014
+S06,E04,532,i think jerry should have ended up with carol!,advise,neutral,0.6878,0.0555,0.2567,0.6878
+S06,E04,577,it looked kind of like an inside-out otter.,joke,neutral,0.8075,0.0388,0.1537,0.8075
+S04,E05,487,i got a meeting--party.,leave,neutral,0.8668,0.1024,0.0309,0.8668
+S05,E12,332,"fast as lightning, but sharper.",flaunt,neutral,0.6672,0.2819,0.0509,0.6672
+S04,E03,292,jonah and amy are at each other's throats.,inform,negative,0.7482,0.0234,0.7482,0.2284
+S05,E06,289,never mind.,comfort,neutral,0.6351,0.1798,0.1852,0.6351
+S05,E11,308,"might have everybody a little bit on edge, but i mean, everybody gets that you guys matter. we're all good.",inform,positive,0.5519,0.5519,0.0612,0.3869
+S05,E07,354,"what up, dave, is that i asked you hours ago  to assemble the turtle wax endcap, and it's still not done.",criticize,negative,0.8266,0.0109,0.8266,0.1625
+S05,E13,145,"oh, nothing. just having a little thing at my place.",inform,neutral,0.8065,0.1095,0.084,0.8065
+S04,E02,181,she doesn't want us!,complain,negative,0.8491,0.0114,0.8491,0.1395
+S04,E08,6,"anyway, dina i can't go this year",inform,negative,0.8703,0.0096,0.8703,0.1201
+S05,E06,68,we quit telling you weeks ago because you're management.,taunt,negative,0.7987,0.0099,0.7987,0.1914
+S04,E13,225,"and i thought it would be the same, but it's not!",complain,negative,0.751,0.0252,0.751,0.2238
+S05,E16,297,"i thought it was screaming, but i guess i was silent, because you muted me. you took away my voice.",criticize,negative,0.8768,0.0051,0.8768,0.1181
+S04,E03,456,i can do impressions too.,joke,neutral,0.7237,0.2653,0.011,0.7237
+S05,E11,370,their beauty standers are way lower,taunt,negative,0.6496,0.0337,0.6496,0.3167
+S05,E13,122,"hm. eugene, could you get those boxes off from the top shelf, and take them to the back?",ask_help,neutral,0.9484,0.0306,0.021,0.9484
+S05,E12,249,the colors are packaged so you know they go together.,introduce,neutral,0.7136,0.2713,0.0151,0.7136
+S05,E02,249,"it's fine, i'm just gonna put on my sweet and innocent voice, and bam, they won't even know what they're confessing to.",flaunt,positive,0.4369,0.4369,0.1479,0.4152
+S05,E12,176,"kaluiokalani sounds made-up. anyway, just tell him i'm dead.",arrange,negative,0.8328,0.0096,0.8328,0.1576
+S05,E11,8,you don't need to. no.,oppose,neutral,0.5563,0.0378,0.4059,0.5563
+S04,E16,24,"okay, anyway, i need to get a head count so i know who's coming.",inform,neutral,0.8183,0.1134,0.0683,0.8183
+S04,E08,266,"not a refugee, like you. knock on wood.",taunt,negative,0.7347,0.0127,0.7347,0.2526
+S06,E07,333,and we thought of you,inform,neutral,0.7384,0.2369,0.0247,0.7384
+S06,E03,219,both jonah and cheyenne wanna be floor supervisor.,inform,neutral,0.7035,0.1582,0.1383,0.7035
+S04,E16,398,she's a real grumplestiltskin.,criticize,neutral,0.4447,0.1376,0.4176,0.4447
+S05,E13,139,just say that you were with bo all night last thursday.,arrange,neutral,0.8964,0.0803,0.0233,0.8964
+S04,E10,28,"ladies, this is the embalming conference.",introduce,neutral,0.598,0.0575,0.3445,0.598
+S06,E09,384,"yours was just, like, attitude, which is fine.",comfort,neutral,0.5299,0.4212,0.0488,0.5299
+S04,E09,146,"he's in a handball league, he had a deaf girlfriend",introduce,neutral,0.6662,0.0462,0.2876,0.6662
+S05,E19,17,"well, i mean, you almost made me kill your cat.",complain,negative,0.8825,0.0073,0.8825,0.1102
+S04,E10,217,you just throw it in a cart like a sack of margarine.,criticize,neutral,0.5123,0.0243,0.4634,0.5123
+S04,E09,13,and i was wondering if maybe you'd be willing to write a letter of recommendation,ask_help,neutral,0.8925,0.0803,0.0272,0.8925
+S04,E01,446,cease fire! cease fire!,prevent,negative,0.634,0.0395,0.634,0.3265
+S05,E08,308,"no, you don't get a gift card for every stupid little army man.",oppose,negative,0.8749,0.0136,0.8749,0.1115
+S05,E07,535,"these people, they're evil.",criticize,negative,0.94,0.009,0.94,0.051
+S05,E02,395,i once ate a pencil 'cause i thought it was chocolate.,joke,neutral,0.4784,0.0516,0.47,0.4784
+S05,E14,139,"sandra's sister is useless, and jerry's family members",complain,negative,0.9467,0.0046,0.9467,0.0487
+S05,E19,213,"see, look at my dress. it's spotless.",flaunt,positive,0.7876,0.7876,0.0173,0.195
+S05,E17,96,"just a heads up, you might be getting a call",inform,neutral,0.854,0.1049,0.0411,0.854
+S04,E14,198,"so you either interview amy,or i file a 31-j with kyle robichot.",inform,neutral,0.9202,0.0258,0.054,0.9202
+S06,E04,89,not a problem for me.,flaunt,neutral,0.684,0.1711,0.1449,0.684
+S05,E20,25,it's the parents you want to impress,advise,neutral,0.6619,0.1228,0.2153,0.6619
+S05,E08,535,you gotta show her these before you dump her.,advise,neutral,0.5468,0.036,0.4172,0.5468
+S05,E16,436,"no, you know what? uh, everything's not all right.",complain,negative,0.8199,0.0086,0.8199,0.1714
+S05,E06,10,"uh, sandra, can you take the lead on that?",arrange,neutral,0.9295,0.046,0.0244,0.9295
+S04,E13,13,"maybe dina shouldn't have brought her loud, dirty birds into work.",criticize,negative,0.8646,0.0061,0.8646,0.1293
+S05,E19,425,"no, no, jurgen steals all my jobs.",complain,negative,0.8493,0.0158,0.8493,0.1349
+S05,E10,397,"we're--we're not here for the crumbs, you know?",complain,negative,0.6254,0.0219,0.6254,0.3527
+S06,E04,370,how's it going in there?,advise,neutral,0.9451,0.0353,0.0197,0.9451
+S06,E03,112,it's worth a try.,advise,positive,0.812,0.812,0.0114,0.1766
+S05,E11,263,that- that i need until end of day!,leave,neutral,0.6765,0.2607,0.0628,0.6765
+S05,E06,22,he's obviously toxic american masculinity.,taunt,negative,0.906,0.0077,0.906,0.0863
+S05,E10,47,no one moved product like me back at sturgis & sons.,flaunt,neutral,0.6705,0.0802,0.2493,0.6705
+S05,E07,339,"wait, there's one more i want you to try.",introduce,neutral,0.5561,0.4313,0.0126,0.5561
+S04,E14,328,i want to make you a manager.,inform,neutral,0.5779,0.3944,0.0276,0.5779
+S04,E14,13,i've heard it five times.,complain,neutral,0.7106,0.274,0.0155,0.7106
+S04,E03,128,"yeah, i haven't sold, like, anything today.",inform,neutral,0.6005,0.0466,0.3529,0.6005
+S05,E17,525,"why? glenn, what were you thinking?",criticize,neutral,0.4972,0.0106,0.4922,0.4972
+S06,E06,420,her hair looks like spaghetti that's been left in the pot.,taunt,negative,0.8868,0.0082,0.8868,0.1051
+S04,E17,287,"i budgeted six shrimp per person, so go to town.",inform,neutral,0.6593,0.2984,0.0423,0.6593
+S05,E07,159,and the sound quality's full  garbagio.,complain,negative,0.6431,0.0494,0.6431,0.3075
+S05,E09,504,"glenn, apologize to the car i dented.",arrange,negative,0.8402,0.0119,0.8402,0.1478
+S04,E08,136,garrett can do anything.,taunt,neutral,0.6461,0.3201,0.0338,0.6461
+S06,E09,558,this isn't the company i signed up to work for after they drove my family hardware store out of business.,complain,negative,0.8474,0.0105,0.8474,0.1421
+S05,E09,79,"eric, i told you, you can't just let anybody into my house.",criticize,negative,0.519,0.0243,0.519,0.4567
+S04,E12,394,"well, then let's all stop annoying each other",prevent,negative,0.6261,0.0515,0.6261,0.3224
+S04,E04,515,that i actually ended up suppressing votes?,flaunt,negative,0.7273,0.0079,0.7273,0.2648
+S05,E10,422,"well, i really need ice cream cones.",ask_help,positive,0.4671,0.4671,0.1331,0.3998
+S06,E01,447,you're satan workers!,taunt,negative,0.8232,0.0186,0.8232,0.1582
+S05,E15,529,"and unfortunately, it is supposed to rain.",complain,negative,0.8804,0.0108,0.8804,0.1088
+S04,E09,368,it makes about as much sense,inform,neutral,0.618,0.2586,0.1234,0.618
+S05,E06,18,i'm just gonna be a good old-fashioned cowboy.,joke,neutral,0.6591,0.241,0.0999,0.6591
+S05,E13,106,is how a man manages to make it to 60 without hitting puberty.,taunt,neutral,0.8079,0.147,0.0451,0.8079
+S05,E07,554,this display's my masterpiece right here.,introduce,positive,0.9388,0.9388,0.0056,0.0556
+S05,E14,109,"yeah, it just takes practice.",comfort,neutral,0.7052,0.2241,0.0707,0.7052
