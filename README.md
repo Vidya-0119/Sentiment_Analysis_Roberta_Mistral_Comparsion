@@ -53,6 +53,8 @@ flowchart LR
 * **Data:** MIntRec-1 and MIntRec-2 (`Original` and `Debiased` splits; `train`, `dev`, `test`: 12 files, 16,252 rows). The analysis uses the `train` and `test` splits.
 * **RoBERTa:** `cardiffnlp/twitter-roberta-base-sentiment-latest` (off-the-shelf, trained on tweets, not fine-tuned on MIntRec).
 * **Mistral-7B:** `mistralai/Mistral-7B-Instruct-v0.3` (4-bit NF4 via `bitsandbytes`, `do_sample=False`, `max_new_tokens=5`). The exact prompt is in [`prompts/mistral_sentiment_prompt.txt`](prompts/mistral_sentiment_prompt.txt). <!-- TODO: add this file, or paste the prompt here -->
+* **Compute:** All inference was run on a free-tier **Google Colab T4 GPU**; the 4-bit quantization is what makes the 7B model fit on it.
+* **Compute:** Sentiment inference was run on a Google Colab **NVIDIA T4 GPU** (16 GB).
 * **Input:** Each utterance is classified on its own (no conversation history) as `negative`, `neutral` or `positive`.
 * **Downstream model:** TF-IDF (1–2 word n-grams, 5,000 features) + class-balanced Logistic Regression, evaluated with test Macro-F1. Sentiment is added as one-hot features.
 
@@ -197,7 +199,7 @@ RoBERTa:
 python Phase-1/Textual-LLM/roberta_sentiment_analysis.py   # TODO: add arguments, if any
 ```
 
-Mistral-7B (GPU required; works on a Colab T4):
+Mistral-7B (GPU required; I ran it on a Google Colab T4):
 
 ```bash
 python Phase-1/Textual-LLM/sentiment_analysis.py --variant original --dataset m1
