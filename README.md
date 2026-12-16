@@ -123,9 +123,9 @@ Mistral features give the highest Macro-F1 on all four splits, while RoBERTa fea
 
 ## Status & Roadmap
 
-- [x] Annotate all 12 splits with RoBERTa and Mistral sentiment
-- [x] Compute Cramér's V and MI per split; speech-act divergence tables
-- [x] TF-IDF + LR downstream baseline
+- [ ] Annotate all 12 splits with RoBERTa and Mistral sentiment
+- [ ] Compute Cramér's V and MI per split; speech-act divergence tables
+- [ ] TF-IDF + LR downstream baseline
 - [ ] Publish analysis code (dependence metrics, downstream classifier, plots) and the exact Mistral prompt
 - [ ] Bootstrap 95% CIs for V, MI and Macro-F1; multiple seeds for the downstream model
 - [ ] Control experiment: shuffled-sentiment feature in the downstream classifier
